@@ -1,6 +1,557 @@
 {
- "updated": "2026-11-28T23:53:39.282780+00:00",
+ "updated": "2026-11-29T06:31:43.837345+00:00",
  "items": [
+  {
+   "id": "96fe586d557e",
+   "type": "auto",
+   "title": "இன்றைய வானிலை முன்னறிவிப்பு",
+   "summary": "மேல் மற்றும் சப்ரகமுவ மாகாணங்களிலும் காலி, மாத்தறை, கண்டி மற்றும் நுவரெலியா மாவட்டங்களிலும் பல இடங்களில் பி.ப. 1.00 மணிக்குப் பின்னர் மழையோ அல்லது இடியுடன் கூடிய மழையோ பெய்யக் கூடிய சாத்தியம் காணப்படுகின்றது.",
+   "link": "https://tamil.news.lk/news/inraiya-vanilai-munnarivippu-17",
+   "source": "அரச செய்திச் சேவை",
+   "source_domain": "tamil.news.lk",
+   "image": "https://tamil.news.lk/images/2026/11/29/weather-new_large_large_large.jpg",
+   "lang": "ta",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-11-29T08:18:25+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 794,
+   "ai_title": "இன்றைய வானிலை முன்னறிவிப்பு",
+   "title_ta": "இன்றைய வானிலை முன்னறிவிப்பு",
+   "ai_summary": "மேல் மற்றும் சபரகமுவா மாகாணங்களிலும், காலி, மாத்தறை, கண்டி மற்றும் நுவரெலியா மாவட்டங்களிலும் பல இடங்களில் காலைப் பொழுதில் மழை பெய்யும்.",
+   "ai_body": [
+    "மேல் மற்றும் சபரகமுவா மாகாணங்களிலும், காலி, மாத்தறை, கண்டி மற்றும் நுவரெலியா மாவட்டங்களிலும் பல இடங்களில் காலைப் பொழுதில் மழை பெய்யும். மதியம் 1:00 மணிக்குப் பிறகு மழை அல்லது இடியுடன் கூடிய மழை பெய்ய வாய்ப்புள்ளது.",
+    "நாட்டின் பிற பகுதிகளில் பொதுவாக நிலையான வானிலை நிலவும் என்று எதிர்பார்க்கப்படுகிறது. உவா, சபரகமுவா, மத்திய மாகாணங்கள் மற்றும் காலி, மாத்தறை, பதுல்லா மாவட்டங்களில் அதிகாலை வேளைகளில் மூடுபனி சூழ்ந்த நிலை ஏற்படும் என எதிர்பார்க்கப்படுகிறது."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-11-29T06:34:25.548660+00:00"
+  },
+  {
+   "id": "8ab38199e7b6",
+   "type": "auto",
+   "title": "Navy confirms 17 sacks seized in Mirissa contain ‘ice’ narcotics",
+   "summary": "The Sri Lanka Navy has confirmed that the 17 sacks recovered from a vessel at Thalaramba in Mirissa contain “ice” Continue Reading The post Navy confirms 17 sacks seized in Mirissa contain ‘ice’ narcotics appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/11/29/navy-confirms-17-sacks-seized-in-mirissa-contain-ice-narcotics/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Images-29.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-11-29T06:09:32+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 1323,
+   "ai_title": "மிரிசாவில் கைப்பற்றப்பட்ட 17 மூட்டைகளில் 'ஐஸ்' போதைப்பொருள் இருப்பது கடற்படை உறுதி செய்கிறது",
+   "title_ta": "மிரிசாவில் கைப்பற்றப்பட்ட 17 மூட்டைகளில் 'ஐஸ்' போதைப்பொருள் இருப்பது கடற்படை உறுதி செய்கிறது",
+   "ai_summary": "மிரிசாவின் தலாரம்பாவில் உள்ள ஒரு கப்பலிலிருந்து மீட்கப்பட்ட 17 மூட்டைகளில் \"ஐஸ்\" போதைப்பொருட்கள் இருப்பது இலங்கை கடற்படையால் உறுதிப்படுத்தப்பட்டுள்ளது.",
+   "ai_body": [
+    "மிரிசாவின் தலாரம்பாவில் உள்ள ஒரு கப்பலிலிருந்து மீட்கப்பட்ட 17 மூட்டைகளில் \"ஐஸ்\" போதைப்பொருட்கள் இருப்பது இலங்கை கடற்படையால் உறுதிப்படுத்தப்பட்டுள்ளது. மேலும், இரண்டு வாகனங்களும், ஒரு பெண்ணுட்பட மூன்று சந்தேகநபர்களும் கைது செய்யப்பட்டுள்ளனர்.",
+    "மட்டக்களப்பு, மிருசாவில் உள்ள தலாரம்பா கடற்கரைப் பகுதியை உள்ளடக்கிய சிறப்பு கூட்டுத் தேடுதல் நடவடிக்கையை இலங்கை கடற்படை, இலங்கை கடலோரக் காவல்படை, பொலிஸ் சிறப்பு அதிரடிப்படை மற்றும் இலங்கை விமானப்படை ஆகியவை நவம்பர் 28 ஆம் திகதி மேற்கொண்டன. இந்த நடவடிக்கையின் போது, போதைப்பொருள் மூட்டைகளைக் கொண்டு வந்ததாக சந்தேகிக்கப்படும் ஒரு படகைப் அதிகாரிகள் பறிமுதல் செய்தனர், மேலும் தப்பி ஓட முயன்ற இரண்டு ஆண் சந்தேக நபர்களைக் கைது செய்தனர்."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-11-29T06:34:29.092129+00:00"
+  },
+  {
+   "id": "58f56af7c6dc",
+   "type": "auto",
+   "title": "கடல் அரிப்பு: 30 ஆண்டுகளில் 1,974 ஹெக்டேர் நிலத்தை இழந்த தமிழ்நாடு – அதிகம் பாதிக்கப்பட்ட மாவட்டங்கள் எவை?",
+   "summary": "கடந்த 30 ஆண்டுகளில் சுமார் 1,974 ஹெக்டேர் கடற்கரையோர நிலப்பரப்பை கடல் அரிப்பால் தமிழ்நாடு இழந்துள்ளதாக அண்ணா பல்கலைக் கழகத்தின் தரவுகள் கூறுகின்றன. கடல் அரிப்பால் அதிகம் பாதிக்கப்பட்ட மாவட்டங்கள் எவை? மீனவ மக்களின் வாழ்வாதாரத்தில் இதன் தாக்கம் என்ன?",
+   "link": "https://www.bbc.com/tamil/articles/c6vg27zg8w17o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC தமிழ்",
+   "source_domain": "bbc.com",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e628/live/3d07b110-e65c-11f1-8ebd-1d2173202734.jpg",
+   "lang": "ta",
+   "category": "world",
+   "tags": [
+    "world"
+   ],
+   "published": "2026-11-29T06:08:23+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "9a366c497514",
+   "type": "auto",
+   "title": "WHO FCTC Secretariat head commends Sri Lanka’s tobacco control progress",
+   "summary": "Sri Lanka’s progress and achievements in tobacco control have been commended by Head of the World Health Organization Framework Convention Continue Reading The post WHO FCTC Secretariat head commends Sri Lanka’s tobacco control progress appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/11/29/who-fctc-secretariat-head-commends-sri-lankas-tobacco-control-progress/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/1000021279.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka",
+    "world"
+   ],
+   "published": "2026-11-29T05:37:58+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 1583,
+   "ai_title": "உலக சுகாதார ஸ்தாபனத்தின் புகையிலை கட்டுப்பாட்டுக்கான கட்டமைப்பு உடன்படிக்கையின் செயலகத் தலைவர் இலங்கையின் புகையிலை கட்டுப்பாட்டு முன்னேற்றத்தைப் பாராட்டியுள்ளார்",
+   "title_ta": "உலக சுகாதார ஸ்தாபனத்தின் புகையிலை கட்டுப்பாட்டுக்கான கட்டமைப்பு உடன்படிக்கையின் செயலகத் தலைவர் இலங்கையின் புகையிலை கட்டுப்பாட்டு முன்னேற்றத்தைப் பாராட்டியுள்ளார்",
+   "ai_summary": "சமீபத்தில் சுகாதார மற்றும் வெகுஜன ஊடக அமைச்சர் டாக்டர்.",
+   "ai_body": [
+    "சமீபத்தில் சுகாதார மற்றும் வெகுஜன ஊடக அமைச்சர் டாக்டர். நலிந்த ஜெயதிஸ்ஸாவுடன் அமைச்சில் நடைபெற்ற சந்திப்பின் போது, உலக சுகாதார ஸ்தாபனத்தின் புகையிலை கட்டுப்பாட்டுக்கான கட்டமைப்பு உடன்படிக்கையின் (WHO FCTC) செயலகத் தலைவர் ஆண்ட்ரூ பிளாக் அவர்களால் புகையிலை கட்டுப்பாட்டில் இலங்கையின் முன்னேற்றமும் சாதனைகளும் பாராட்டப்பட்டன.",
+    "இந்தக் கூட்டத்தின் போது, புகையிலை நோய்த்தொற்றைச் சமாளிப்பதற்கான இலங்கையின் முயற்சிகள், புகைப்பிடிப்பைக் குறைத்தல் மற்றும் புகையிலை கட்டுப்பாட்டு நடவடிக்கைகளை வலுப்படுத்துதல் ஆகியவற்றிற்காக டாக்டர் ஜெயதிஸ்ஸாவை பிளாக் பாராட்டினார். இலங்கையின் புகையிலை கட்டுப்பாட்டு அணுகுமுறைகள் சர்வதேச கவனத்தை ஈர்த்துள்ளன, மேலும் தங்கள் சொந்தத் திட்டங்களை வலுப்படுத்த முயலும் பிற நாடுகளுக்கு மதிப்புமிக்க மாதிரிகளாகவும் முன்னோடிகளாகவும் திகழ்கின்றன என்று அவர் மேலும் தெரிவித்தார்.",
+    "டாக்டர்."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-11-29T06:34:33.621733+00:00"
+  },
+  {
+   "id": "7c03781e3688",
+   "type": "auto",
+   "title": "Unidentified male body found along Wellamadama beach in Matara",
+   "summary": "Police have launched an investigation after an unidentified male body was found along Wellamadama beach in the Matara Police Division Continue Reading The post Unidentified male body found along Wellamadama beach in Matara appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/11/29/unidentified-male-body-found-along-wellamadama-beach-in-matara/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/08/Dead-body.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-11-29T05:07:37+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 497,
+   "ai_title": "மட்டறையில் வெல்லமடமா கடற்கரையில் அடையாளம் காணப்படாத ஆண் உடல் கண்டெடுக்கப்பட்டது",
+   "title_ta": "மட்டறையில் வெல்லமடமா கடற்கரையில் அடையாளம் காணப்படாத ஆண் உடல் கண்டெடுக்கப்பட்டது",
+   "ai_summary": "நேற்று (நவம்பர் 28) காலை மாத்தறை பொலிஸ் பிரிவில் உள்ள வெல்லமடமா கடற்கரையில் அடையாளம் தெரியாத ஆண் உடல் ஒன்று கண்டெடுக்கப்பட்டதைத் தொடர்ந்து பொலிஸார் விசாரணையைத் தொடங்கியுள்ளனர்.",
+   "ai_body": [
+    "நேற்று (நவம்பர் 28) காலை மாத்தறை பொலிஸ் பிரிவில் உள்ள வெல்லமடமா கடற்கரையில் அடையாளம் தெரியாத ஆண் உடல் ஒன்று கண்டெடுக்கப்பட்டதைத் தொடர்ந்து பொலிஸார் விசாரணையைத் தொடங்கியுள்ளனர். போலீசாரின் கூற்றுப்படி, நேற்று காலை இந்த உடலைக் கண்டறிந்தது குறித்த தகவல் மாத்தறை பொலிஸ் நிலையத்திற்கு கிடைத்துள்ளது.",
+    "இறந்தவர் இன்னும் அடையாளம் காணப்படவில்லை, மேலும் உடல் அடையாளம் காண முடியாத நிலையில் உள்ளது. சடலம் மாத்தறை வைத்தியசாலையின் பிரேத அறையில் வைக்கப்பட்டுள்ளது, மேலும் மாத்தறை பொலிஸார் மேலதிக விசாரணைகளை மேற்கொண்டு வருகின்றனர்.",
+    "(நியூஸ்வைர்)"
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-11-29T06:34:37.179056+00:00"
+  },
+  {
+   "id": "e0f97e0a9d82",
+   "type": "auto",
+   "title": "Suspect arrested with 75 litres of illicit liquor in Madapatha raid",
+   "summary": "A suspect has been arrested with 75 litres of illicit liquor during a raid in the Madapatha area on the Continue Reading The post Suspect arrested with 75 litres of illicit liquor in Madapatha raid appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/11/29/suspect-arrested-with-75-litres-of-illicit-liquor-in-madapatha-raid/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Images-28.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-11-29T05:00:26+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 599,
+   "ai_title": "மடப்பத்தையில் நடந்த சோதனையில் 75 லிட்டர் சட்டவிரோத மதுவுடன் சந்தேக நபர் கைது",
+   "title_ta": "மடப்பத்தையில் நடந்த சோதனையில் 75 லிட்டர் சட்டவிரோத மதுவுடன் சந்தேக நபர் கைது",
+   "ai_summary": "நவம்பர் 28 ஆம் திகதி அதிகாலை மடப்பத்த பகுதியில் மேற்கொள்ளப்பட்ட சோதனையின் போது 75 லீட்டர் சட்டவிரோத மதுபானத்துடன் சந்தேகநபர் ஒருவர் கைது செய்யப்பட்டுள்ளார்.",
+   "ai_body": [
+    "நவம்பர் 28 ஆம் திகதி அதிகாலை மடப்பத்த பகுதியில் மேற்கொள்ளப்பட்ட சோதனையின் போது 75 லீட்டர் சட்டவிரோத மதுபானத்துடன் சந்தேகநபர் ஒருவர் கைது செய்யப்பட்டுள்ளார். பெறப்பட்ட தகவலின் அடிப்படையில், வலன மத்திய ஊழல் எதிர்ப்பு அதிரடிப் படையைச் சேர்ந்த குழுவொன்று நவம்பர் 28 ஆம் திகதி காலை கேஸ்பேவா பொலிஸ் பிரிவுக்கு உட்பட்ட மடப்பத்தாவில் சோதனையை மேற்கொண்டது.",
+    "அதிகாரிகள் 100 பாட்டில்களுக்குச் சமமான 75 லிட்டர் சட்டவிரோத மதுவை பறிமுதல் செய்து, சந்தேக நபரை கேஸ்பேவா காவல் நிலையத்திடம் ஒப்படைத்தனர். கைது செய்யப்பட்ட சந்தேக நபர் கேஸ்பேவாப் பகுதியைச் சேர்ந்த 46 வயதுடையவர் ஆவார்.",
+    "மேலும் விசாரணைகளை கேஸ்பேவா பொலிஸார் மேற்கொண்டு வருகின்றனர். (நியூஸ்வைர்)"
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-11-29T06:34:40.776559+00:00"
+  },
+  {
+   "id": "c767da6e43c4",
+   "type": "auto",
+   "title": "Elderly woman killed in cab collision at Hettiyawatta pedestrian crossing",
+   "summary": "A 74-year-old woman has died after being struck by a cab while crossing the road at a pedestrian crossing near Continue Reading The post Elderly woman killed in cab collision at Hettiyawatta pedestrian crossing appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/11/29/elderly-woman-killed-in-cab-collision-at-hettiyawatta-pedestrian-crossing/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Accident-1.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-11-29T04:47:32+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 612,
+   "ai_title": "ஹெட்டியவத்தை பாதசாரி நடைபாதையில் கார் மோதியதில் வயதான பெண் உயிரிழப்பு",
+   "title_ta": "ஹெட்டியவத்தை பாதசாரி நடைபாதையில் கார் மோதியதில் வயதான பெண் உயிரிழப்பு",
+   "ai_summary": "நவம்பர் 28 ஆம் தேதி ஹெட்டியவத்தை சந்திக்கு அருகிலுள்ள பாதசாரி நடைபாதையில் சாலையைக் கடக்கும்போது ஒரு கார் மோதியதில் 74 வயது பெண் ஒருவர் உயிரிழந்துள்ளார்.",
+   "ai_body": [
+    "நவம்பர் 28 ஆம் தேதி ஹெட்டியவத்தை சந்திக்கு அருகிலுள்ள பாதசாரி நடைபாதையில் சாலையைக் கடக்கும்போது ஒரு கார் மோதியதில் 74 வயது பெண் ஒருவர் உயிரிழந்துள்ளார். ஆர்மர் பார்பர் தெரு சந்திப்பிலிருந்து ஹெட்டியவத்தை சந்திப்பை நோக்கிச் சென்ற கார் அந்தப் பெண்ணுடன் மோதியதில் இந்த விபத்து நண்பகல் வேளையில் நிகழ்ந்ததாக பொலிஸார் தெரிவித்தனர்.",
+    "அவர் கொழும்பு தேசிய மருத்துவமனையில் அனுமதிக்கப்பட்டார், ஆனால் சிகிச்சை பெற்று வரும் நிலையில் தனது காயங்களுக்குத் succumbed ஆனார் என்று பொலிஸார் தெரிவித்தனர். இறந்தவர் வட்டளைப் பகுதியைச் சேர்ந்தவர் ஆவார்.",
+    "டாக்ஸி ஓட்டுநர் கைது செய்யப்பட்டுள்ள நிலையில், கடலோர பொலிஸார் விபத்து குறித்து மேலதிக விசாரணைகளை மேற்கொண்டு வருகின்றனர். (நியூஸ்வைர்)"
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-11-29T06:34:44.115763+00:00"
+  },
+  {
+   "id": "7ea8a75769e4",
+   "type": "auto",
+   "title": "Three arrested over murder of missing man in Polgasowita",
+   "summary": "Three suspects wanted over the alleged murder and burial of a 30-year-old man from Muruthalawa have been arrested by the Continue Reading The post Three arrested over murder of missing man in Polgasowita appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/11/29/three-arrested-over-murder-of-missing-man-in-polgasowita/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Images-27.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-11-29T04:41:59+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 1081,
+   "ai_title": "பொல்கஸோவிட்டாவில் காணாமல் போன நபரின் கொலை தொடர்பில் மூவர் கைது",
+   "title_ta": "பொல்கஸோவிட்டாவில் காணாமல் போன நபரின் கொலை தொடர்பில் மூவர் கைது",
+   "ai_summary": "முருத்தலாவைத்தைச் சேர்ந்த 30 வயதுடைய ஒருவரை கொலை செய்து புதைத்ததாகக் கூறப்படும் குற்றச்சாட்டில் தேடப்பட்டு வந்த மூன்று சந்தேகநபர்கள் நவம்பர் 28 ஆம் திகதி கேஸ்பேவா பொலிஸ் நிலையத்தினால் கைது செய்யப்பட்டுள்ளனர்.",
+   "ai_body": [
+    "முருத்தலாவைத்தைச் சேர்ந்த 30 வயதுடைய ஒருவரை கொலை செய்து புதைத்ததாகக் கூறப்படும் குற்றச்சாட்டில் தேடப்பட்டு வந்த மூன்று சந்தேகநபர்கள் நவம்பர் 28 ஆம் திகதி கேஸ்பேவா பொலிஸ் நிலையத்தினால் கைது செய்யப்பட்டுள்ளனர். முருத்தலாவ, கருவலவத்தை பகுதியைச் சேர்ந்த தனது 30 வயது கணவர் காணாமல் போனதாக ஒரு பெண் நவம்பர் 24 ஆம் திகதி பேராதனை பொலிஸ் நிலையத்தில் முறைப்பாடு செய்ததைத் தொடர்ந்து விசாரணைகள் ஆரம்பிக்கப்பட்டன.",
+    "கெஸ்பேவா பகுதியில் ஒரு நண்பரைச் சந்திக்கப் போவதாக பாதிக்கப்பட்டவர் கடைசியாக அவளிடம் கூறியிருந்தார். பெரதெனிய பொலிஸார் கெஸ்பேவா பொலிஸ் நிலையத்துக்குத் தகவல் கொடுத்தனர்.",
+    "அவர்கள் தங்களது சொந்த விசாரணையைத் தொடங்கினர். நவம்பர் 23 ஆம் திகதி காலை கேஸ்பேவா பகுதியில் அந்த நபர் ஒரு நண்பரைச் சந்தித்ததாக கேஸ்பேவா பொலிஸாரின் விசாரணைகளில் தெரியவந்துள்ளது."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-11-29T06:34:47.799584+00:00"
+  },
+  {
+   "id": "927837fd49ca",
+   "type": "auto",
+   "title": "Cinnamon Colombo Hotels Celebrates Outstanding Sri Lankan Success at the Culinary World Cup 2026",
+   "summary": "Cinnamon Colombo Hotels proudly celebrates the remarkable achievements of Sri Lanka’s culinary teams at the Culinary World Cup 2026, held Continue Reading The post Cinnamon Colombo Hotels Celebrates Outstanding Sri Lankan Success at the Culinary World Cup 2026 appeared first on Newswire .",
+   "link": "https://www.newswire.lk/business/cinnamon-colombo-hotels-celebrates-outstanding-sri-lankan-success-at-the-culinary-world-cup-2026/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Cinnamon-Colombo-Hotels-1.jpeg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka",
+    "world"
+   ],
+   "published": "2026-11-29T04:05:24+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 2104,
+   "ai_title": "சின்னமன் கொழும்பு ஹோட்டல்கள் குலினரி உலகக் கோப்பை 2026 இல் இலங்கையின் மகத்தான வெற்றியை கொண்டாடுகிறது",
+   "title_ta": "சின்னமன் கொழும்பு ஹோட்டல்கள் குலினரி உலகக் கோப்பை 2026 இல் இலங்கையின் மகத்தான வெற்றியை கொண்டாடுகிறது",
+   "ai_summary": "2026 நவம்பர் 21 முதல் 25 வரை லக்ஸம்பர்க்கில் நடைபெற்ற கულიனரி உலகக் கோப்பை 2026 இல் இலங்கையின் சமையல் அணிகள் பெற்ற குறிப்பிடத்தக்க சாதனைகளை சினமன் கொழும்பு ஹோட்டல்கள் பெருமையுடன் கொண்டாடுகிறது.",
+   "ai_body": [
+    "2026 நவம்பர் 21 முதல் 25 வரை லக்ஸம்பர்க்கில் நடைபெற்ற கულიனரி உலகக் கோப்பை 2026 இல் இலங்கையின் சமையல் அணிகள் பெற்ற குறிப்பிடத்தக்க சாதனைகளை சினமன் கொழும்பு ஹோட்டல்கள் பெருமையுடன் கொண்டாடுகிறது. இலங்கையை இரண்டு அணிகள் பிரதிநிதித்துவப்படுத்தின - செஃப் கில்ட் அணி மற்றும் போகுஸ் டோர் அணி - இரண்டு அணிகளிலும் சினமன் கொழும்பு ஹோட்டல்களின் திறமையான சமையல் வல்லுநர்கள் இடம்பெற்றிருந்தனர்.",
+    "செஃப் கில்ட் அணி சிறப்பான செயல்திறனைக் காட்டி, 6 தங்கப் பதக்கங்கள், 14 வெள்ளிப் பதக்கங்கள், 8 வெண்கலப் பதக்கங்கள் மற்றும் 5 கௌரவச் சான்றிதழ்கள் என மொத்தம் 33 விருதுகளை வென்றது. போகுஸ் டி'ஓர் குழுவும் 14 சிறந்த விருதுகளை வென்றுள்ளது: 4 தங்கப் பதக்கங்கள், 5 வெள்ளிப் பதக்கங்கள், 1 வெண்கலப் பதக்கம் மற்றும் 4 கௌரவப் பட்டங்கள்."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-11-29T06:34:51.607890+00:00"
+  },
+  {
+   "id": "5c829e13cd23",
+   "type": "auto",
+   "title": "Two killed in head-on collision between car and container truck in Battuluoya",
+   "summary": "Two people travelling in a motor car were killed following a head- on collision between the car and a container Continue Reading The post Two killed in head-on collision between car and container truck in Battuluoya appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/11/29/two-killed-in-head-on-collision-between-car-and-container-truck-in-battuluoya/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Accident-2.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-11-29T03:58:25+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 462,
+   "ai_title": "பத்துலு ஓயாவில் கார், கொள்கலன் லொறி நேருக்கு நேர் மோதியதில் இருவர் பலி",
+   "title_ta": "பத்துலு ஓயாவில் கார், கொள்கலன் லொறி நேருக்கு நேர் மோதியதில் இருவர் பலி",
+   "ai_summary": "இன்று (நவம்பர் 29) காலை புத்தளம்-கொழும்பு பிரதான வீதியில் பட்டுலு ஓயா பகுதியில் கார் ஒன்று கொள்கலன் லொரியொன்றுடன் நேருக்கு நேர் மோதியதில் காரில் பயணித்த இருவர் உயிரிழந்துள்ளதாக பொலிஸார் தெரிவித்தனர்.",
+   "ai_body": [
+    "இன்று (நவம்பர் 29) காலை புத்தளம்-கொழும்பு பிரதான வீதியில் பட்டுலு ஓயா பகுதியில் கார் ஒன்று கொள்கலன் லொரியொன்றுடன் நேருக்கு நேர் மோதியதில் காரில் பயணித்த இருவர் உயிரிழந்துள்ளதாக பொலிஸார் தெரிவித்தனர். போலீசாரின் கூற்றுப்படி, இன்று காலை பட்டுலு ஓயாவில் கார் கொள்கலன் லாரியுடன் நேருக்கு நேர் மோதியதில் இந்த உயிரிழப்பு விபத்து ஏற்பட்டது.",
+    "உயிரிழந்த இரு பாதிக்கப்பட்டவர்களும் விபத்து நடந்த நேரத்தில் காரில் பயணித்துக் கொண்டிருந்தனர். (நியூஸ்வைர்)"
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-11-29T06:34:54.186462+00:00"
+  },
+  {
+   "id": "c6fffb9e0e05",
+   "type": "auto",
+   "title": "Afternoon showers expected in several provinces today",
+   "summary": "Showers or thundershowers will occur at places in the Western and Sabaragamuwa provinces, as well as in the Galle, Matara, Continue Reading The post Afternoon showers expected in several provinces today appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/11/29/afternoon-showers-expected-in-several-provinces-today-9/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/10/IMG_3606.jpeg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-11-29T03:33:20+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 738,
+   "ai_title": "இன்று பல மாகாணங்களில் பிற்பகல் மழை பெய்யும் என எதிர்பார்க்கப்படுகிறது",
+   "title_ta": "இன்று பல மாகாணங்களில் பிற்பகல் மழை பெய்யும் என எதிர்பார்க்கப்படுகிறது",
+   "ai_summary": "இன்று (நவம்பர் 29) பிற்பகல் 1 மணிக்கு மேல் மேல் மற்றும் சபரகமுவா மாகாணங்களிலும், காலி, மாத்தறை, கண்டி மற்றும் நுவரெலியா மாவட்டங்களிலும் சில இடங்களில் மழை அல்லது இடியுடன் கூடிய மழை பெய்யும் என வானிலை திணைக்களம் தெரிவித்துள்ளது.",
+   "ai_body": [
+    "இன்று (நவம்பர் 29) பிற்பகல் 1 மணிக்கு மேல் மேல் மற்றும் சபரகமுவா மாகாணங்களிலும், காலி, மாத்தறை, கண்டி மற்றும் நுவரெலியா மாவட்டங்களிலும் சில இடங்களில் மழை அல்லது இடியுடன் கூடிய மழை பெய்யும் என வானிலை திணைக்களம் தெரிவித்துள்ளது. இன்று அதிகாலை 5.30 மணிக்கு வெளியிடப்பட்ட வானிலை முன்னறிவிப்பில், நாட்டின் ஏனைய பகுதிகளில் பெரும்பாலும் சீரான வானிலை நிலவும் எனத் திணைக்களம் தெரிவித்துள்ளது.",
+    "மேல், சபரகமுவ மற்றும் மத்திய மாகாணங்களிலும், காலி, மாத்தறை மற்றும் பதுல்லா மாவட்டங்களிலும் அதிகாலை வேளைகளில் மூடுபனி நிலைமைகள் ஏற்படலாம் என எதிர்பார்க்கப்படுகிறது."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-11-29T06:34:57.781737+00:00"
+  },
+  {
+   "id": "2a932f78b742",
+   "type": "auto",
+   "title": "Three suspects arrested over shooting murder of former army officer",
+   "summary": "Three suspects wanted over the shooting murder of a former army officer in Rathgama have been arrested by the Galle Continue Reading The post Three suspects arrested over shooting murder of former army officer appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/11/29/three-suspects-arrested-over-shooting-murder-of-former-army-officer/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/10/Mirudhulath-6.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-11-29T03:25:42+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 803
+  },
+  {
+   "id": "a983f42acbf5",
+   "type": "auto",
+   "title": "மார்பகப் புற்றுநோயை ஆரம்பத்திலேயே கண்டறிய ஏஐ உதவுமா? 7 லட்சம் பெண்களுடன் பிரிட்டனில் மிகப்பெரிய ஆய்வு",
+   "summary": "மார்பகப் புற்றுநோயை ஆரம்பத்திலேயே கண்டறிய செயற்கை நுண்ணறிவு உதவுமா என்பதை ஆராய பிரிட்டனில் 7 லட்சம் பெண்களுடன் ஆய்வு தொடங்கியுள்ளது. மருத்துவ நிபுணர்களின் பணியை செயற்கை நுண்ணறிவால் மாற்ற முடியுமா? இதிலுள்ள சவால்கள் என்ன?",
+   "link": "https://www.bbc.com/tamil/articles/cq23jp8kd5jko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC தமிழ்",
+   "source_domain": "bbc.com",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/806b/live/ffc5d9a0-e983-11f1-99b6-a35a62fa4264.jpg",
+   "lang": "ta",
+   "category": "world",
+   "tags": [
+    "world"
+   ],
+   "published": "2026-11-29T02:49:04+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 6734
+  },
+  {
+   "id": "f31ff887cd8e",
+   "type": "auto",
+   "title": "தொகுதி மறுவரையறை மசோதா: மோதி அரசால் இந்த முறை நிறைவேற்ற முடியுமா? பெரும்பான்மை கிடைக்குமா?",
+   "summary": "தொகுதி மறுவரையறை மசோதாவுக்கு திமுக ஆதரவு தெரிவிப்பதாக அறிவித்துள்ள நிலையில், பாஜக அரசாங்கத்தால் இந்த முறை அதை நிறைவேற்ற முடியுமா? பெரும்பான்மை கிடைக்க வாய்ப்புள்ளதா?",
+   "link": "https://www.bbc.com/tamil/articles/cw7726m30y4ro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC தமிழ்",
+   "source_domain": "bbc.com",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9040/live/6f3a80a0-ea34-11f1-9fc4-ef897a334b75.jpg",
+   "lang": "ta",
+   "category": "world",
+   "tags": [
+    "world"
+   ],
+   "published": "2026-11-29T02:15:38+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "048f76a7e180",
+   "type": "auto",
+   "title": "காலநிலை மாற்றத்துக்குத் தீர்வு நிலத்தடியில் வாழ்வதா? துருக்கியின் பழங்கால நகரம் கூறும் ரகசியம்",
+   "summary": "துருக்கியின் டெரின்குயு நிலத்தடி நகரில் ஆண்டு முழுவதும் 15–17°C வெப்பநிலை நிலவுகிறது. கடுமையான வெப்பம், குளிரில் இருந்து மக்களைப் பாதுகாக்க இதுபோன்ற நிலத்தடி கட்டமைப்புகள் உதவுமா?",
+   "link": "https://www.bbc.com/tamil/articles/crlye33ynel3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC தமிழ்",
+   "source_domain": "bbc.com",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e730/live/7261c9d0-e72a-11f1-99a1-253766e7ad8b.jpg",
+   "lang": "ta",
+   "category": "world",
+   "tags": [
+    "world"
+   ],
+   "published": "2026-11-29T01:21:14+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "44c0b2646fef",
+   "type": "auto",
+   "title": "Showers will occur at several places in the Western and Sabaragamuwa provinces and in Galle, Matara, Kandy and Nuwara-Eliya districts after 1.00 p.m.",
+   "summary": "WEATHER FORECAST FOR 29 NOVEMBER 2026 Issued at 05.30 a.m. on 29 November 2026 by the Department of Meteorology Misty conditions may prevail in the Western, Sabaragamuwa and Central provinces and in Galle, Matara and Badulla districts during the early hours of the morning. Showers or thundershowers…",
+   "link": "http://island.lk/showers-will-occur-at-several-places-in-the-western-and-sabaragamuwa-provinces-and-in-galle-matara-kandy-and-nuwara-eliya-districts-after-1-00-p-m/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/07/Weather-1.png",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-11-29T01:07:00+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 2792
+  },
+  {
+   "id": "acd25051f0d3",
+   "type": "auto",
+   "title": "French forensic investigator to testify in Airbus Bribery Case",
+   "summary": "MONETABRIEF –A leading French forensic expert who investigated Airbus over corruption allegations worldwide has been named as a key witness in the prosecution of Sri Lankan opposition legislator Namal Rajapaksa. Yousr Khalil, head of the French office of Forensic Risk Alliance (FRA), was a key…",
+   "link": "http://island.lk/french-forensic-investigator-to-testify-in-airbus-bribery-case/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/11/French-forensic-800x600.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka",
+    "world"
+   ],
+   "published": "2026-11-29T00:06:39+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "76b93bb6944b",
+   "type": "auto",
+   "title": "‘Gota cannot play dumb and deaf to evade Lalith-Kugan case’: FSP",
+   "summary": "Former President Gotabaya Rajapaksa cannot evade responsibility in the case involving the disappearance of Lalith Kumar Weeraraju and Kugan Muruganandan by claiming that he could not hear questions or did not remember events, Frontline Socialist Party (FSP) Education Secretary Pubudu Jayagoda said…",
+   "link": "http://island.lk/gota-cannot-play-dumb-and-deaf-to-evade-lalith-kugan-case-fsp/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/11/Gota-cannot-play-dumb-and-800x600.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-11-29T00:05:37+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "a598965eaad6",
+   "type": "auto",
+   "title": "Shipping route shift could slash Sri Lanka whale strikes by 95%: Survey",
+   "summary": "Moving international shipping routes 15 nautical miles further south of Sri Lanka could reduce the risk of ships colliding with blue whales by as much as 95%, according to surveys by the International Fund for Animal Welfare (IFAW). A report published by A-Z Animals, citing IFAW research, said Sri…",
+   "link": "http://island.lk/shipping-route-shift-could-slash-sri-lanka-whale-strikes-by-95-survey/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/11/Shipping-route-shift.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-11-29T00:04:34+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "58d6df8fca2c",
+   "type": "auto",
+   "title": "No ban on carrying mobile phones into police stations: Minister",
+   "summary": "Minister of Public Security Ananda Wijepala has denied reports that members of the public are prohibited from carrying mobile phones when entering police stations. Responding to a question raised by an Opposition MP in Parliament yesterday (27), Wijepala said no circular had been issued imposing…",
+   "link": "http://island.lk/no-ban-on-carrying-mobile-phones-into-police-stations-minister/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/11/no-ban-on-carrying.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-11-29T00:01:31+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "101bd4713d4a",
+   "type": "auto",
+   "title": "Sri Lanka’s first radio telescope to be assembled at Colombo Uni",
+   "summary": "by Sathya Hettiarachchi Sri Lanka’s first radio telescope dedicated to astronomical research is scheduled to be assembled today (29) at the University of Colombo, marking a new development in the country’s astronomical research capabilities. The telescope was donated to the university by the Tanlaw…",
+   "link": "http://island.lk/sri-lankas-first-radio-telescope-to-be-assembled-at-colombo-uni/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/11/Sri-Lankas-first-800x600.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-11-29T00:00:46+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "cc8ceda7f4eb",
+   "type": "auto",
+   "title": "CERT urges organisations to strengthen website security after global software attack",
+   "summary": "Sri Lanka CERT has urged organisations using Optimize Web Experimentation and other third-party JavaScript services to immediately strengthen the security of their websites, web applications and users following a global software supply chain attack that affected 178 organisations worldwide. The…",
+   "link": "http://island.lk/cert-urges-organisations-to-strengthen-website-security-after-global-software-attack/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/11/CERT-urges-organisations.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka",
+    "world"
+   ],
+   "published": "2026-11-29T00:00:43+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "cd7bafe5fa35",
+   "type": "auto",
+   "title": "Indian Ocean no longer insulated from conflicts elsewhere: Amb Colonne",
+   "summary": "Wars fought thousands of kilometres away can affect ordinary households through higher fuel prices, disrupted shipping routes and mounting economic pressures, Sri Lanka’s High Commissioner to India Mahishini Colonne has said, warning that the Indian Ocean can no longer be viewed as insulated from…",
+   "link": "http://island.lk/indian-ocean-no-longer-insulated-from-conflicts-elsewhere-amb-colonne/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/11/Indian-Ocean-no-longer.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka",
+    "world"
+   ],
+   "published": "2026-11-29T00:00:28+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "fc9bc1eec145",
+   "type": "auto",
+   "title": "The boy who turned numbers into a world of possibilities",
+   "summary": "By Ifham Nizam For many, mathematics is a subject to be endured, a maze of numbers, multiplication tables and calculations that can leave even adults reaching instinctively for a calculator. However, for Jayden Mario Fonseka, numbers have been a lifelong fascination — one that has taken him from an…",
+   "link": "http://island.lk/the-boy-who-turned-numbers-into-a-world-of-possibilities/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/11/Life-P-I-29-11-CKG-3.jpg",
+   "lang": "en",
+   "category": "world",
+   "tags": [
+    "world",
+    "srilanka"
+   ],
+   "published": "2026-11-28T23:58:40+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "6c12410152f7",
+   "type": "auto",
+   "title": "A Summit about Nothing and Nothing about Climate Change",
+   "summary": "by Rajan Philips November has become a month of relentless politics everywhere as the year 2026 enters its final days. This is the second year of Trump’s chaotic second term, the fourth year of the slow burning war in Ukraine, as well as the year of the stalled war against Iran and universal…",
+   "link": "http://island.lk/a-summit-about-nothing-and-nothing-about-climate-change/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/11/asee.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-11-28T23:55:06+00:00",
+   "fetched": "2026-11-29T06:31:43.837345+00:00",
+   "page_chars": 8000
+  },
   {
    "id": "5c6b7f2145e4",
    "type": "auto",
@@ -1595,7 +2146,7 @@
    "published": "2026-11-28T05:11:07+00:00",
    "fetched": "2026-11-28T09:58:22.618844+00:00",
    "page_chars": 1312,
-   "page_fails": 1
+   "page_fails": 2
   },
   {
    "id": "90d418ddead0",
@@ -1614,7 +2165,7 @@
    "published": "2026-11-28T05:11:02+00:00",
    "fetched": "2026-11-28T09:58:22.618844+00:00",
    "page_chars": 1312,
-   "page_fails": 1
+   "page_fails": 2
   },
   {
    "id": "9efe669812fc",
@@ -1633,7 +2184,7 @@
    "published": "2026-11-28T04:58:38+00:00",
    "fetched": "2026-11-28T09:58:22.618844+00:00",
    "page_chars": 1312,
-   "page_fails": 1
+   "page_fails": 2
   },
   {
    "id": "2d89176c5e36",
@@ -1689,7 +2240,8 @@
    ],
    "published": "2026-11-28T04:33:04+00:00",
    "fetched": "2026-11-28T09:58:22.618844+00:00",
-   "page_chars": 1509
+   "page_chars": 1509,
+   "page_fails": 1
   },
   {
    "id": "975e4bfe7a52",
@@ -1707,7 +2259,8 @@
    ],
    "published": "2026-11-28T04:16:56+00:00",
    "fetched": "2026-11-28T09:58:22.618844+00:00",
-   "page_chars": 2235
+   "page_chars": 2235,
+   "page_fails": 1
   },
   {
    "id": "ffdceb2ddd9d",
@@ -1725,7 +2278,8 @@
    ],
    "published": "2026-11-28T04:02:57+00:00",
    "fetched": "2026-11-28T09:58:22.618844+00:00",
-   "page_chars": 1312
+   "page_chars": 1312,
+   "page_fails": 1
   },
   {
    "id": "75f37738e269",
@@ -1798,7 +2352,8 @@
    ],
    "published": "2026-11-28T02:59:53+00:00",
    "fetched": "2026-11-28T09:58:22.618844+00:00",
-   "page_chars": 1312
+   "page_chars": 1312,
+   "page_fails": 1
   },
   {
    "id": "baba32324960",
@@ -8045,506 +8600,6 @@
    ],
    "ai_model": "mymemory",
    "ai_at": "2026-11-24T20:50:58.644521+00:00"
-  },
-  {
-   "id": "2d49b5fb2b56",
-   "type": "auto",
-   "title": "IPL 2027 auction: 1,220 players register, two Sri Lankans in highest price bracket",
-   "summary": "Sri Lankan cricketers Matheesha Pathirana and Wanindu Hasaranga have registered for the 2027 Indian Premier League (IPL) auction with a Continue Reading The post IPL 2027 auction: 1,220 players register, two Sri Lankans in highest price bracket appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/25/ipl-2027-auction-1220-players-register-two-sri-lankans-in-highest-price-bracket/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2024/06/Wanindu-Hasaranga-Kusal-Mendis-Sri-Lanka-captains-Zimbabwe.jpg",
-   "lang": "en",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "srilanka",
-    "world"
-   ],
-   "published": "2026-11-24T18:32:39+00:00",
-   "fetched": "2026-11-24T20:46:56.311299+00:00",
-   "page_chars": 1053
-  },
-  {
-   "id": "c01036045527",
-   "type": "auto",
-   "title": "US plans higher tariffs on China, EU and 14 other countries – WSJ",
-   "summary": "The United States is preparing to raise tariffs on China and dozens of other countries over concerns that government subsidies Continue Reading The post US plans higher tariffs on China, EU and 14 other countries – WSJ appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/24/us-plans-higher-tariffs-on-china-eu-and-14-other-countries-wsj/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Screenshot_20261124_221053_Chrome.jpg",
-   "lang": "en",
-   "category": "world",
-   "tags": [
-    "world",
-    "srilanka"
-   ],
-   "published": "2026-11-24T16:42:33+00:00",
-   "fetched": "2026-11-24T20:46:56.311299+00:00",
-   "page_chars": 1081
-  },
-  {
-   "id": "97af68a0a6ff",
-   "type": "auto",
-   "title": "China to help modernise Sri Lanka Police",
-   "summary": "China is set to support initiatives aimed at developing the capacity of Sri Lankan police officers and upgrading police infrastructure Continue Reading The post China to help modernise Sri Lanka Police appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/24/china-to-support-capacity-development-and-infrastructure-upgrades-of-sri-lanka-police/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/924072370_1693188798845981_5826790786786597099_n.jpeg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-24T16:31:17+00:00",
-   "fetched": "2026-11-24T20:46:56.311299+00:00",
-   "page_chars": 947,
-   "ai_title": "இலங்கை காவல்துறையை நவீனமயமாக்க சீனா உதவி செய்யும்",
-   "title_ta": "இலங்கை காவல்துறையை நவீனமயமாக்க சீனா உதவி செய்யும்",
-   "ai_summary": "இன்று (நவம்பர் 24) இரு நாடுகளுக்கும் இடையில் கையெழுத்திடப்பட்ட ஒப்பந்தத்தின் கீழ், இலங்கை பொலிஸ் அதிகாரிகளின் திறனை மேம்படுத்துவதற்கும், பொலிஸ் உள்கட்டமைப்பை மேம்படுத்துவதற்கும் நோக்கம் கொண்ட முயற்சிகளுக்கு சீனா ஆதரவளிக்க உள்ளது.",
-   "ai_body": [
-    "இன்று (நவம்பர் 24) இரு நாடுகளுக்கும் இடையில் கையெழுத்திடப்பட்ட ஒப்பந்தத்தின் கீழ், இலங்கை பொலிஸ் அதிகாரிகளின் திறனை மேம்படுத்துவதற்கும், பொலிஸ் உள்கட்டமைப்பை மேம்படுத்துவதற்கும் நோக்கம் கொண்ட முயற்சிகளுக்கு சீனா ஆதரவளிக்க உள்ளது. இன்று காலை பொலிஸ் தலைமையகத்தில் சீனத் தூதுவர் வேய் ஹுவாஷியாங் மற்றும் பொதுப் பாதுகாப்பு மற்றும் பாராளுமன்ற விவகார அமைச்சின் செயலாளர் ரவி செனவிரத்ன ஆகியோரால் இந்த ஒப்பந்தம் கையெழுத்தானது.",
-    "நவீன தொழில்நுட்பத்தை அதிநவீனமாகப் பயன்படுத்துவது தொடர்பான வளர்ந்து வரும் குற்றச் செயற்பாடுகளைப் புரிந்துகொள்வதற்கும், அத்தகைய குற்றங்களுக்குப் பதிலளிக்கும் வகையில் சட்டத்தை மிகவும் திறம்பட நடைமுறைப்படுத்துவதற்கும் இலங்கை பொலிஸ் அதிகாரிகளின் திறனை வலுப்படுத்துவதற்கு இந்த உதவி எதிர்பார்க்கப்படுகிறது."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-11-24T20:51:18.384593+00:00"
-  },
-  {
-   "id": "3509255dcbd3",
-   "type": "auto",
-   "title": "ஆக்ஸ்போர்டு செல்லவிடாமல் தன்னை தடுத்ததாக அரசு மீது சிஜேபி முக்கிய தலைவர் குற்றச்சாட்டு",
-   "summary": "காக்ரோச் ஜனதா கட்சியின் (சிஜேபி) தலைவர் சௌரவ் தாஸ், ஆக்ஸ்போர்டு பல்கலைக்கழகத்தில் நடைபெறும் நிகழ்ச்சி ஒன்றில் பங்கேற்பதற்காக லண்டன் செல்லவிடாமல் தடுக்கப்பட்டதாகக் குற்றம் சாட்டியுள்ளார்.",
-   "link": "https://www.bbc.com/tamil/articles/c6n4kq54lnqwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC தமிழ்",
-   "source_domain": "bbc.com",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1e85/live/8c08a9d0-e7de-11f1-99a1-253766e7ad8b.jpg",
-   "lang": "ta",
-   "category": "world",
-   "tags": [
-    "world"
-   ],
-   "published": "2026-11-24T16:16:05+00:00",
-   "fetched": "2026-11-24T20:46:56.311299+00:00",
-   "page_chars": 7389
-  },
-  {
-   "id": "46496202e5de",
-   "type": "auto",
-   "title": "Cabinet approves new building complex with 1,000 seat auditorium for Puttalam DS",
-   "summary": "The Cabinet of Ministers has approved constructing a new building complex including a four-storey office building, a 1,000 seat auditorium Continue Reading The post Cabinet approves new building complex with 1,000 seat auditorium for Puttalam DS appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/24/cabinet-approves-new-building-complex-with-1000-seat-auditorium-for-puttalam-ds/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Images-25.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-24T15:33:27+00:00",
-   "fetched": "2026-11-24T20:46:56.311299+00:00",
-   "page_chars": 703,
-   "ai_title": "புத்தளம் பிரதேச செயலகத்திற்கு 1,000 இருக்கைகள் கொண்ட ஆடிட்டோரியம் கொண்ட புதிய கட்டிடக் கலவையை அமைச்சரவை அங்கீகரித்துள்ளது",
-   "title_ta": "புத்தளம் பிரதேச செயலகத்திற்கு 1,000 இருக்கைகள் கொண்ட ஆடிட்டோரியம் கொண்ட புதிய கட்டிடக் கலவையை அமைச்சரவை அங்கீகரித்துள்ளது",
-   "ai_summary": "புத்தளம் மாவட்டச் செயலகத்திற்காக அதன் தற்போதைய வளாகத்தில் நான்கு மாடிக் கட்டடங்களைக் கொண்ட அலுவலகக் கட்டடம், 1,000 இருக்கைகள் கொண்ட सभागோதரம் மற்றும் வாகன நிறுத்துமிடம் உட்பட புதிய கட்டடக் கூட்டுத்தொகுதியை நிர்மாணிப்பதற்கு அமைச்சரவை ஒப்புதல் அளித்துள்ளது.",
-   "ai_body": [
-    "புத்தளம் மாவட்டச் செயலகத்திற்காக அதன் தற்போதைய வளாகத்தில் நான்கு மாடிக் கட்டடங்களைக் கொண்ட அலுவலகக் கட்டடம், 1,000 இருக்கைகள் கொண்ட सभागோதரம் மற்றும் வாகன நிறுத்துமிடம் உட்பட புதிய கட்டடக் கூட்டுத்தொகுதியை நிர்மாணிப்பதற்கு அமைச்சரவை ஒப்புதல் அளித்துள்ளது. பொது நிர்வாகம், மாகாண சபைகள் மற்றும் உள்ளூராட்சி மன்றங்கள் அமைச்சரால் சமர்ப்பிக்கப்பட்ட தீர்மானத்தைத் தொடர்ந்து இந்த ஒப்புதல் வழங்கப்பட்டுள்ளது.",
-    "2013 ஆம் ஆண்டில் மூன்று பிரிவுகளாலான கட்டிடக் கூட்டுத்தொகுதி ஒன்று முன்மொழியப்பட்ட போதிலும், இதுவரை தெற்கிலுள்ள நான்கு மாடிக் கட்டிடம் மட்டுமே கட்டப்பட்டுள்ளது. இதனால் அலுவலகப் பிரிவுகள் வெவ்வேறு இடங்களில் சிதறிக்கிடக் காரணமாவதுடன், நிர்வாக ஒருங்கிணைப்பு, மாவட்டச் செயலாளரின் நேரடி மேற்பார்வை, பொதுச் சேவைகள் மற்றும் மாவட்ட மட்டக் கூட்டங்கள் மற்றும் மாநாடுகள் என்பன சிக்கலாக்கப்படுகின்றன."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-11-24T20:51:23.292718+00:00"
-  },
-  {
-   "id": "ea73c258760c",
-   "type": "auto",
-   "title": "வைபவ் சூர்யவன்ஷி 53 பந்துகளில் 204 ரன் குவிப்பு - புதிய சாதனைகள் என்னென்ன?",
-   "summary": "ஆசிய கோப்பை ரைசிங் ஸ்டார்ஸ் தொடரில் ஐக்கிய அரபு அமீரகத்துக்கு எதிரான போட்டியில் வைபவ் சூர்யவன்ஷி பல்வேறு சாதனைகளை படைத்துள்ளார். தோஹாவில் நடைபெற்ற போட்டியில் இந்தியா ஏ அணிக்காக களமிறங்கிய அவர், 53 பந்துகளில் 204 ரன்கள் குவித்தார். இதில் 7 பவுண்டரிகளும் 28 சிக்ஸர்களும் அடக்கம். இதன்மூலம், லிஸ்ட் ஏ…",
-   "link": "https://www.bbc.com/tamil/articles/c6e3d93jkgzko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC தமிழ்",
-   "source_domain": "bbc.com",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/56a5/live/1ff67ac0-e80a-11f1-95bb-3f37d3e026b0.jpg",
-   "lang": "ta",
-   "category": "world",
-   "tags": [
-    "world"
-   ],
-   "published": "2026-11-24T14:28:55+00:00",
-   "fetched": "2026-11-24T20:46:56.311299+00:00",
-   "page_chars": 5969
-  },
-  {
-   "id": "1f6db1ad11c9",
-   "type": "auto",
-   "title": "Today’s News Digest – November 24",
-   "summary": "Today’s News Digest: Your go-to summary of the key events and headlines that shaped the day. From major developments to Continue Reading The post Today’s News Digest – November 24 appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/24/todays-news-digest-november-24/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Digest-Nov.24.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-24T13:48:39+00:00",
-   "fetched": "2026-11-24T20:46:56.311299+00:00",
-   "page_chars": 3862,
-   "ai_title": "இன்றையச் செய்திகளின் சுருக்கம் – நவம்பர் 24",
-   "title_ta": "இன்றையச் செய்திகளின் சுருக்கம் – நவம்பர் 24",
-   "ai_summary": "இன்றைய செய்திச் சுருக்கம்: இன்றைய நாளை வடிவமைத்த முக்கிய நிகழ்வுகள் மற்றும் தலைப்புச் செய்திகளின் சுருக்கம்.",
-   "ai_body": [
-    "இன்றைய செய்திச் சுருக்கம்: இன்றைய நாளை வடிவமைத்த முக்கிய நிகழ்வுகள் மற்றும் தலைப்புச் செய்திகளின் சுருக்கம். முக்கிய நிகழ்வுகளிலிருந்து முக்கியச் செய்திகள் வரை, இன்று நடந்த அனைத்தையும் ஒரே விரைவான, எளிதான வாசிப்பில் நாங்கள் உங்களுக்கு வழங்குகிறோம்.",
-    "போர்ட் சிட்டியில் உள்ள இந்த மாபெரும் குவிமாடத்தைக் கண்டீர்களா? அது எதற்காக இருக்கிறது என்பது இங்கே கொடுக்கப்பட்டுள்ளது.",
-    "தெற்காசியாவின் முதல் ஏர் டோம் கொழும்பு துறைமுக நகரத்தில் நிரப்பப்பட்டுள்ளது, இது புதுமையான நிகழ்வுத் தலத்தின் வளர்ச்சியில் ஒரு முக்கிய மைல்கல்லைக் குறிக்கிறது. 4,000 விருந்தினர்கள் வரை அமரக்கூடிய வகையில் வடிவமைக்கப்பட்டுள்ள இந்த காற்று ஆதரவு அமைப்பு, 2026 டிசம்பர் மாத இறுதிக்குள் செயல்படத் தொடங்கும் என்று எதிர்பார்க்கப்படுகிறது, மேலும் சில கட்டுமானப் பணிகள் இன்னும் முடிக்கப்பட உள்ளன."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-11-24T20:51:27.579770+00:00"
-  },
-  {
-   "id": "88500b74b154",
-   "type": "auto",
-   "title": "Indian Coast Guard Ship visits Trincomalee for joint expedition",
-   "summary": "Indian Coast Guard Ship Sujay, a Samarth-class Offshore Patrol Vessel (OPV), arrived in Trincomalee on November 23 for a stay Continue Reading The post Indian Coast Guard Ship visits Trincomalee for joint expedition appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/24/indian-coast-guard-ship-visits-trincomalee-for-joint-expedition/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-24-at-17.13.18.jpeg",
-   "lang": "en",
-   "category": "world",
-   "tags": [
-    "world",
-    "srilanka"
-   ],
-   "published": "2026-11-24T13:32:25+00:00",
-   "fetched": "2026-11-24T20:46:56.311299+00:00",
-   "page_chars": 1290
-  },
-  {
-   "id": "3684deae5cf6",
-   "type": "auto",
-   "title": "Vaibhav Sooryavanshi smashes 28-ball century and 204 in record-breaking knock",
-   "summary": "India A batter Vaibhav Sooryavanshi produced a remarkable record-breaking performance against the United Arab Emirates (UAE) in the Asia Cup Continue Reading The post Vaibhav Sooryavanshi smashes 28-ball century and 204 in record-breaking knock appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/24/vaibhav-sooryavanshi-smashes-28-ball-century-and-204-in-record-breaking-knock/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/7ba5bee9-4dce-4f75-ba3f-cf89b2572a70.jpeg",
-   "lang": "en",
-   "category": "world",
-   "tags": [
-    "world",
-    "srilanka"
-   ],
-   "published": "2026-11-24T13:27:53+00:00",
-   "fetched": "2026-11-24T20:46:56.311299+00:00",
-   "page_chars": 926
-  },
-  {
-   "id": "8c8a067cf609",
-   "type": "auto",
-   "title": "Pakistani pilot to make history as first foreign astronaut aboard China’s space station",
-   "summary": "Pakistan Air Force pilot Muhammad Zeeshan Ali is set to become the first foreign astronaut to visit China’s Tiangong space Continue Reading The post Pakistani pilot to make history as first foreign astronaut aboard China’s space station appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/24/pakistani-pilot-to-make-history-as-first-foreign-astronaut-aboard-chinas-space-station/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/8998890e-95a5-4c0b-9d5d-14c533f7f63a_24e046c0.webp",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-24T13:21:32+00:00",
-   "fetched": "2026-11-24T20:46:56.311299+00:00",
-   "page_chars": 999
-  },
-  {
-   "id": "9dac8a67e180",
-   "type": "auto",
-   "title": "Amber landslide alert issued for Kandy, Kegalle Districts",
-   "summary": "An Amber level landslide alert has been issued for seven Divisional Secretariat divisions and surrounding areas across the Kandy and Continue Reading The post Amber landslide alert issued for Kandy, Kegalle Districts appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/24/amber-landslide-alert-issued-for-kandy-kegalle-districts/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/08/Landslide-warning-1.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-24T12:56:30+00:00",
-   "fetched": "2026-11-24T20:46:56.311299+00:00",
-   "page_chars": 1294
-  },
-  {
-   "id": "6e449243d54a",
-   "type": "auto",
-   "title": "Police SI jailed for 50 years over abduction and sexual abuse of schoolgirl",
-   "summary": "A Sub-Inspector of Police has been sentenced to 50 years of rigorous imprisonment to be served within 15 years after Continue Reading The post Police SI jailed for 50 years over abduction and sexual abuse of schoolgirl appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/24/police-si-jailed-for-50-years-over-abduction-and-sexual-abuse-of-schoolgirl/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/10/court-hammer.jpg",
-   "lang": "en",
-   "category": "world",
-   "tags": [
-    "world",
-    "srilanka"
-   ],
-   "published": "2026-11-24T12:53:43+00:00",
-   "fetched": "2026-11-24T20:46:56.311299+00:00",
-   "page_chars": 912
-  },
-  {
-   "id": "88eec496a8dc",
-   "type": "auto",
-   "title": "Parents of fallen Tamil fighters honoured at Valvettithurai",
-   "summary": "Parents and next of kin of fallen Tamil fighters were honoured at Valvettithurai on Monday, in a ceremony held in the hall above the vegetable market in the urban council building. Floral tributes before the portrait of the fallen at Valvettithurai Families from across the Valvettithurai area were…",
-   "link": "http://www.tamilguardian.com/content/parents-fallen-tamil-fighters-honoured-valvettithurai",
-   "source": "Tamil Guardian",
-   "source_domain": "tamilguardian.com",
-   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/North-East/261123 Valvettithurai Maaveerar parents/261123 Valvettithurai Maaveerar parents (1).jpg",
-   "lang": "en",
-   "category": "jaffna",
-   "tags": [
-    "jaffna"
-   ],
-   "published": "2026-11-24T12:50:48+00:00",
-   "fetched": "2026-11-24T20:46:56.311299+00:00",
-   "page_chars": 1754,
-   "ai_title": "வீழ்ந்த தமிழ்ப் போராளிகளின் பெற்றோர்கள் வல்வெட்டித்துறையில் கௌரவிக்கப்பட்டனர்",
-   "title_ta": "வீழ்ந்த தமிழ்ப் போராளிகளின் பெற்றோர்கள் வல்வெட்டித்துறையில் கௌரவிக்கப்பட்டனர்",
-   "ai_summary": "தியாகம் செய்த தமிழ்ப் போராளிகளின் பெற்றோர்களும் நெருங்கிய உறவினர்களும் திங்கட்கிழமை வல்வெட்டித்துறையில், நகர சபைக் கட்டிடத்தில் உள்ள காய்கறிச் சந்தைக்கு மேலே உள்ள மண்டபத்தில் நடைபெற்ற விழாவில் கௌரவிக்கப்பட்டனர்.",
-   "ai_body": [
-    "தியாகம் செய்த தமிழ்ப் போராளிகளின் பெற்றோர்களும் நெருங்கிய உறவினர்களும் திங்கட்கிழமை வல்வெட்டித்துறையில், நகர சபைக் கட்டிடத்தில் உள்ள காய்கறிச் சந்தைக்கு மேலே உள்ள மண்டபத்தில் நடைபெற்ற விழாவில் கௌரவிக்கப்பட்டனர். வல்வெட்டித்துறையில் வீழ்ந்தவர்களின் உருவப்படத்திற்கு முன் மலர் அஞ்சலி வல்வெட்டித்துறைப் பிராந்தியம் முழுவதிலுமிருந்து குடும்பங்கள் நிகழ்வுக்கு அழைக்கப்பட்டிருந்தனர், அங்கு அவர்களுக்கு மரியாதை செலுத்தப்பட்டது.",
-    "வீர மரணமடைந்தவர்களின் உருவப்படங்களுக்கு முன் மலர்கள் வைக்கப்பட்டது. இதற்கு முன்னர், வல்வெட்டித்துறைக் பேருந்து நிலையத்தில் வீர மரணமடைந்தவர்களின் பொது உருவப்படத்திற்கு மாலை அணிவிக்கப்பட்டு, தீபம் ஏற்றப்பட்டது.",
-    "பின்னர், பெற்றோர்களும் நெருங்கிய உறவினர்களும் மங்கள வாத்தியங்கள் முழங்க ஊர்வலமாக நிகழ்வு நடைபெறும் இடத்திற்கு அழைத்து வரப்பட்டனர்."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-11-24T20:51:04.702379+00:00"
-  },
-  {
-   "id": "f323b300d912",
-   "type": "auto",
-   "title": "Thaiyiddy landowners protest for a second day over illegal vihara",
-   "summary": "Landowners protest beneath the vihara signboard at Thaiyiddy Landowners at Thaiyiddy held a second day of protest on Tuesday, demanding the return of the land on which an illegal Buddhist vihara has been raised, days before they are due to put their case to the Sri Lankan government in Colombo. The…",
-   "link": "http://www.tamilguardian.com/content/thaiyiddy-landowners-protest-second-day-over-illegal-vihara",
-   "source": "Tamil Guardian",
-   "source_domain": "tamilguardian.com",
-   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/North-East/261124 Thaiyiddy protest second day/261124 Thaiyiddy protest second day (1).jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka",
-    "jaffna"
-   ],
-   "published": "2026-11-24T12:49:55+00:00",
-   "fetched": "2026-11-24T20:46:56.311299+00:00",
-   "page_chars": 1999
-  },
-  {
-   "id": "f370b33c388e",
-   "type": "auto",
-   "title": "Vaibhav Sooryavanshi slams fastest 100 and 200 in List A cricket",
-   "summary": "Vaibhav Sooriyavanshi has broken the records for the fastest century and double-century in List A cricket during an astonishing innings of 204 off 53 balls for India A against UAE in the Asia Cup Rising Stars group fixture in Doha. The 15-year-old batter got to his hundred off 28 balls, breaking…",
-   "link": "http://island.lk/vaibhav-sooryavanshi-slams-fastest-100-and-200-in-list-a-cricket/",
-   "source": "The Island",
-   "source_domain": "island.lk",
-   "image": "http://island.lk/wp-content/uploads/2026/11/424284.6.jpg",
-   "lang": "en",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "world",
-    "srilanka"
-   ],
-   "published": "2026-11-24T12:48:09+00:00",
-   "fetched": "2026-11-24T20:46:56.311299+00:00",
-   "page_chars": 6913
-  },
-  {
-   "id": "a7c267d1531a",
-   "type": "auto",
-   "title": "No tsunami threat to Sri Lanka following magnitude 6.5 earthquake in Indian Ocean",
-   "summary": "Sri Lanka’s authorities have confirmed that there is no tsunami threat to the country following a magnitude 6.5 earthquake reported Continue Reading The post No tsunami threat to Sri Lanka following magnitude 6.5 earthquake in Indian Ocean appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/24/no-tsunami-threat-to-sri-lanka-following-magnitude-6-5-earthquake-in-indian-ocean/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/c0de097b-fddf-4b64-86d7-db4cc836b9ad.jpeg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka",
-    "world"
-   ],
-   "published": "2026-11-24T12:29:31+00:00",
-   "fetched": "2026-11-24T20:46:56.311299+00:00",
-   "page_chars": 564
-  },
-  {
-   "id": "adf12c9b5d72",
-   "type": "auto",
-   "title": "Sri Lanka temporarily allows eligible travellers to fly without prior ETA amid website maintenance",
-   "summary": "Foreign travellers eligible for a temporary waiver may board flights to Sri Lanka without prior Electronic Travel Authorization (ETA) approval Continue Reading The post Sri Lanka temporarily allows eligible travellers to fly without prior ETA amid website maintenance appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/24/sri-lanka-temporarily-allows-eligible-travellers-to-fly-without-prior-eta-amid-website-maintenance/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Airport-Arrival-and-Immigration-Guidance.png",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-24T12:22:23+00:00",
-   "fetched": "2026-11-24T20:46:56.311299+00:00",
-   "page_chars": 1055
-  },
-  {
-   "id": "e00c4ae9bde0",
-   "type": "auto",
-   "title": "'திருப்பரங்குன்றம் மலை உச்சியில் இருப்பது சர்வே தூண்' - தமிழக அரசின் ஆய்வறிக்கை கூறுவது என்ன?",
-   "summary": "திருப்பரங்குன்றம் மலையில் தர்காவுக்கு அருகே உள்ள சர்ச்சைக்குரிய கல் தூண், ஆங்கிலேயர் ஆட்சிக்காலத்தில் நிலப்பரப்பை அளப்பதற்காக அமைக்கப்பட்ட முக்கோணவியல் நில அளவைத் தூண் (GTS) எனத் தமிழ்நாடு அரசின் ஆய்வறிக்கை தெரிவிக்கிறது. நில அளவை மற்றும் தொல்லியல் துறைகள் இணைந்து தயாரித்த 2026 அறிக்கையில்…",
-   "link": "https://www.bbc.com/tamil/articles/cm62p8p2x480o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC தமிழ்",
-   "source_domain": "bbc.com",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/90fd/live/04ee82e0-e800-11f1-ab60-79086b6495b8.jpg",
-   "lang": "ta",
-   "category": "world",
-   "tags": [
-    "world"
-   ],
-   "published": "2026-11-24T12:13:25+00:00",
-   "fetched": "2026-11-24T20:46:56.311299+00:00",
-   "page_chars": 8000
-  },
-  {
-   "id": "98a45032d7b8",
-   "type": "auto",
-   "title": "When to watch today’s supermoon in Sri Lanka",
-   "summary": "This is the 12th Full Moon of 2026, and it reaches its exact peak around 8:24 p.m. Sri Lanka time Continue Reading The post When to watch today’s supermoon in Sri Lanka appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/24/when-to-watch-todays-supermoon-in-sri-lanka/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/IMG_4609.jpeg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-24T11:20:02+00:00",
-   "fetched": "2026-11-24T20:46:56.311299+00:00",
-   "page_chars": 1338
-  },
-  {
-   "id": "5fd644560c1e",
-   "type": "auto",
-   "title": "Bangladesh’s ex-PM Sheikh Hasina says she plans to return on 16 December",
-   "summary": "Bangladesh’s former prime minister Sheikh Hasina has said she plans to return home on 16 December, more than two years after a popular uprising forced her from power. Hasina, who has lived in exile in Delhi since August 2024, has asked the Bangladeshi government to fly her back to Dhaka, her…",
-   "link": "http://island.lk/bangladeshs-ex-pm-sheikh-hasina-says-she-plans-to-return-on-16-december/",
-   "source": "The Island",
-   "source_domain": "island.lk",
-   "image": "http://island.lk/wp-content/uploads/2026/11/b1f565b0-e7c1-11f1-b55c-09f84acff1b4.jpg.webp",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-24T10:32:20+00:00",
-   "fetched": "2026-11-24T20:46:56.311299+00:00",
-   "page_chars": 8000
-  },
-  {
-   "id": "166cef2f5759",
-   "type": "auto",
-   "title": "காவல்துறை பாதுகாப்பு வளையத்தில் திருப்பரங்குன்றம் - இன்று தீபம் ஏற்றுவது எங்கே? கள நிலவரம்",
-   "summary": "திருப்பரங்குன்றம் மலை மீதுள்ள உச்சிப்பிள்ளையார் கோவில் தீப மண்டபத்தில் இந்தாண்டும் வழக்கம் போல் கார்த்திகை தீப நாளான இன்று தீபம் ஏற்றப்பட்டுள்ளது. ஆண்டுதோறும் வழக்கம்போல் ஏற்றப்படும் உச்சி பிள்ளையார் கோவிலில் உள்ள தீப மண்டபத்தில் கொப்பரையில் மகா தீபம் ஏற்றப்பட்டது. அரோகரா பக்தி முழக்கம் முழங்க சாமி…",
-   "link": "https://www.bbc.com/tamil/articles/cm36g5966w7po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC தமிழ்",
-   "source_domain": "bbc.com",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6c51/live/486ab9f0-e7ef-11f1-8b26-c1adae33e7f2.jpg",
-   "lang": "ta",
-   "category": "world",
-   "tags": [
-    "world"
-   ],
-   "published": "2026-11-24T10:17:58+00:00",
-   "fetched": "2026-11-24T10:18:01.282569+00:00",
-   "page_chars": 8000
-  },
-  {
-   "id": "2cbd3138ec66",
-   "type": "auto",
-   "title": "CCTV captures man stealing from Colombo gold shops; suspect arrested",
-   "summary": "A 37-year-old man has been arrested in Colombo over a series of gold jewellery thefts worth nearly Rs. 2 million Continue Reading The post CCTV captures man stealing from Colombo gold shops; suspect arrested appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/24/cctv-captures-man-stealing-from-colombo-gold-shops-suspect-arrested/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/IMG_4604.jpeg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-24T10:15:22+00:00",
-   "fetched": "2026-11-24T10:18:01.282569+00:00",
-   "page_chars": 1672
-  },
-  {
-   "id": "5f976225882e",
-   "type": "auto",
-   "title": "Malaysia set to return thousands of Rohingya refugees to Myanmar",
-   "summary": "Malaysia will send more than 6,500 Rohingya refugees back to Myanmar in a new round of repatriations, said Prime Minister Anwar Ibrahim. The announcement on Tuesday comes five days after the International Court of Justice in The Hague ruled that Myanmar’s security forces committed genocide against…",
-   "link": "http://island.lk/pacific-europe-latin-america-us-canada-news-malaysia-set-to-return-thousands-of-rohingya-refugees-to-myanmar/",
-   "source": "The Island",
-   "source_domain": "island.lk",
-   "image": "http://island.lk/wp-content/uploads/2026/11/afp_6b05316ceb28-1795502444.webp",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-24T10:15:00+00:00",
-   "fetched": "2026-11-24T20:46:56.311299+00:00",
-   "page_chars": 8000
-  },
-  {
-   "id": "3e0621dae65a",
-   "type": "auto",
-   "title": "வெளிநாட்டுத் பயங்கரவாதப் போராளிகளைத் தடுக்கும் சட்டமூலம் பாராளுமன்றத்தில் நிறைவேற்றம்",
-   "summary": "வெளிநாட்டுத் பயங்கரவாதப் போராளிகளைத் தடுக்கும் சட்டமூலம் திருத்தங்கள் மற்றும் வாக்கெடுப்பின்றி நேற்று திங்கட்கிழமை (23) பாராளுமன்றத்தில் நிறைவேற்றப்பட்டுள்ளது. மாலை 6.00 மணி முதல் 6.30 மணி வரை நடைபெற்ற இரண்டாம் வாசிப்பு விவாதத்தைத் தொடர்ந்து இந்தச் சட்டமூலம் அங்கீகரிக்கப்பட்டது. இதேவேளை, நேற்று…",
-   "link": "https://www.virakesari.lk/article/267924",
-   "source": "வீரகேசரி",
-   "source_domain": "virakesari.lk",
-   "image": "https://cdn.virakesari.lk/uploads/post/featured_image/267924/thumb_large_421.jpg",
-   "lang": "ta",
-   "category": "srilanka",
-   "tags": [
-    "srilanka",
-    "jaffna"
-   ],
-   "published": "2026-11-24T10:08:00+00:00",
-   "fetched": "2026-11-24T10:18:01.282569+00:00",
-   "page_fails": 2
-  },
-  {
-   "id": "8953e754e18d",
-   "type": "auto",
-   "title": "Cabinet greenlights MoU to strengthen Sri Lanka Customs through UK technical support",
-   "summary": "",
-   "link": "https://adaderana.lk/news/252202",
-   "source": "Ada Derana",
-   "source_domain": "adaderana.lk",
-   "image": "https://media.adaderanaenglish.lk/articles/252202/MediaFile_20261124_101142_394.jpeg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-24T10:07:02+00:00",
-   "fetched": "2026-11-24T10:18:01.282569+00:00",
-   "page_chars": 3418,
-   "page_fails": 2
   }
  ]
 }
