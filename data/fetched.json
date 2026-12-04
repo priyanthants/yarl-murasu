@@ -1,6 +1,1031 @@
 {
- "updated": "2026-12-03T04:10:04.049678+00:00",
+ "updated": "2026-12-04T05:29:05.503841+00:00",
  "items": [
+  {
+   "id": "b0f2348b269e",
+   "type": "auto",
+   "title": "Dollar Rate today: Sri Lankan Rupee appreciates slightly against USD",
+   "summary": "By Newswire Editorial The Sri Lankan Rupee has appreciated slightly against the US Dollar at commercial banks in Sri Lanka Continue Reading The post Dollar Rate today: Sri Lankan Rupee appreciates slightly against USD appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/04/dollar-rate-today-sri-lankan-rupee-appreciates-slightly-against-usd-6/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/08/dollar-image.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka",
+    "world"
+   ],
+   "published": "2026-12-04T05:15:19+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 928
+  },
+  {
+   "id": "de5188a7dbb1",
+   "type": "auto",
+   "title": "Priority ID cards, QR code-based assessment system introduced for persons with disabilities",
+   "summary": "By Newswire Editorial A special priority identification card for persons with disabilities and a QR code-based system for their assessment Continue Reading The post Priority ID cards, QR code-based assessment system introduced for persons with disabilities appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/04/priority-id-cards-qr-code-based-assessment-system-introduced-for-persons-with-disabilities/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Harini-Amarasuriya-disability.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-04T05:03:23+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 2144
+  },
+  {
+   "id": "fd6d73e2b2d0",
+   "type": "auto",
+   "title": "Port Elevated Access Road to be extended beyond Moratuwa within 2–3 years",
+   "summary": "By Newswire Editorial The government plans to extend the Port Elevated Access Road to Marine Drive and further beyond Moratuwa Continue Reading The post Port Elevated Access Road to be extended beyond Moratuwa within 2–3 years appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/04/port-elevated-access-road-to-be-extended-beyond-moratuwa-within-2-3-years/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Bimal-Rathnayake.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-04T04:53:05+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 1458
+  },
+  {
+   "id": "3fb59f3a4aea",
+   "type": "auto",
+   "title": "Hyundai, Kia & 3 other automakers recall over 94,000 vehicles",
+   "summary": "5 major automakers, including Hyundai and Kia, are recalling a combined 94,584 vehicles in South Korea due to various manufacturing Continue Reading The post Hyundai, Kia & 3 other automakers recall over 94,000 vehicles appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/04/hyundai-kia-3-other-automakers-recall-over-94000-vehicles/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261204_124630_ChatGPT.jpg",
+   "lang": "en",
+   "category": "world",
+   "tags": [
+    "world",
+    "srilanka"
+   ],
+   "published": "2026-12-04T04:47:45+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 1784
+  },
+  {
+   "id": "bdaa46269c28",
+   "type": "auto",
+   "title": "Global oil prices fall : New update",
+   "summary": "Brent crude oil futures settled about $2 per barrel lower on Thursday as rising US inventories and record domestic production Continue Reading The post Global oil prices fall : New update appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/04/global-oil-prices-fall-new-update/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/oil-tanker.jpg",
+   "lang": "en",
+   "category": "world",
+   "tags": [
+    "world",
+    "srilanka"
+   ],
+   "published": "2026-12-04T04:40:14+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 3597
+  },
+  {
+   "id": "2d1764bf4fc8",
+   "type": "auto",
+   "title": "Online tax filing racket: Taxpayers charged up to Rs. 20,000, union reveals",
+   "summary": "By Newswire Editorial The Inland Revenue Service Union has raised concerns over an alleged racket involving third-party service providers charging Continue Reading The post Online tax filing racket: Taxpayers charged up to Rs. 20,000, union reveals appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/04/online-tax-filing-racket-taxpayers-charged-up-to-rs-20000-union-reveals/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/inland-revenue-online-tax-filing.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-04T04:28:57+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 1481
+  },
+  {
+   "id": "093ee1647862",
+   "type": "auto",
+   "title": "Fit but not allowed to play domestic cricket ? Tharanga questions SLC over Lahiru Kumara",
+   "summary": "Former Sri Lanka chief selector and current NCC Cricket Committee member Upul Tharanga has questioned Sri Lanka Cricket’s (SLC) workload Continue Reading The post Fit but not allowed to play domestic cricket ? Tharanga questions SLC over Lahiru Kumara appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/04/fit-but-not-allowed-to-play-domestic-cricket-tharanga-questions-slc-over-lahiru-kumara/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261204_122258_Editor-Lite.jpg",
+   "lang": "en",
+   "category": "sports",
+   "tags": [
+    "sports",
+    "srilanka"
+   ],
+   "published": "2026-12-04T04:23:42+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 810
+  },
+  {
+   "id": "84f4d5a80dc8",
+   "type": "auto",
+   "title": "Suspect arrested over Rs. 2 million investment fraud involving private company",
+   "summary": "By Newswire Editorial A suspect has been arrested in connection with an alleged financial fraud involving Rs. 2 million invested Continue Reading The post Suspect arrested over Rs. 2 million investment fraud involving private company appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/04/suspect-arrested-over-rs-2-million-investment-fraud-involving-private-company/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Pvt-company-fraud.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-04T04:21:06+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 587
+  },
+  {
+   "id": "6717aee4ed7d",
+   "type": "auto",
+   "title": "Four foreign tourists rescued from drowning off Ahungalla and Hikkaduwa beaches",
+   "summary": "By Newswire Editorial Four foreign nationals have been rescued from drowning by Police Lifesaving Units in two separate incidents reported Continue Reading The post Four foreign tourists rescued from drowning off Ahungalla and Hikkaduwa beaches appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/04/four-foreign-tourists-rescued-from-drowning-off-ahungalla-and-hikkaduwa-beaches/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Drowning-Police.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-04T04:12:25+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 1023
+  },
+  {
+   "id": "bd7d6450506a",
+   "type": "auto",
+   "title": "Rs. 110 million in unpaid gems lands two suspects in Police custody",
+   "summary": "By Newswire Editorial Two suspects have been arrested in connection with two separate incidents of alleged financial fraud involving the Continue Reading The post Rs. 110 million in unpaid gems lands two suspects in Police custody appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/04/rs-110-million-in-unpaid-gems-lands-two-suspects-in-police-custody/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/gem-stone-fraud.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-04T04:05:06+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 847
+  },
+  {
+   "id": "9dd5645193de",
+   "type": "auto",
+   "title": "Central Bank warns of fake AI-generated videos impersonating CBSL Governor",
+   "summary": "By Newswire Editorial The Central Bank of Sri Lanka (CBSL) has warned the public against fake AI-generated videos and advertisements Continue Reading The post Central Bank warns of fake AI-generated videos impersonating CBSL Governor appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/04/central-bank-warns-of-fake-ai-generated-videos-impersonating-cbsl-governor/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/CBSL-fake-news-1.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-04T04:00:56+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 286
+  },
+  {
+   "id": "1257a693768b",
+   "type": "auto",
+   "title": "Sri Lankan-developed graphite technology deployed in Muthuwella oil spill clean-up",
+   "summary": "By Newswire Editorial Oil-adsorbent products developed using Sri Lankan graphite-based technology have been deployed in the oil spill clean-up operation Continue Reading The post Sri Lankan-developed graphite technology deployed in Muthuwella oil spill clean-up appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/04/sri-lankan-developed-graphite-technology-deployed-in-muthuwella-oil-spill-clean-up/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/SLINTEC-Muthuwela-oil-spill.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-04T03:57:16+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 1932
+  },
+  {
+   "id": "6a1eed5e108c",
+   "type": "auto",
+   "title": "Sri Lanka’s Kaitlyn De Zilwa breaks decade-old national swimming record",
+   "summary": "By Newswire Editorial Sri Lanka’s Kaitlyn De Zilwa has set a new national short course record in the women’s 50-metre Continue Reading The post Sri Lanka’s Kaitlyn De Zilwa breaks decade-old national swimming record appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/04/sri-lankas-kaitlyn-de-zilwa-breaks-decade-old-national-swimming-record/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Kaitlyn-De-Zilwa.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-04T03:52:24+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 1453
+  },
+  {
+   "id": "e97d49d0dc6d",
+   "type": "auto",
+   "title": "Government dental surgeons to stage 24-hour strike in three provinces today",
+   "summary": "By Newswire Editorial The Government Dental Surgeons’ Association (GDSA) has announced a 24-hour trade union action in the Central, Eastern Continue Reading The post Government dental surgeons to stage 24-hour strike in three provinces today appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/04/government-dental-surgeons-to-stage-24-hour-strike-in-three-provinces-today/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Dental-Surgeons-strike.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-04T03:25:03+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 1248
+  },
+  {
+   "id": "5c18ceb8d71a",
+   "type": "auto",
+   "title": "Colombo Municipal Council’s 2027 Budget passed with majority of 8 votes",
+   "summary": "By Newswire Editorial The 2027 Budget of the Colombo Municipal Council (CMC) has been passed with a majority of eight Continue Reading The post Colombo Municipal Council’s 2027 Budget passed with majority of 8 votes appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/04/colombo-municipal-councils-2027-budget-passed-with-majority-of-8-votes/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/CMC-Budget.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-04T03:16:31+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 522
+  },
+  {
+   "id": "2e5b83c482e1",
+   "type": "auto",
+   "title": "Low-pressure system: Naval and fishing communities advised to remain vigilant",
+   "summary": "By Newswire Editorial The Department of Meteorology has advised naval and fishing communities operating in the deep and shallow sea Continue Reading The post Low-pressure system: Naval and fishing communities advised to remain vigilant appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/04/low-pressure-system-naval-and-fishing-communities-advised-to-remain-vigilant/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/weather-sea.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-04T03:04:54+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 1309
+  },
+  {
+   "id": "8b311cb48fde",
+   "type": "auto",
+   "title": "\"ஷேக் ஹசீனா நாடு திரும்பினால் மரண தண்டனை நிறைவேற்றப்படுவது நேரலையில் ஒளிபரப்பப்படும்\": வங்கதேச பிரதமரின் உதவியாளர்",
+   "summary": "இந்தியாவில் இருந்து வங்கதேசத்துக்கு முன்னாள் பிரதமர் ஷேக் ஹசீனா திரும்பினால், அவருக்கு விதிக்கப்பட்ட மரண தண்டனையை நிறைவேற்றுவதற்கான ஏற்பாடுகள் செய்யப்பட்டுள்ளதாக வங்கதேச பிரதமர் தாரிக் ரஹ்மானின் அரசியல் உதவியாளர் முகமது ரஷித் கான் புதன்கிழமையன்று தெரிவித்தார்.",
+   "link": "https://www.bbc.com/tamil/articles/c8x2rx6kxpl4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC தமிழ்",
+   "source_domain": "bbc.com",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/450f/live/77645010-eeff-11f1-99b6-a35a62fa4264.jpg",
+   "lang": "ta",
+   "category": "srilanka",
+   "tags": [
+    "srilanka",
+    "world"
+   ],
+   "published": "2026-12-04T03:00:29+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 7156
+  },
+  {
+   "id": "44f8e5590b62",
+   "type": "auto",
+   "title": "Heavy rain above 100 mm expected as low-pressure area moves closer to Sri Lanka",
+   "summary": "By Newswire Editorial The Department of Meteorology says heavy rainfall exceeding 100 mm is likely in several parts of Sri Continue Reading The post Heavy rain above 100 mm expected as low-pressure area moves closer to Sri Lanka appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/04/heavy-rain-above-100-mm-expected-as-low-pressure-area-moves-closer-to-sri-lanka/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Rain-weather-1.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-04T02:58:37+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 1452
+  },
+  {
+   "id": "de1802795324",
+   "type": "auto",
+   "title": "China’s Jetour T2 launched in India under JSW’s own brand",
+   "summary": "Indian conglomerate JSW Group has launched its first own-brand vehicle, the Combat SUV, based on the Jetour T2 developed by Continue Reading The post China’s Jetour T2 launched in India under JSW’s own brand appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/04/chinas-jetour-t2-launched-in-india-under-jsws-own-brand/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261204_104100_Instagram.jpg",
+   "lang": "en",
+   "category": "world",
+   "tags": [
+    "world",
+    "srilanka"
+   ],
+   "published": "2026-12-04T02:41:48+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 1068
+  },
+  {
+   "id": "76ec275e7344",
+   "type": "auto",
+   "title": "Heavy showers above 100 mm are likely at some places in the Eastern and Uva provinces and in Polonnaruwa, Hambantota, Matale and Nuwara-Eliya districts.",
+   "summary": "WEATHER FORECAST FOR 04 December 2026 Issued at 05.30 a.m. on 04 December 2026 by the Department of Meteorology The Northeast monsoon condition is gradually establishing over the island. The low-pressure area in the lower atmosphere, located to the southeast of Sri Lanka, is expected to move…",
+   "link": "http://island.lk/heavy-showers-above-100-mm-are-likely-at-some-places-in-the-eastern-and-uva-provinces-and-in-polonnaruwa-hambantota-matale-and-nuwara-eliya-districts/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/07/Weather-1.png",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-04T02:30:23+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 5161
+  },
+  {
+   "id": "6efdf808ecb2",
+   "type": "auto",
+   "title": "\"அப்பா, எனக்குப் பயமாக இருக்கிறது\": ஹூத்தி தாக்குதலால் சௌதி அரேபியாவில் அச்சுறுத்தலை எதிர்கொள்ளும் மக்கள்",
+   "summary": "ஏமனில் உள்நாட்டுப் போர் தீவிரமடைந்துள்ள நிலையில், ஹூத்திகளின் ட்ரோன் மற்றும் ஏவுகணைத் தாக்குதல்கள் சௌதி அரேபியாவின் ரியாத் உள்ளிட்ட நகரங்களையும் குறிவைக்கின்றன. விமான நிலையங்கள், எண்ணெய் நிறுவனங்கள், முக்கியக் கட்டடங்கள் தாக்குதலுக்கு உள்ளாகியுள்ளன. இதனால் விமானப் போக்குவரத்தும் பாதிக்கப்பட்டுள்ளது.",
+   "link": "https://www.bbc.com/tamil/articles/c9zr54n052ndo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC தமிழ்",
+   "source_domain": "bbc.com",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4367/live/ac679fe0-ef15-11f1-99a1-253766e7ad8b.jpg",
+   "lang": "ta",
+   "category": "world",
+   "tags": [
+    "world"
+   ],
+   "published": "2026-12-04T02:27:33+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "abb35aabc20e",
+   "type": "auto",
+   "title": "உணவுக் கட்டுப்பாட்டில் 'சீட் டே': பலன் தருமா அல்லது எதிர்மறையான விளைவுகளை ஏற்படுத்துமா?",
+   "summary": "நீங்கள் உணவுக்கட்டுப்பாட்டைப் பின்பற்றியிருந்தாலோ அல்லது ஆன்லைனில் 'ஒரு நாளில் நான் என்ன சாப்பிடுகிறேன்' (#WIEIAD) போன்ற காணொளிகளைப் பார்த்திருந்தாலோ, 'சீட் டே' (cheat day) என்ற கருத்தைப் பற்றி நீங்கள் கேள்விப்பட்டிருப்பீர்கள். அதாவது, வாரத்தில் ஆறு நாட்கள் நீங்கள் தேர்ந்தெடுத்த உணவுக்…",
+   "link": "https://www.bbc.com/tamil/articles/cxj05n2r0d10o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC தமிழ்",
+   "source_domain": "bbc.com",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2079/live/cf7fa1d0-ef01-11f1-99a1-253766e7ad8b.jpg",
+   "lang": "ta",
+   "category": "world",
+   "tags": [
+    "world"
+   ],
+   "published": "2026-12-04T01:24:10+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 6129
+  },
+  {
+   "id": "f0315dba92cc",
+   "type": "auto",
+   "title": "COPF proposes uniform remuneration for members of all commissions",
+   "summary": "Salaries paid to members of all commissions should be standardised, Chairman of the Committee on Public Finance (COPF) Dr. Harsha de Silva has proposed. Dr. de Silva told Parliament yesterday that there were disparities in the monthly payments made to members of different commissions, with some…",
+   "link": "http://island.lk/copf-proposes-uniform-remuneration-for-members-of-all-commissions/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/12/COPF-proposes-750x600.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-04T00:06:16+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 6709
+  },
+  {
+   "id": "a1e7daee2a0a",
+   "type": "auto",
+   "title": "Sajith raises question of privilege over Minister Vidyarathna’s remarks",
+   "summary": "Opposition and SJB Leader Sajith Premadasa yesterday raised a question of privilege in Parliament over remarks made by Minister Samantha Vidyarathna regarding an alleged commemoration of the members of a banned organisation, at an opposition party office within the parliamentary complex. Premadasa…",
+   "link": "http://island.lk/sajith-raises-question-of-privilege-over-minister-vidyarathnas-remarks/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/12/Sajith-raises-question.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-04T00:05:28+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 6703
+  },
+  {
+   "id": "84b9eb824cf5",
+   "type": "auto",
+   "title": "Case against businessman Mohamed Ibrahim and two sons for withholding Easter attack info",
+   "summary": "The Colombo High Court yesterday fixed 16 Feb,, 2027 for further hearing of a case against Dematagoda-based businessman Mohamed Ibrahim and two of his sons, who are accused of withholding information about the 2019 Easter Sunday terrorist attacks from security authorities. The case was taken up…",
+   "link": "http://island.lk/case-against-businessman-mohamed-ibrahim-and-two-sons-for-withholding-easter-attack-info/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/12/Case-against-businessman.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-04T00:04:25+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 6554
+  },
+  {
+   "id": "7101a18edb6f",
+   "type": "auto",
+   "title": "Negombo HC orders suspension of transactions involving property allegedly acquired with drug money",
+   "summary": "The Negombo High Court has ordered a six-month suspension of transactions involving a property allegedly acquired by an organised criminal gang member using proceeds from drug trafficking. According to the Police Media Division, the property comprises a house and a 16-perch plot of land registered…",
+   "link": "http://island.lk/negombo-hc-orders-suspension-of-transactions-involving-property-allegedly-acquired-with-drug-money/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/12/Negombo-HC-orders.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-04T00:01:23+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 7649
+  },
+  {
+   "id": "5d8aa74cf108",
+   "type": "auto",
+   "title": "Education reform: Where we went wrong and the way forward",
+   "summary": "Challenges facing school, higher and technical education in Sri Lanka and changes required By Professor Ranjith Bandara The success of education reform cannot be judged simply by whether new curricula have been introduced. We must ask whether children have the teachers, facilities and fair…",
+   "link": "http://island.lk/education-reform-where-we-went-wrong-and-the-way-forward/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/12/education.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-03T23:55:13+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "434c79e1ddf1",
+   "type": "auto",
+   "title": "Dr. Indrajit Coomaraswamy urges SL to guard macro gains and accelerate structural reforms",
+   "summary": "by Sanath Nanayakkare As Sri Lanka transitions from hard-won macroeconomic stabilisation toward long-term economic transformation following the presentation of the 2027 Budget, former Central Bank Governor Dr. Indrajit Coomaraswamy cautioned that the country must fiercely safeguard its newly…",
+   "link": "http://island.lk/dr-indrajit-coomaraswamy-urges-sl-to-guard-macro-gains-and-accelerate-structural-reforms/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/12/Dr.-Indrajit.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-03T23:55:10+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "19f2dbb20477",
+   "type": "auto",
+   "title": "Navy seizes two Indian fishing dhows off Jaffna",
+   "summary": "The Navy seized two Indian fishing dhows and arrested seven Indian fishermen for allegedly engaging in illegal fishing in Sri Lankan territorial waters off Kovilan, Jaffna, early yesterday (03). The Navy said the two dhows had crossed the International Maritime Boundary Line (IMBL) and entered Sri…",
+   "link": "http://island.lk/navy-seizes-two-indian-fishing-dhows-off-jaffna/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/12/Navy-seizes.jpg",
+   "lang": "en",
+   "category": "jaffna",
+   "tags": [
+    "jaffna",
+    "srilanka",
+    "world"
+   ],
+   "published": "2026-12-03T23:45:59+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 6861,
+   "ai_thin": true,
+   "ai_thin_chars": 6861
+  },
+  {
+   "id": "190edc7543c1",
+   "type": "auto",
+   "title": "James Bond’s final mission: A jolly good read",
+   "summary": "Tales of Mystery and Suspense 31 by Prof. Rajiva Wijesinha When I was checking on the books about Bulldog Drummond, which I wrote about last week, I found a review of the Fairlie versions which ended by saying that, after Hands Off Bulldog Drummond! Fairlie was to soldier on for another two novels…",
+   "link": "http://island.lk/james-bonds-final-mission-a-jolly-good-read/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/12/rajiva-mage-1.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-03T23:45:48+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "2db9a3d48359",
+   "type": "auto",
+   "title": "Friedrich Bernhard Riemann: A testament to the creative power of human mind",
+   "summary": "By Prof.Kirthi Tennakone Turkish American mathematician Levant Apogee, working at the Anthropic AI company, tantalised the world on 20 November 2026, announcing that he had proved the Riemann hypothesis. Who is Riemann? And why is the hypothesis named after him so astounding? Friedrich Bernhard…",
+   "link": "http://island.lk/friedrich-bernhard-riemann-a-testament-to-the-creative-power-of-human-mind/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/12/Friedrich-Bernhard.jpg",
+   "lang": "en",
+   "category": "world",
+   "tags": [
+    "world",
+    "srilanka"
+   ],
+   "published": "2026-12-03T23:45:22+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "c7519013bcce",
+   "type": "auto",
+   "title": "Minister Wasantha Samarasinghe under fire over killing wild elephant remarks",
+   "summary": "Minister Wasantha Samarasinghe has drawn criticism from environmental advocates and opposition activists following remarks about wild elephants captured on camera Continue Reading The post Minister Wasantha Samarasinghe under fire over killing wild elephant remarks appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/03/minister-wasantha-samarasinghe-under-fire-over-killing-wild-elephant-remarks/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261204_014124_Facebook.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-03T17:50:23+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 1584
+  },
+  {
+   "id": "90dd7834a344",
+   "type": "auto",
+   "title": "What President AKD told IMF: 9 Key commitments revealed in Letter of Intent",
+   "summary": "President Anura Kumara Dissanayake has assured the International Monetary Fund (IMF) that Sri Lanka will remain committed to its economic Continue Reading The post What President AKD told IMF: 9 Key commitments revealed in Letter of Intent appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/03/what-president-akd-told-imf-9-key-commitments-revealed-in-letter-of-intent/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261204_013410_Editor-Lite.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-03T17:37:55+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 3096
+  },
+  {
+   "id": "7719f242a798",
+   "type": "auto",
+   "title": "தொகுதி மறுவரையறை மசோதாக்கள்: திமுகவின் நிலைப்பாடு முதல் நாடாளுமன்ற வாக்கெடுப்பு வரை நடந்தது என்ன?",
+   "summary": "தொகுதி மறுவரையறை மற்றும் மகளிர் இடஒதுக்கீடு தொடர்பாக மத்திய அரசு கொண்டுவந்த அரசியலமைப்புச் சட்டத் திருத்த மசோதா, வியாழக்கிழமையன்று (டிசம்பர் 3) மாநிலங்களவையிலும் மூன்றில் இரண்டு பங்கு பெரும்பான்மையுடன் நிறைவேற்றப்பட்டது.",
+   "link": "https://www.bbc.com/tamil/articles/cmwy91nnv0r9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC தமிழ்",
+   "source_domain": "bbc.com",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0142/live/a4678a70-ef2a-11f1-9997-39ed46de714d.jpg",
+   "lang": "ta",
+   "category": "srilanka",
+   "tags": [
+    "srilanka",
+    "world"
+   ],
+   "published": "2026-12-03T16:21:09+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "c9887fedcf33",
+   "type": "auto",
+   "title": "திமுகவுடனான உறவு மீண்டும் சீராகுமா? ஸ்டாலின், இந்தியா கூட்டணி குறித்து ராகுல் காந்தி கூறியது என்ன?",
+   "summary": "காங்கிரஸ் எம்.பி.யும் மக்களவை எதிர்க்கட்சித் தலைவருமான ராகுல் காந்தி, தொகுதி மறுவரையறை மசோதாக்கள் மீது நாடாளுமன்றத்தில் வாக்கெடுப்பு நடைபெற்றதைத் தொடர்ந்து, வியாழக்கிழமை செய்தியாளர் சந்திப்பை நடத்தினார்.",
+   "link": "https://www.bbc.com/tamil/articles/cmd71zel4e9jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC தமிழ்",
+   "source_domain": "bbc.com",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/714a/live/bc04ad40-ef19-11f1-be7b-cbbb60768047.jpg",
+   "lang": "ta",
+   "category": "srilanka",
+   "tags": [
+    "srilanka",
+    "world"
+   ],
+   "published": "2026-12-03T15:40:29+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "c71920dbe1c1",
+   "type": "auto",
+   "title": "Sri Lankan army sets up battalion intelligence teams in Vavuniya",
+   "summary": "Senior officers at the opening of the intelligence training programme at the 56 Infantry Division headquarters, 23 November 2026. Photograph: Sri Lanka Army The occupying Sri Lankan army has begun training dedicated intelligence teams in each battalion of its 56 Infantry Division, which is deployed…",
+   "link": "http://www.tamilguardian.com/content/sri-lankan-army-sets-battalion-intelligence-teams-vavuniya",
+   "source": "Tamil Guardian",
+   "source_domain": "tamilguardian.com",
+   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/North-East/261203%20Occupation%20Watch%20November%202026/261203%20Vavuniya%20Army%20intelligence%20training%20%281%29.jpg",
+   "lang": "en",
+   "category": "jaffna",
+   "tags": [
+    "jaffna",
+    "srilanka",
+    "world"
+   ],
+   "published": "2026-12-03T13:45:28+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 3347,
+   "ai_title": "வவுனியாவில் பட்டாலியன் புலனாய்வு குழுக்களை இலங்கை இராணுவம் அமைக்கிறது",
+   "title_ta": "வவுனியாவில் பட்டாலியன் புலனாய்வு குழுக்களை இலங்கை இராணுவம் அமைக்கிறது",
+   "ai_summary": "56 ஆவது காலாட்படைப் பிரிவின் தலைமையகத்தில் உளவுப் பயிற்சித் திட்டத்தின் தொடக்க விழாவில் மூத்த அதிகாரிகள், 23 நவம்பர் 2026.",
+   "ai_body": [
+    "56 ஆவது காலாட்படைப் பிரிவின் தலைமையகத்தில் உளவுப் பயிற்சித் திட்டத்தின் தொடக்க விழாவில் மூத்த அதிகாரிகள், 23 நவம்பர் 2026. புகைப்படம்: இலங்கை இராணுவம் வவுனியாவில் நிலை கொண்டிருக்கும் தனது 56 ஆவது காலாட்படைப் பிரிவின் ஒவ்வொரு பட்டாலியனிலும் பிரத்தியேக புலனாய்வு அணிகளுக்கு ஆக்கிரமிப்புச் செய்யும் இலங்கை இராணுவம் பயிற்சி அளிக்கத் தொடங்கியுள்ளது.",
+    "வடகிழக்கு முழுவதும் உள்ள தமிழர்கள் பாதுகாப்புப் படையினரின் கண்காணிப்பைப் பற்றித் தொடர்ந்து தெரிவித்து வரும் நிலையில், மாவீரர் நாளை நெருங்கும் வாரத்தில் இந்தத் திட்டம் தொடங்கப்பட்டது. 14 நாட்கள் நடைபெறும் இந்தத் திட்டம் நவம்பர் 23 ஆம் தேதி இராணுவத்தின் 1-வது ராணுவ புலனாய்வுப் படைப்பிரிவைச் சேர்ந்த பயிற்றுநர்களுடன் 56-வது காலாட்படைப் பிரிவின் தலைமையகத்தில் தொடங்கியது என்று பாதுகாப்புப் படைத் தலைமையகம் (வன்னி) தெரிவித்துள்ளது."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-04T05:31:44.198491+00:00"
+  },
+  {
+   "id": "e760e1f8a6ec",
+   "type": "auto",
+   "title": "BJP brands Rahul Gandhi a 'traitor' over killing of Eelam Tamils",
+   "summary": "The graphic posted by BJP Tamil Nadu. Image: BJP Tamil Nadu / X The Tamil Nadu unit of India's ruling Bharatiya Janata Party (BJP) has branded Congress leader Rahul Gandhi a “traitor” in a graphic that lists the “killing of 1.5 lakh Eelam Tamils” among Congress's betrayals of Tamils, as the BJP…",
+   "link": "http://www.tamilguardian.com/content/bjp-brands-rahul-gandhi-traitor-over-killing-eelam-tamils",
+   "source": "Tamil Guardian",
+   "source_domain": "tamilguardian.com",
+   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/India/261202%20BJP%20Congress%20traitor/261202%20BJP%20Congress%20traitor%20%281%29.jpg",
+   "lang": "en",
+   "category": "world",
+   "tags": [
+    "world",
+    "jaffna"
+   ],
+   "published": "2026-12-03T13:36:00+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 3974
+  },
+  {
+   "id": "e31d65dc8b12",
+   "type": "auto",
+   "title": "பறவைக் காய்ச்சல்: கோழி இறைச்சி, முட்டை சாப்பிடலாமா? - மருத்துவர்கள் கூறுவது என்ன?",
+   "summary": "தமிழ்நாட்டில் கடலூர், கோவை, திருவள்ளூர் மாவட்டங்களில் பறவைக் காய்ச்சல் உறுதி செய்யப்பட்ட நிலையில் கோழி இறைச்சி, முட்டையை வழக்கம் போல் சாப்பிடலாமா என்ற கேள்வி எழுந்துள்ளது",
+   "link": "https://www.bbc.com/tamil/articles/cxvg2r6250p5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC தமிழ்",
+   "source_domain": "bbc.com",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f529/live/a758a1a0-ef03-11f1-a094-5fdc692f3e33.jpg",
+   "lang": "ta",
+   "category": "world",
+   "tags": [
+    "world"
+   ],
+   "published": "2026-12-03T13:05:47+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 5643
+  },
+  {
+   "id": "356caf6d2781",
+   "type": "auto",
+   "title": "Occupation Watch - November 2026",
+   "summary": "Soldiers of the 10th Field Engineer Regiment speak to boys in Palaly football shirts during a mine-risk programme on the Jaffna peninsula, 2 November 2026. The army blurred some of the children's faces. Photograph: Sri Lanka Army. Throughout November 2026, the occupying Sri Lankan military pressed…",
+   "link": "http://www.tamilguardian.com/content/occupation-watch-november-2026",
+   "source": "Tamil Guardian",
+   "source_domain": "tamilguardian.com",
+   "image": "https://www.tamilguardian.com/sites/default/files/Image/pictures/2026/North-East/261203%20Occupation%20Watch%20November%202026/261203%20Jaffna%20Army%20mine%20risk%20education%20%282%29.jpeg",
+   "lang": "en",
+   "category": "jaffna",
+   "tags": [
+    "jaffna",
+    "sports",
+    "srilanka"
+   ],
+   "published": "2026-12-03T12:34:34+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 8000,
+   "ai_title": "தொழில் கண்காணிப்பு - நவம்பர் 2026",
+   "title_ta": "தொழில் கண்காணிப்பு - நவம்பர் 2026",
+   "ai_summary": "2026 நவம்பர் 2 அன்று யாழ்ப்பாண தீபகற்பத்தில் இடம்பெற்ற நிலக்கண்ணி குறித்த இடர்பாடுகள் தொடர்பான நிகழ்ச்சி ஒன்றின் போது, 10வது களப் பொறியியல் படையணியின் படையினர் பலாலியின் கால்பந்து சட்டைகள் அணிந்திருந்த சிறுவர்களிடம் உரையாடுகின்றனர்.",
+   "ai_body": [
+    "2026 நவம்பர் 2 அன்று யாழ்ப்பாண தீபகற்பத்தில் இடம்பெற்ற நிலக்கண்ணி குறித்த இடர்பாடுகள் தொடர்பான நிகழ்ச்சி ஒன்றின் போது, 10வது களப் பொறியியல் படையணியின் படையினர் பலாலியின் கால்பந்து சட்டைகள் அணிந்திருந்த சிறுவர்களிடம் உரையாடுகின்றனர். இராணுவம் சில குழந்தைகளின் முகங்களை மங்கலாக்கியுள்ளது.",
+    "புகைப்படம்: இலங்கை இராணுவம். 2026 ஆம் ஆண்டு நவம்பர் மாதம் முழுவதும், ஆக்கிரமிப்புச் செய்யும் இலங்கை இராணுவம் வடகிழக்கு முழுவதும் தமிழ் மக்களின் அன்றாட வாழ்வில் மேலும் தலையிட்டது.",
+    "வகுப்பறைகள், சிறுவர் இல்லங்கள், மருத்துவமனைகள், கோவில்கள், தேவாலயங்கள் மற்றும் மீன்பிடித் துறைமுகங்கள் வரை பரவியிருந்த ஒரு செயற்பாட்டு அட்டவணை மூலம் இது மேற்கொள்ளப்பட்டது."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-04T05:31:48.929348+00:00"
+  },
+  {
+   "id": "5bad6e1c7d28",
+   "type": "auto",
+   "title": "Recruitment of Bachelor of Education (B.Ed) Graduates for Grade II, Class 2 of Sri Lanka Teachers’ Service to filling Vacancies in Schools in the Northern Province – 2026/2027",
+   "summary": "(தமிழ் மற்றும் சிங்கள சுற்றறிக்கைகள், விண்ணப்பப் படிவங்கள் கீழே உள்ளன.) (දෙමළ සහ සිංහල චක්‍රලේඛ සහ අයදුම්පත් පහතින් ඇත) (Tamil & Sinhala Circulars and Applications are available below) Published on: 03.12.2026 Closing Date: 2026/12/22 Circular(R-2026-20): Tamil (Mobile Users – click here)…",
+   "link": "https://np.gov.lk/r-2026-20/",
+   "source": "வட மாகாண சபை",
+   "source_domain": "np.gov.lk",
+   "image": null,
+   "lang": "en",
+   "category": "jaffna",
+   "tags": [
+    "jaffna",
+    "srilanka"
+   ],
+   "published": "2026-12-03T12:17:18+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 290
+  },
+  {
+   "id": "68a50ebd9fbf",
+   "type": "auto",
+   "title": "08 edu review eng",
+   "summary": "வடக்கு மாகாண கல்வி, பண்பாட்டலுவல்கள், விளையாட்டுத்துறை மற்றும் இளைஞர் விவகார அமைச்சின் கீழான திணைக்களங்களின் முன்னேற்றங்களை ஆராயும் மாதாந்தக் கூட்டம், வடக்கு மாகாண கௌரவ ஆளுநர் நா.வேதநாயகன் அவர்கள் தலைமையில் இன்று (03.12.2026) வியாழக்கிழமை ஆளுநர் செயலகத்தில் நடைபெற்றது. கலந்துரையாடலின் ஆரம்பத்தில்…",
+   "link": "https://np.gov.lk/08-edu-review-eng/",
+   "source": "வட மாகாண சபை",
+   "source_domain": "np.gov.lk",
+   "image": "https://i.imgur.com/362nWK7.jpg",
+   "lang": "en",
+   "category": "jaffna",
+   "tags": [
+    "jaffna",
+    "sports"
+   ],
+   "published": "2026-12-03T11:53:35+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 4095,
+   "ai_title": "08 கல்வி மதிப்பாய்வு ஆங்கிலம்",
+   "title_ta": "08 கல்வி மதிப்பாய்வு ஆங்கிலம்",
+   "ai_summary": "வடக்கு மாகாண கல்வி, பண்பாட்டலுவல்கள், விளையாட்டுத்துறை மற்றும் இளைஞர் விவகார அமைச்சின் கீழான திணைக்களங்களின் முன்னேற்றங்களை ஆராயும் மாதாந்தக் கூட்டம், வடக்கு மாகாண கௌரவ ஆளுநர் நா.வேதநாயகன் அவர்கள் தலைமையில் இன்று (03.12.2026) வியாழக்கிழமை ஆளுநர் செயலகத்தில் நடைபெற்றது.",
+   "ai_body": [
+    "வடக்கு மாகாண கல்வி, பண்பாட்டலுவல்கள், விளையாட்டுத்துறை மற்றும் இளைஞர் விவகார அமைச்சின் கீழான திணைக்களங்களின் முன்னேற்றங்களை ஆராயும் மாதாந்தக் கூட்டம், வடக்கு மாகாண கௌரவ ஆளுநர் நா.வேதநாயகன் அவர்கள் தலைமையில் இன்று (03.12.2026) வியாழக்கிழமை ஆளுநர் செயலகத்தில் நடைபெற்றது. கலந்துரையாடலின் ஆரம்பத்தில் கருத்துத் தெரிவித்த ஆளுநர், பல அபிவிருத்தித் திட்டங்கள் பௌதீக ரீதியாக நிறைவடைந்துள்ள போதிலும், அவற்றுக்கான நிதிசார் செயற்பாடுகள் இன்னமும் முழுமையடையாமல் உள்ளதாகச் சுட்டிக்காட்டினார்.",
+    "எனவே, நிறைவடைந்த திட்டங்களுக்குரிய இறுதிக் கொடுப்பனவுச் சிட்டைகளை விரைந்து சமர்ப்பித்து, நிதி ரீதியான செயற்பாடுகளையும் நிறைவு செய்யுமாறு அதிகாரிகளை வலியுறுத்தினார்."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-04T05:31:56.415418+00:00"
+  },
+  {
+   "id": "19f2a91c0fe3",
+   "type": "auto",
+   "title": "07 Revive eng",
+   "summary": "உலக வங்கியின் கடனுதவியுடன் வடக்கு, கிழக்கு மாகாணங்களில் முன்னெடுக்கப்படவுள்ள பிராந்தியப் பொருளாதார வலுவூட்டல் திட்டமான ‘ரிவைவ்'(REVIVE) – கட்டம் 2 இன் கீழ் முன்மொழியப்பட வேண்டிய திட்டங்கள் தொடர்பான ஆரம்பக் கலந்துரையாடல், வடக்கு மாகாண கௌரவ ஆளுநர் நா.வேதநாயகன் அவர்கள் தலைமையில் நேற்று (02.12.2026)…",
+   "link": "https://np.gov.lk/07-revive-eng/",
+   "source": "வட மாகாண சபை",
+   "source_domain": "np.gov.lk",
+   "image": "https://i.imgur.com/NIl28IJ.jpg",
+   "lang": "en",
+   "category": "jaffna",
+   "tags": [
+    "jaffna",
+    "world"
+   ],
+   "published": "2026-12-03T11:48:52+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 2535,
+   "ai_title": "07 புத்துயிர் பெறுதல் eng",
+   "title_ta": "07 புத்துயிர் பெறுதல் eng",
+   "ai_summary": "உலக வங்கியின் கடனுதவியுடன் வடக்கு, கிழக்கு மாகாணங்களில் முன்னெடுக்கப்படவுள்ள பிராந்தியப் பொருளாதார வலுவூட்டல் திட்டமான ‘ரிவைவ்'(REVIVE) – கட்டம் 2 இன் கீழ் முன்மொழியப்பட வேண்டிய திட்டங்கள் தொடர்பான ஆரம்பக் கலந்துரையாடல், வடக்கு மாகாணக் கௌரவ ஆளுநர் நா.வேதநாயகன் அவர்கள் தலைமையில் நேற்று (02.12.2026) புதன்கிழமை ஆளுநர் செயலகத்தில் நடைபெற்றது.",
+   "ai_body": [
+    "உலக வங்கியின் கடனுதவியுடன் வடக்கு, கிழக்கு மாகாணங்களில் முன்னெடுக்கப்படவுள்ள பிராந்தியப் பொருளாதார வலுவூட்டல் திட்டமான ‘ரிவைவ்'(REVIVE) – கட்டம் 2 இன் கீழ் முன்மொழியப்பட வேண்டிய திட்டங்கள் தொடர்பான ஆரம்பக் கலந்துரையாடல், வடக்கு மாகாணக் கௌரவ ஆளுநர் நா.வேதநாயகன் அவர்கள் தலைமையில் நேற்று (02.12.2026) புதன்கிழமை ஆளுநர் செயலகத்தில் நடைபெற்றது. இத்திட்டத்தின் கீழ் உள்ளடக்கப்பட வேண்டிய துறைகள் மற்றும் திட்டங்களின் எல்லைப் பரப்பை அடையாளம் காண்பது தொடர்பில் இதன்போது விரிவாக ஆராயப்பட்டது.",
+    "அத்துடன், முன்மொழியப்படும் திட்டங்கள் தொடர்பில் திறைசேரி மற்றும் தேசிய திட்டமிடல் பணியகத்துடன் மேலதிகக் கலந்துரையாடல்களை முன்னெடுப்பது குறித்தும் ஆராயப்பட்டது."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-04T05:32:02.631447+00:00"
+  },
+  {
+   "id": "8a76da3809f4",
+   "type": "auto",
+   "title": "Education Should Shape Youth not as Job Seekers, But As Innovators and Entrepreneurs",
+   "summary": "The ‘Study in India’ Education Exhibition – 2026, featuring the participation of around 20 leading universities and higher education institutions from India, commenced today (02.12.2026) at the Valampuri Hotel in Jaffna. Addressing the event as the Chief Guest, the Governor of the Northern…",
+   "link": "https://np.gov.lk/05-sii-eng/",
+   "source": "வட மாகாண சபை",
+   "source_domain": "np.gov.lk",
+   "image": "https://i.imgur.com/bddfmJd.jpg",
+   "lang": "en",
+   "category": "jaffna",
+   "tags": [
+    "jaffna",
+    "world"
+   ],
+   "published": "2026-12-03T11:46:40+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 1245,
+   "ai_title": "கல்வி இளைஞர்களை வேலை தேடுபவர்களாக அல்ல, மாறாக புதுமைப் படைப்பாளர்களாகவும் தொழில்முனைவோராகவும் மாற்ற வேண்டும்",
+   "title_ta": "கல்வி இளைஞர்களை வேலை தேடுபவர்களாக அல்ல, மாறாக புதுமைப் படைப்பாளர்களாகவும் தொழில்முனைவோராகவும் மாற்ற வேண்டும்",
+   "ai_summary": "இந்தியாவின் சுமார் 20 முன்னணி பல்கலைக்கழகங்கள் மற்றும் உயர்கல்வி நிறுவனங்களின் பங்குபற்றலுடன் இடம்பெறும் ‘இந்தியாவில் கல்வி பயிலுங்கள்’ கல்வி கண்காட்சி – 2026, இன்று (02.12.2026) யாழ்ப்பாணத்தில் உள்ள வலம்புரி ஹோட்டலில் ஆரம்பமானது.",
+   "ai_body": [
+    "இந்தியாவின் சுமார் 20 முன்னணி பல்கலைக்கழகங்கள் மற்றும் உயர்கல்வி நிறுவனங்களின் பங்குபற்றலுடன் இடம்பெறும் ‘இந்தியாவில் கல்வி பயிலுங்கள்’ கல்வி கண்காட்சி – 2026, இன்று (02.12.2026) யாழ்ப்பாணத்தில் உள்ள வலம்புரி ஹோட்டலில் ஆரம்பமானது. இந்த நிகழ்வில் பிரதம விருந்தினராக உரையாற்றிய வடமாகாண ஆளுநர் என்.",
+    "வேதநாயகம், கல்வி என்பது இளைஞர்களை வெறுமனே வேலை தேடுபவர்களாக மட்டுமல்லாமல், கண்டுபிடிப்பாளர்களாகவும், தொழில்முனைவோராகவும், பொறுப்புள்ள எதிர்காலத் தலைவர்களாகவும் மாற்ற வேண்டும் என்பதை வலியுறுத்தினார். பல்வேறு வகையான இந்திய உயர்கல்வி அமைப்பு இலங்கைப் மாணவர்களுக்கு பல்வேறு துறைகளையும் எதிர்கால தொழில் வாய்ப்புகளையும் ஆராய்வதற்கான சிறந்த தளத்தை வழங்குகிறது என்பதையும் அவர் குறிப்பிட்டார்."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-04T05:32:06.719975+00:00"
+  },
+  {
+   "id": "ce5ee1d4f1d9",
+   "type": "auto",
+   "title": "தமிழ்நாட்டைவிட அதிக மக்கள்தொகை இருந்தும் பிகாருக்கு ஒரு தொகுதி மட்டுமே அதிகம் ஏன்? 5 விஷயங்கள்",
+   "summary": "தொகுதி மறுவரையறையால் மாநிலங்களின் மக்களவைத் தொகுதிகள் எவ்வளவு அதிகரிக்கும்? தமிழ்நாடு, பிகார் உள்ளிட்ட மாநிலங்களின் தொகுதிப் பங்கீடு, வடக்கு - தெற்கு இடையிலான வேறுபாடுகள் குறித்த 5 முக்கிய அம்சங்கள்.",
+   "link": "https://www.bbc.com/tamil/articles/cmrlge8eg59lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC தமிழ்",
+   "source_domain": "bbc.com",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c4d5/live/5a6644a0-eee1-11f1-99a1-253766e7ad8b.jpg",
+   "lang": "ta",
+   "category": "jaffna",
+   "tags": [
+    "jaffna",
+    "world"
+   ],
+   "published": "2026-12-03T11:39:17+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 7854,
+   "ai_title": "தமிழ்நாட்டை விட அதிக மக்கள் தொகை இருந்தும், ஏன் பீகாரில் ஒரே ஒரு தொகுதி மட்டுமே கூடுதலாக உள்ளது? 5 காரணங்கள்",
+   "title_ta": "தமிழ்நாட்டை விட அதிக மக்கள் தொகை இருந்தும், ஏன் பீகாரில் ஒரே ஒரு தொகுதி மட்டுமே கூடுதலாக உள்ளது? 5 காரணங்கள்",
+   "ai_summary": "தொகுதி மறுசீரமைப்பு தொடர்பான மசோதாக்கள் மக்களவையிலும் மாநிலங்களவையிலும் நிறைவேற்றப்பட்டுள்ளன.",
+   "ai_body": [
+    "தொகுதி மறுசீரமைப்பு தொடர்பான மசோதாக்கள் மக்களவையிலும் மாநிலங்களவையிலும் நிறைவேற்றப்பட்டுள்ளன. PRS சட்ட ஆராய்ச்சி அமைப்பின் கூற்றுப்படி, 132-வது அரசியலமைப்புத் திருத்த மசோதா மக்களவையின் அதிகபட்ச உறுப்பினர் எண்ணிக்கையை 850 ஆக உயர்த்த முன்மொழிகிறது.",
+    "இதில் மாநிலங்களுக்கு 815 இடங்களும், ஒன்றிய ஆட்சிப் பகுதிகளுக்கு 35 இடங்களும் அடங்கும். ஒரு மாநில சட்டமன்ற உறுப்பினர்களின் அதிகபட்ச எண்ணிக்கையும் 500-இல் இருந்து 650-ஆக அதிகரிக்கப்படும்.",
+    "பெண்களுக்கு மூன்றில் ஒரு பங்கு இடஒதுக்கீட்டை அமல்படுத்தும் வகையில் ஒவ்வொரு மாநிலத்துக்கும் ஒன்றிய ஆட்சிப் பகுதியுக்கும் ஒதுக்கப்பட்ட மக்களவைத் தொகுதிகளின் எண்ணிக்கையில் 50 சதவீதம் இந்த மசோதாவால் அதிகரிக்கிறது."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-04T05:32:17.321013+00:00"
+  },
+  {
+   "id": "522321bcda7c",
+   "type": "auto",
+   "title": "Green Classroom; A Lesson for Life!",
+   "summary": "With the completion of the Green Zone project featuring outdoor classrooms across 15 selected schools in the Northern Province under the ‘Clean Sri Lanka’ national program, the Governor of the Northern Province, N. Vethanayahan, inaugurated the Green Zone at J/ Kopay Christian College, today…",
+   "link": "https://np.gov.lk/01-kopay-eng/",
+   "source": "வட மாகாண சபை",
+   "source_domain": "np.gov.lk",
+   "image": "https://i.imgur.com/hedisUS.jpg",
+   "lang": "en",
+   "category": "jaffna",
+   "tags": [
+    "jaffna",
+    "srilanka"
+   ],
+   "published": "2026-12-03T11:37:10+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 1547,
+   "ai_title": "பசுமை வகுப்பறை; வாழ்க்கைக்கு ஒரு பாடம்!",
+   "title_ta": "பசுமை வகுப்பறை; வாழ்க்கைக்கு ஒரு பாடம்!",
+   "ai_summary": "'சுத்தமான இலங்கை' தேசியத் திட்டத்தின் கீழ் வடமாகாணத்தில் தெரிவு செய்யப்பட்ட 15 பாடசாலைகளில் திறந்தவெளி வகுப்பறைகளைக் கொண்ட பசுமை மண்டலத் திட்டம் நிறைவடைந்த நிலையில், வடமாகாண ஆளுநர் என்.",
+   "ai_body": [
+    "'சுத்தமான இலங்கை' தேசியத் திட்டத்தின் கீழ் வடமாகாணத்தில் தெரிவு செய்யப்பட்ட 15 பாடசாலைகளில் திறந்தவெளி வகுப்பறைகளைக் கொண்ட பசுமை மண்டலத் திட்டம் நிறைவடைந்த நிலையில், வடமாகாண ஆளுநர் என். வேதநாயகம் இன்று (01.12.2026) யா/கோப்பாய் கிறிஸ்தவக் கல்லூரியில் பசுமை மண்டலத்தை திறந்து வைத்தார்.",
+    "இந்நிகழ்ச்சியில் உரையாற்றிய ஆளுநர், பள்ளிகள் வெறும் அறிவை வழங்கும் நிறுவனங்களாக மட்டும் இருக்காமல், நல்ல சிந்தனை, ஒழுக்கம், ஒழுக்கம், சமூகப் பொறுப்புணர்வு ஆகியவற்றால் வளர்க்கப்படும் தலைமுறையாக உருவெடுக்க வேண்டும் என்று வலியுறுத்தினார்."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-04T05:32:22.753529+00:00"
+  },
+  {
+   "id": "21895f714a63",
+   "type": "auto",
+   "title": "03 toddy eng",
+   "summary": "வடக்கு மாகாணத்திலிருந்து மேற்கொள்ளப்படும் கள் ஏற்றுமதி இந்த ஆண்டு பெரும் பின்னடைவைச் சந்தித்துள்ள நிலையில், 2027ஆம் ஆண்டில் உற்பத்தி செய்யப்படும் கள் எதுவும் விற்பனையாகாமல் நிலத்தில் ஊற்றப்படும் நிலை ஏற்படக்கூடாது என்பதை இலக்காகக் கொண்டு அனைத்துத் தரப்பினரும் ஒருங்கிணைந்து செயற்பட வேண்டும் என…",
+   "link": "https://np.gov.lk/03-toddy-eng/",
+   "source": "வட மாகாண சபை",
+   "source_domain": "np.gov.lk",
+   "image": "https://i.imgur.com/5VyJpuZ.jpg",
+   "lang": "en",
+   "category": "jaffna",
+   "tags": [
+    "jaffna"
+   ],
+   "published": "2026-12-03T11:34:13+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 3053,
+   "ai_title": "03 டாட்டி ஆங்கிலம்",
+   "title_ta": "03 டாட்டி ஆங்கிலம்",
+   "ai_summary": "வடக்கு மாகாணத்திலிருந்து மேற்கொள்ளப்படும் கள் ஏற்றுமதி இந்த ஆண்டு பெரும் பின்னடைவைச் சந்தித்துள்ள நிலையில், 2027ஆம் ஆண்டில் உற்பத்தி செய்யப்படும் கள் எதுவும் விற்பனையாகாமல் நிலத்தில் ஊற்றப்படும் நிலை ஏற்படக்கூடாது என்பதை இலக்காகக் கொண்டு அனைத்துத் தரப்பினரும் ஒருங்கிணைந்து செயற்பட வேண்டும் என வடக்கு மாகாண கௌரவ ஆளுநர் நா.வேதநாயகன் அவர்கள் வலியுறுத்தினார்.",
+   "ai_body": [
+    "வடக்கு மாகாணத்திலிருந்து மேற்கொள்ளப்படும் கள் ஏற்றுமதி இந்த ஆண்டு பெரும் பின்னடைவைச் சந்தித்துள்ள நிலையில், 2027ஆம் ஆண்டில் உற்பத்தி செய்யப்படும் கள் எதுவும் விற்பனையாகாமல் நிலத்தில் ஊற்றப்படும் நிலை ஏற்படக்கூடாது என்பதை இலக்காகக் கொண்டு அனைத்துத் தரப்பினரும் ஒருங்கிணைந்து செயற்பட வேண்டும் என வடக்கு மாகாண கௌரவ ஆளுநர் நா.வேதநாயகன் அவர்கள் வலியுறுத்தினார். வடக்கு மாகாண மகளிர் விவகாரம், புனர்வாழ்வளித்தல், சமூக சேவைகள், கூட்டுறவு, உணவு வழங்கலும் விநியோகமும், தொழிற்துறை மற்றும் தொழில்முனைவோர் மேம்பாடு மற்றும் வர்த்தக வாணிபம் அமைச்சின் முன்னேற்றங்களை ஆராயும் மாதாந்தக் கூட்டம் இன்று (01.12.2026) செவ்வாய்க்கிழமை ஆளுநர் செயலகத்தில் ஆளுநர் தலைமையில் நடைபெற்றது."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-04T05:32:30.701299+00:00"
+  },
+  {
+   "id": "44783964d19a",
+   "type": "auto",
+   "title": "New Deputy Inspector General of Police Meets with the Governor",
+   "summary": "A meeting between the newly appointed Deputy Inspector General of Police for the Jaffna Range, Oshan Hewavitharana, and the Hon. Governor of the Northern Province, N. Vethanayahan, took place today, Tuesday (01.12.2026), at the Governor’s Secretariat. During the meeting, the Governor recalled the…",
+   "link": "https://np.gov.lk/02-dig-eng/",
+   "source": "வட மாகாண சபை",
+   "source_domain": "np.gov.lk",
+   "image": "https://i.imgur.com/G8TprG9.jpg",
+   "lang": "en",
+   "category": "jaffna",
+   "tags": [
+    "jaffna"
+   ],
+   "published": "2026-12-03T11:32:13+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 1583,
+   "ai_title": "புதிய துணை காவல் ஆணையர் ஆளுநரைச் சந்திக்கிறார்",
+   "title_ta": "புதிய துணை காவல் ஆணையர் ஆளுநரைச் சந்திக்கிறார்",
+   "ai_summary": "யாழ்ப்பாணப் பிரிவின் புதிதாக நியமிக்கப்பட்ட பொலிஸ் பிரதிப் பணிப்பாளர் நாயகம் ஒஷன் ஹேவவித்தாரண மற்றும் வட மாகாண ஆளுநர் திரு.",
+   "ai_body": [
+    "யாழ்ப்பாணப் பிரிவின் புதிதாக நியமிக்கப்பட்ட பொலிஸ் பிரதிப் பணிப்பாளர் நாயகம் ஒஷன் ஹேவவித்தாரண மற்றும் வட மாகாண ஆளுநர் திரு. என்.",
+    "வேதநாயகம் ஆகியோருக்கு இடையிலான சந்திப்பு இன்று செவ்வாய்க்கிழமை (01.12.2026) ஆளுநர் செயலகத்தில் இடம்பெற்றது. இந்தக் கூட்டத்தின் போது, யாழ்ப்பாணப் பிரிவின் முன்னாள் பிரதிப் பொலிஸ் மா அதிபர் மாரப்பனவுடன் தாம் பேணிவந்த நெருக்கமான ஒருங்கிணைப்பையும், சுமூகமான உறவையும் ஆளுநர் நினைவு கூர்ந்தார்.",
+    "பல்வேறு பொதுப் புகார்கள் நேரடியாக முன்னாள் துணைப் போலீஸ் ஆணையரின் கவனத்திற்குக் கொண்டுவரப்படும் போதெல்லாம், அவற்றின் அடிப்படையில் உரிய நடவடிக்கைகள் உடனடியாக எடுக்கப்பட்டன என்பதை அவர் குறிப்பிட்டார்."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-04T05:32:35.064832+00:00"
+  },
+  {
+   "id": "f05b0b7839ed",
+   "type": "auto",
+   "title": "தொகுதி மறுவரையறை மசோதா மாநிலங்களவையில் நிறைவேறியது - கமல்ஹாசன், ப. சிதம்பரம், தம்பிதுரை பேசியது என்ன?",
+   "summary": "தொகுதி மறுவரையறை தொடர்பான அரசியலமைப்புத் திருத்த மசோதா மாநிலங்களவையில் மூன்றில் இரண்டு பங்கு பெரும்பான்மையுடன் நிறைவேறியது.",
+   "link": "https://www.bbc.com/tamil/articles/ck62p0j1lgqlo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC தமிழ்",
+   "source_domain": "bbc.com",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/50d6/live/25b02240-eefe-11f1-99a1-253766e7ad8b.jpg",
+   "lang": "ta",
+   "category": "world",
+   "tags": [
+    "world"
+   ],
+   "published": "2026-12-03T09:58:05+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 7623
+  },
+  {
+   "id": "d4342d4ad7d6",
+   "type": "auto",
+   "title": "வாரன் பஃபெட்டின் ரூ.14.59 லட்சம் கோடி சொத்து யாருக்கு? 3 பிள்ளைகளுக்கும் 1%-க்கும் குறைவாகவே கிடைப்பது ஏன்?",
+   "summary": "வாரன் பஃபெட் விட்டுச் சென்ற ரூ.14.59 லட்சம் கோடி சொத்தில் அவரது மூன்று குழந்தைகளுக்கும் ஒரு சதவிகிதத்திற்கும் குறைவாகவே கிடைக்கும். மீதமுள்ள சொத்துகள் யாருக்குச் செல்லும்? அவர் எடுத்த இந்த முடிவுக்குக் காரணம் என்ன?",
+   "link": "https://www.bbc.com/tamil/articles/c3n0ly204ze4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC தமிழ்",
+   "source_domain": "bbc.com",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6f04/live/2f4ea010-eed6-11f1-99a1-253766e7ad8b.jpg",
+   "lang": "ta",
+   "category": "world",
+   "tags": [
+    "world"
+   ],
+   "published": "2026-12-03T07:22:20+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 4104
+  },
+  {
+   "id": "c30ec73d82e8",
+   "type": "auto",
+   "title": "தமிழ்நாட்டில் 234 சட்டப்பேரவைத் தொகுதிகள் 351 ஆக உயர்ந்தால் என்ன மாற்றம் ஏற்படும்? பழைய தொகுதிகள் மீண்டும் வருமா?",
+   "summary": "தொகுதி மறுவரையறையால் தமிழ்நாட்டின் சட்டப்பேரவைத் தொகுதிகள் 351 ஆக உயரக்கூடும். புதிய தொகுதிகள் எங்கு உருவாகும்? மகளிர் இட ஒதுக்கீடு, அமைச்சரவை, தேர்தல் செலவுகள் மற்றும் சட்டப்பேரவைக் கட்டமைப்பில் என்ன மாற்றங்கள் ஏற்படலாம்?",
+   "link": "https://www.bbc.com/tamil/articles/cx7v2m9gz0qdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC தமிழ்",
+   "source_domain": "bbc.com",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8ed3/live/4a90a1e0-ee6b-11f1-a094-5fdc692f3e33.jpg",
+   "lang": "ta",
+   "category": "world",
+   "tags": [
+    "world"
+   ],
+   "published": "2026-12-03T06:14:21+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "1e9fb8d1f2f7",
+   "type": "auto",
+   "title": "நாம் குடிக்கும் தண்ணீர் உண்மையில் பாதுகாப்பானதா? பாட்டில் நீர் முதல் ஆர்.ஓ வரை என்னென்ன ஆபத்துகள்?",
+   "summary": "பிஸ்லெரி உள்ளிட்ட பாட்டில் குடிநீரின் தரம் உண்மையிலேயே பாதுகாப்பானதா? குடிநீரில் மாசு கலப்பு, தரக் கட்டுப்பாடு மற்றும் நுகர்வோர் கவனிக்க வேண்டிய அம்சங்கள் என்ன?",
+   "link": "https://www.bbc.com/tamil/articles/cm5y1l3p2n3vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC தமிழ்",
+   "source_domain": "bbc.com",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5c2b/live/515ba760-eed2-11f1-8c7d-e93c2dbbccaa.jpg",
+   "lang": "ta",
+   "category": "world",
+   "tags": [
+    "world"
+   ],
+   "published": "2026-12-03T04:35:56+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 8000
+  },
   {
    "id": "d37f6c5284b0",
    "type": "auto",
@@ -163,6 +1188,44 @@
    "published": "2026-12-03T03:09:06+00:00",
    "fetched": "2026-12-03T04:10:04.049678+00:00",
    "page_chars": 8000
+  },
+  {
+   "id": "dd0f265a357c",
+   "type": "auto",
+   "title": "IMF releases US$340 million to Sri Lanka despite missed reserve target",
+   "summary": "The flags of Sri Lanka and the International Monetary Fund. The International Monetary Fund (IMF) has released a further US$340 million to Sri Lanka, completing the seventh review of the island’s bailout programme despite Sri Lanka missing its target for net international reserves and breaching two…",
+   "link": "http://www.tamilguardian.com/content/sri-lanka-secures-further-us340-million-imf-bailout-tranche",
+   "source": "Tamil Guardian",
+   "source_domain": "tamilguardian.com",
+   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/North-East/261203imf/images%20(16).jpeg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka",
+    "jaffna"
+   ],
+   "published": "2026-12-03T03:08:51+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 4603
+  },
+  {
+   "id": "051acffae477",
+   "type": "auto",
+   "title": "Shritharan offers to resign if Sri Lankan minister proves allegations against him",
+   "summary": "ITAK MP S. Shritharan. File photograph. Illankai Tamil Arasu Kachchi (ITAK) MP S. Shritharan has said he will resign from Parliament if Sri Lankan Fisheries Minister Ramalingam Chandrasekar can prove, with legal evidence, his allegations linking Shritharan to illegal activities in the Kilinochchi…",
+   "link": "http://www.tamilguardian.com/content/shritharan-challenges-chandrasekar-prove-allegations-or-face-spineless-label",
+   "source": "Tamil Guardian",
+   "source_domain": "tamilguardian.com",
+   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/North-East/261203shritharan/2024.02.12%20-%20Shritharan%20(1).png",
+   "lang": "en",
+   "category": "jaffna",
+   "tags": [
+    "jaffna",
+    "srilanka"
+   ],
+   "published": "2026-12-03T02:43:58+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00",
+   "page_chars": 3374
   },
   {
    "id": "ce675d80690e",
@@ -935,6 +1998,23 @@
    "published": "2026-12-02T13:03:44+00:00",
    "fetched": "2026-12-03T04:10:04.049678+00:00",
    "page_chars": 3577
+  },
+  {
+   "id": "ea50384d40d7",
+   "type": "auto",
+   "title": "Measures to Declare the Year 2027 as the Year of Promoting Millets",
+   "summary": "At the progress review meeting of the Ministry of Agriculture and Environment held on 30.11.2026 under the chairmanship of the Governor of the Northern Province, N. Vethanayahan, officials were instructed to declare the year 2027 as the Year of Promoting Millets and to expedite initiatives towards…",
+   "link": "https://np.gov.lk/measures-to-declare-the-year-2027-as-the-year-of-promoting-millets/",
+   "source": "வட மாகாண சபை",
+   "source_domain": "np.gov.lk",
+   "image": "https://i.imgur.com/SnfYsSf.jpg",
+   "lang": "en",
+   "category": "jaffna",
+   "tags": [
+    "jaffna"
+   ],
+   "published": "2026-12-02T11:59:04+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00"
   },
   {
    "id": "e3ab9b5c24c2",
@@ -1946,6 +3026,23 @@
    "published": "2026-12-01T12:32:44+00:00",
    "fetched": "2026-12-02T04:09:23.958790+00:00",
    "page_chars": 3010
+  },
+  {
+   "id": "25454b241b5f",
+   "type": "auto",
+   "title": "TEACHER ATTENDANCE AT 78.4%, STUDENT ATTENDANCE AT 70.7% IN NORTHERN PROVINCIAL SCHOOLS",
+   "summary": "Northern Provincial Director of Education, Y. Jeyachandren stated that 78.4 percent of students and 70.7 percent of teachers attended schools in the Northern Province today, Monday (30.11.2026). Out of the 167,919 students expected at provincial schools today, 131,637 attended. Similarly, 10,426…",
+   "link": "https://np.gov.lk/teacher-attendance-at-78-4-student-attendance-at-70-7-in-northern-provincial-schools/",
+   "source": "வட மாகாண சபை",
+   "source_domain": "np.gov.lk",
+   "image": "https://i.imgur.com/k0lfxZ1.jpg",
+   "lang": "en",
+   "category": "jaffna",
+   "tags": [
+    "jaffna"
+   ],
+   "published": "2026-12-01T12:03:32+00:00",
+   "fetched": "2026-12-04T05:29:05.503841+00:00"
   },
   {
    "id": "75cf72a4ed7d",
@@ -3302,7 +4399,7 @@
    "id": "691295f5ec06",
    "type": "auto",
    "title": "45 delft petrol set eng",
-   "summary": "யாழ்ப்பாண மாவட்டத்தின் கடல்கடந்த தீவுகளில் முதன்முறையாக, நெடுந்தீவில் இலங்கைப் பெற்றோலியக் கூட்டுத்தாபனத்தின் எரிபொருள் நிரப்பு நிலையம் இன்று (29.11.2026) ஞாயிற்றுக்கிழமை திறந்து வைக்கப்பட்டது. 42 மில்லியன் ரூபா செலவில் அமைக்கப்பட்ட இந்நிலையத்தை கடற்றொழில், நீரியல் மற்றும் கடல் வளங்கள் கௌரவ…",
+   "summary": "Fuel Filling Station Opened at a Cost of Rs. 42 million – Opportunity for Island Peoples to Obtain Fuel at the Same Price prevailing in Other Parts of the Country For the first time in the offshore islands of the Jaffna District, a Ceylon Petroleum Corporation’s fuel filling station constructed in…",
    "link": "https://np.gov.lk/45-delft-petrol-set-eng/",
    "source": "வட மாகாண சபை",
    "source_domain": "np.gov.lk",
@@ -7338,1164 +8435,6 @@
    ],
    "ai_model": "mymemory",
    "ai_at": "2026-11-28T01:52:27.702715+00:00"
-  },
-  {
-   "id": "7c07c4318a08",
-   "type": "auto",
-   "title": "Stroke cases rise in Sri Lanka over past decade",
-   "summary": "Sri Lanka has recorded a significant increase in the number of stroke patients over the past decade, with the country also facing a shortage of specialised stroke treatment units, Professor Udaya Ranawaka of the Department of Neurology at the University of Kelaniya, said. Addressing a media…",
-   "link": "http://island.lk/stroke-cases-rise-in-sri-lanka-over-past-decade/",
-   "source": "The Island",
-   "source_domain": "island.lk",
-   "image": "http://island.lk/wp-content/uploads/2026/11/Stroke-cases-rise.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-28T00:05:56+00:00",
-   "fetched": "2026-11-28T01:49:20.502060+00:00",
-   "page_chars": 8000,
-   "ai_title": "கடந்த பத்தாண்டுகளில் இலங்கையில் பக்கவாத நோயாளிகளின் எண்ணிக்கை அதிகரிப்பு",
-   "title_ta": "கடந்த பத்தாண்டுகளில் இலங்கையில் பக்கவாத நோயாளிகளின் எண்ணிக்கை அதிகரிப்பு",
-   "ai_summary": "கடந்த பத்தாண்டுகளில் பக்கவாத நோயாளிகளின் எண்ணிக்கை கணிசமாக அதிகரித்துள்ளதாகக் குறிப்பிட்டிருக்கும் கெளலானியா பல்கலைக்கழகத்தின் நரம்பியல் துறையின் பேராசிரியர் உதய ரணவக்க, நாட்டில் சிறப்புப் பக்கவாத சிகிச்சை பிரிவுகளின் பற்றாக்குறையும் காணப்படுவதாகக் குறிப்பிட்டுள்ளார்.",
-   "ai_body": [
-    "கடந்த பத்தாண்டுகளில் பக்கவாத நோயாளிகளின் எண்ணிக்கை கணிசமாக அதிகரித்துள்ளதாகக் குறிப்பிட்டிருக்கும் கெளலானியா பல்கலைக்கழகத்தின் நரம்பியல் துறையின் பேராசிரியர் உதய ரணவக்க, நாட்டில் சிறப்புப் பக்கவாத சிகிச்சை பிரிவுகளின் பற்றாக்குறையும் காணப்படுவதாகக் குறிப்பிட்டுள்ளார். கொழும்பில் தேசிய பக்கவாதச் சங்கம் ஏற்பாடு செய்த ஊடகச் சந்திப்பில் உரையாற்றிய பேராசிரியர் ரணவக்க, கடந்த 10 ஆண்டுகளில் சேகரிக்கப்பட்ட தரவுகளின் பகுப்பாய்வு, பக்கவாத நோயாளிகளின் எண்ணிக்கை அதிகரித்து வரும் போக்கை உறுதிப்படுத்தியுள்ளதாகக் கூறினார்.",
-    "இப்பகுதியில் பக்கவாதத்தின் பரவல் ஒப்பீட்டளவில் அதிகமாக இருப்பதாக அவர் கூறினார். ஆய்வில் பங்கேற்ற சமூகங்களில் சுமார் 10 பேரில் ஒருவர் பக்கவாதத்தை அனுபவித்திருப்பதாக ஆய்வுகள் தெரிவிக்கின்றன."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-11-28T01:52:32.281517+00:00"
-  },
-  {
-   "id": "ad224b75290f",
-   "type": "auto",
-   "title": "Sajith calls for new disaster management mechanism",
-   "summary": "Opposition Leader Premadasa has called for a new disaster management mechanism, saying Sri Lanka’s existing system had failed to adequately respond to the changing weather and climate conditions. Speaking in Parliament yesterday (27), Premadasa said the country’s disaster management approach…",
-   "link": "http://island.lk/sajith-calls-for-new-disaster-management-mechanism/",
-   "source": "The Island",
-   "source_domain": "island.lk",
-   "image": "http://island.lk/wp-content/uploads/2026/11/Sajith-calls-for-800x600.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-28T00:04:32+00:00",
-   "fetched": "2026-11-28T01:49:20.502060+00:00",
-   "page_chars": 8000,
-   "ai_title": "புதிய பேரிடர் மேலாண்மை பொறிமுறையை அமைக்குமாறு சஜித் கோரிக்கை விடுக்கிறார்",
-   "title_ta": "புதிய பேரிடர் மேலாண்மை பொறிமுறையை அமைக்குமாறு சஜித் கோரிக்கை விடுக்கிறார்",
-   "ai_summary": "இலங்கையின் தற்போதைய முறைமை மாறிவரும் வானிலை மற்றும் காலநிலை நிலைமைகளுக்குப் போதுமான முறையில் பதிலளிக்கத் தவறிவிட்டதாகக் கூறி, எதிர்க்கட்சித் தலைவர் பிரேமதாஸ புதிய பேரிடர் முகாமைத்துவ பொறிமுறையொன்றை உருவாக்குமாறு வேண்டுகோள் விடுத்துள்ளார்.",
-   "ai_body": [
-    "இலங்கையின் தற்போதைய முறைமை மாறிவரும் வானிலை மற்றும் காலநிலை நிலைமைகளுக்குப் போதுமான முறையில் பதிலளிக்கத் தவறிவிட்டதாகக் கூறி, எதிர்க்கட்சித் தலைவர் பிரேமதாஸ புதிய பேரிடர் முகாமைத்துவ பொறிமுறையொன்றை உருவாக்குமாறு வேண்டுகோள் விடுத்துள்ளார். நேற்று (27) பாராளுமன்றத்தில் உரையாற்றிய பிரேமதாஸ, நாட்டின் பேரிடர் மேலாண்மை அணுகுமுறை, முன்கூட்டியே தயாராகி சேதத்தை குறைப்பதற்கு பதிலாக, பேரிடர்கள் ஏற்பட்ட பிறகு பதிலளிப்பதில் பெரும்பாலும் கவனம் செலுத்துவதாக உள்ளது என்றார்.",
-    "இலங்கைக்கு பேரிடர் தயார்நிலை, இடர் குறைப்பு மற்றும் சேதக் குறைப்பு ஆகியவற்றில் கவனம் செலுத்தும் ஒரு பொறிமுறை தேவை என்று அவர் கூறினார். மேலும் இது தொடர்பாக ஜனாதிபதி அனுர குமார திசாநாயக்கவிடம் ஏற்கனவே பரிந்துரைகளை சமர்ப்பித்துள்ளதாகவும் அவர் தெரிவித்தார்."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-11-28T01:52:36.248277+00:00"
-  },
-  {
-   "id": "583f2bd109f5",
-   "type": "auto",
-   "title": "Parliament observes silence for Ditwah victims",
-   "summary": "Parliament observed a minute’s silence yesterday (27) in remembrance of those who lost their lives in Cyclone Ditwah, which caused widespread devastation across Sri Lanka. The observance took place when Parliament convened in the morning. The low-pressure area that formed in the sea, south of Sri…",
-   "link": "http://island.lk/parliament-observes-silence-for-ditwah-victims/",
-   "source": "The Island",
-   "source_domain": "island.lk",
-   "image": "http://island.lk/wp-content/uploads/2026/11/Parliament-observes.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-28T00:01:30+00:00",
-   "fetched": "2026-11-28T01:49:20.502060+00:00",
-   "page_chars": 8000,
-   "ai_title": "டித்வாஹ் பாதிக்கப்பட்டோருக்காக பாராளுமன்றம் மௌன அஞ்சலி செலுத்துகிறது",
-   "title_ta": "டித்வாஹ் பாதிக்கப்பட்டோருக்காக பாராளுமன்றம் மௌன அஞ்சலி செலுத்துகிறது",
-   "ai_summary": "இலங்கை முழுவதும் பரவலான பேரழிவை ஏற்படுத்திய டித்வா சூறாவளியில் உயிரிழந்தவர்களை நினைவுகூர்ந்து நாடாளுமன்றம் நேற்று (27) ஒரு நிமிட மௌன அஞ்சலி செலுத்தியது.",
-   "ai_body": [
-    "இலங்கை முழுவதும் பரவலான பேரழிவை ஏற்படுத்திய டித்வா சூறாவளியில் உயிரிழந்தவர்களை நினைவுகூர்ந்து நாடாளுமன்றம் நேற்று (27) ஒரு நிமிட மௌன அஞ்சலி செலுத்தியது. காலை பாராளுமன்றம் கூடியபோது இந்த அஞ்சலி நிகழ்வு இடம்பெற்றது.",
-    "2025 ஆம் ஆண்டு நவம்பர் மாதம் 26 ஆம் திகதி இலங்கைக்கு தெற்கே கடலில் உருவான குறைந்த அழுத்தப் பகுதி பின்னர் தீவிர சூறாவளி புயலாக வலுப்பெற்று தித்வா என்ற பெயரில் உருவானது. இது நாட்டின் பல பகுதிகளுக்கு கடுமையான மழை, பலத்த காற்று மற்றும் மண்சரிவுகளை ஏற்படுத்தியது.",
-    "சில பகுதிகளில் 24 மணி நேர காலப்பகுதியில் 540 மில்லிமீற்றர் வரையான மழைப் பதிவாகியுள்ளது, இது இலங்கையின் 25 மாவட்டங்களில் 22 மாவட்டங்களை கடுமையாகப் பாதித்துள்ளது."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-11-28T01:52:40.432926+00:00"
-  },
-  {
-   "id": "535236ae00c0",
-   "type": "auto",
-   "title": "Chamara Sampath, Secretary further remanded over corruption case",
-   "summary": "Colombo Chief Magistrate Asanga S. Bodaragama yesterday (27) ordered that Parliamentarian Chamara Sampath Dassanayake and his Private Secretary, Sumathipala Liyanaarachchi, be further remanded, until December 11, over a corruption allegation. The Magistrate also directed the Commission to…",
-   "link": "http://island.lk/chamara-sampath-secretary-further-remanded-over-corruption-case/",
-   "source": "The Island",
-   "source_domain": "island.lk",
-   "image": "http://island.lk/wp-content/uploads/2026/11/Chamara-Sampath-3.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-28T00:00:07+00:00",
-   "fetched": "2026-11-28T01:49:20.502060+00:00",
-   "page_chars": 8000,
-   "ai_title": "ஊழல் வழக்கில் செயலாளர் சமர சம்பத் மேலும் விளக்கமறியலில் வைக்கப்பட்டுள்ளார்",
-   "title_ta": "ஊழல் வழக்கில் செயலாளர் சமர சம்பத் மேலும் விளக்கமறியலில் வைக்கப்பட்டுள்ளார்",
-   "ai_summary": "ஊழல் குற்றச்சாட்டு தொடர்பில் நாடாளுமன்ற உறுப்பினர் சமர சம்பத் தஸநாயக்க மற்றும் அவரது தனிச் செயலாளர் சுமதிபால லியனாரச்சி ஆகியோரை டிசம்பர் 11 ஆம் திகதி வரை விளக்கமறியலில் வைக்க வேண்டுமென கொழும்பு பிரதம நீதவான் அசங்க எஸ்.",
-   "ai_body": [
-    "ஊழல் குற்றச்சாட்டு தொடர்பில் நாடாளுமன்ற உறுப்பினர் சமர சம்பத் தஸநாயக்க மற்றும் அவரது தனிச் செயலாளர் சுமதிபால லியனாரச்சி ஆகியோரை டிசம்பர் 11 ஆம் திகதி வரை விளக்கமறியலில் வைக்க வேண்டுமென கொழும்பு பிரதம நீதவான் அசங்க எஸ். போதரகம நேற்று (27) உத்தரவிட்டார்.",
-    "லஞ்சம் அல்லது ஊழல் குற்றச்சாட்டுகளை விசாரிக்கும் ஆணைக்குழு (CIABOC) தனது விசாரணைகளை விரைவாக முடித்து, நீதிமன்றத்திடம் அறிக்கை சமர்ப்பிக்குமாறு நீதிவான் உத்தரவிட்டார். முன்னதாக தஸநாயக்கவின் தனிச் செயலாளராகப் பணியாற்றிய லியனாரச்சியின் சார்பாக தாக்கல் செய்யப்பட்ட ஜாமீன் மனுவை நீதிமன்றம் நிராகரித்தது.",
-    "அவர் தற்போது இந்த வழக்கு தொடர்பாக விளக்கமறியலில் உள்ளார்."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-11-28T01:52:44.978698+00:00"
-  },
-  {
-   "id": "5f0c28695dd6",
-   "type": "auto",
-   "title": "Established mini-hydro operator enters the market with a functioning, revenue-generating natural asset",
-   "summary": "‘Proven physical asset meets patient price discovery in the secondary market’ By Sanath Nanayakkare Falcon Valley Hydro Limited (FVH) took a markedly grounded path onto the Colombo Stock Exchange (CSE) Empower Board last week – bringing a mature, revenue-generating natural asset straight to the…",
-   "link": "http://island.lk/established-mini-hydro-operator-enters-the-market-with-a-functioning-revenue-generating-natural-asset/",
-   "source": "The Island",
-   "source_domain": "island.lk",
-   "image": "http://island.lk/wp-content/uploads/2026/11/established-mini-hydro.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T23:58:34+00:00",
-   "fetched": "2026-11-28T01:49:20.502060+00:00",
-   "page_chars": 7095
-  },
-  {
-   "id": "ab6497e92b46",
-   "type": "auto",
-   "title": "JVP: Trade union past and realities of power",
-   "summary": "Saturday 28th November, 2026 There was a lull in labour struggles following the 2024 regime change, prompting some political analysts to claim that the JVP had been behind workers’ protest marches, strikes, etc., and that its ascent to power was the reason for the relative calm on the trade union…",
-   "link": "http://island.lk/jvp-trade-union-past-and-realities-of-power/",
-   "source": "The Island",
-   "source_domain": "island.lk",
-   "image": "http://island.lk/wp-content/uploads/2024/06/edit-1-2-1000x600.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T23:47:36+00:00",
-   "fetched": "2026-11-28T01:49:20.502060+00:00",
-   "page_chars": 8000
-  },
-  {
-   "id": "f750508f5522",
-   "type": "auto",
-   "title": "St. Aloysius’ record innings win, DSS and St. Joseph’s players get suspended",
-   "summary": "by Reemus Fernando St. Aloysius’ College, Galle registered an innings and 19 runs win over St. Joseph Vaz College, Wennappuwa in the Under-19 Division I Tier ‘B’ two-day cricket tournament match at Katuneriya. ‎St. Joseph Vaz, who were dismissed for just 72 in their first innings, were bowled out…",
-   "link": "http://island.lk/st-aloysius-record-innings-win-dss-and-st-josephs-players-get-suspended/",
-   "source": "The Island",
-   "source_domain": "island.lk",
-   "image": "http://island.lk/wp-content/uploads/2026/07/School-Cricket.webp",
-   "lang": "en",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "world",
-    "srilanka"
-   ],
-   "published": "2026-11-27T23:47:34+00:00",
-   "fetched": "2026-11-28T01:49:20.502060+00:00",
-   "page_chars": 8000
-  },
-  {
-   "id": "f0230b4f9b07",
-   "type": "auto",
-   "title": "Sri Lanka A storm into final after Croospulle, Jayawardena tons",
-   "summary": "Sri Lanka A produced a commanding batting performance to chase down India A’s 318-run target in the first semi-final of the Asia Cup Rising Stars in Doha. The chase was headlined by magnificent centuries from Lasith Croospulle and Sineth Jayawardena, who laid the foundation for Sri Lanka A’s…",
-   "link": "http://island.lk/sri-lanka-a-storm-into-final-after-croospulle-jayawardena-tons-2/",
-   "source": "The Island",
-   "source_domain": "island.lk",
-   "image": "http://island.lk/wp-content/uploads/2026/11/Sri-Lanka-A-storm.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka",
-    "world"
-   ],
-   "published": "2026-11-27T23:45:38+00:00",
-   "fetched": "2026-11-28T01:49:20.502060+00:00",
-   "page_chars": 8000
-  },
-  {
-   "id": "82cc59e35616",
-   "type": "auto",
-   "title": "Lanka moves to turn industrial parks green",
-   "summary": "Sri Lanka is taking an important step towards making its industrial parks more resource-efficient, environmentally responsible and competitive. With approximately 75 industrial parks, hosting more than 1,200 manufacturing enterprises and providing over 126,000 jobs, the country has a significant…",
-   "link": "http://island.lk/lanka-moves-to-turn-industrial-parks-green/",
-   "source": "The Island",
-   "source_domain": "island.lk",
-   "image": "http://island.lk/wp-content/uploads/2026/11/Lanka-moves-650x600.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T23:45:19+00:00",
-   "fetched": "2026-11-28T01:49:20.502060+00:00",
-   "page_chars": 8000
-  },
-  {
-   "id": "125ae571babe",
-   "type": "auto",
-   "title": "Families light flames at Amparai’s Kanchikudiyaru LTTE cemetery for Maaveerar Naal",
-   "summary": "A woman holds a flame as families gather at the Kanchikudiyaru thuyilum illam in Amparai. Parents and relatives of fallen LTTE fighters gathered at the Kanchikudiyaru thuyilum illam in Amparai on Friday evening to mark Maaveerar Naal, lighting flames and laying flowers at the cemetery. Large…",
-   "link": "http://www.tamilguardian.com/content/families-light-flames-amparais-kanchikudiyaru-thuyilum-illam-maaveerar-naal",
-   "source": "Tamil Guardian",
-   "source_domain": "tamilguardian.com",
-   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/North-East/261127-kanjikudicharu-maaveerar-naal-2.jpg",
-   "lang": "en",
-   "category": "jaffna",
-   "tags": [
-    "jaffna"
-   ],
-   "published": "2026-11-27T23:09:00+00:00",
-   "fetched": "2026-11-28T01:49:20.502060+00:00",
-   "page_chars": 1686,
-   "ai_title": "மாவீரர் தினத்திற்காக அம்பாறையின் காஞ்சிகுடியாறு தமிழீழ விடுதலைப் புலிகள் கல்லறையில் குடும்பத்தினர் தீபங்களை ஏற்றுகிறார்கள்",
-   "title_ta": "மாவீரர் தினத்திற்காக அம்பாறையின் காஞ்சிகுடியாறு தமிழீழ விடுதலைப் புலிகள் கல்லறையில் குடும்பத்தினர் தீபங்களை ஏற்றுகிறார்கள்",
-   "ai_summary": "அம்பாறையில் உள்ள காஞ்சிகுடியாறு துயிலுமில்லத்தில் குடும்பத்தினர் கூடும்போது ஒரு பெண் ஒரு தீபத்தை ஏந்தியுள்ளார்.",
-   "ai_body": [
-    "அம்பாறையில் உள்ள காஞ்சிகுடியாறு துயிலுமில்லத்தில் குடும்பத்தினர் கூடும்போது ஒரு பெண் ஒரு தீபத்தை ஏந்தியுள்ளார். மாவீரர் நாளைக் கடைப்பிடிப்பதற்காக, வீழ்ந்த விடுதலைப் புலிகளின் போராளிகளின் பெற்றோர்களும் உறவினர்களும் வெள்ளிக்கிழமை மாலை அம்பாறையில் உள்ள காஞ்சிகுடியாறு துயிலுமில்லத்தில் கூடி, சுடர்களை ஏற்றி, கல்லறையில் மலர்களை வைத்தனர்.",
-    "அந்தப் பகுதியெங்கிலும் இருந்து ஏராளமானோர் குடும்பத்தினருடன் இணைந்து கொண்டதாகவும், பலரும் கண்ணீருடன் வீரமரணம் அடைந்தவர்களுக்கு அஞ்சலி செலுத்தியதாகவும் உள்ளூர் ஊடகங்கள் செய்தி வெளியிட்டுள்ளன. புனிதப் பணியாளர்களும் துக்கம் கொண்டவர்களும் கல்லறையில் தீபங்களை ஏற்றுகிறார்கள்.",
-    "வடகிழக்கு முழுவதும் உள்ள தூயிலும் இல்லம் போலவே, காஞ்சிகுடியாரும் 2009-க்குப் பிறகு இலங்கை இராணுவத்தால் அழிக்கப்பட்டது."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-11-28T01:52:04.262573+00:00"
-  },
-  {
-   "id": "8ad938865ef0",
-   "type": "auto",
-   "title": "Crowds light flames at Sampur's Alankulam LTTE cemetery for Maaveerar Naal",
-   "summary": "Crowds fill the grounds of the Alankulam thuyilum illam in Sampur on Maaveerar Naal Crowds gathered at the Alankulam thuyilum illam in Sampur, Trincomalee, on Friday evening to mark Maaveerar Naal, lighting flames for the fallen at a resting place where Sri Lankan police blocked mourners from…",
-   "link": "http://www.tamilguardian.com/content/crowds-light-flames-sampurs-alankulam-thuyilum-illam-maaveerar-naal",
-   "source": "Tamil Guardian",
-   "source_domain": "tamilguardian.com",
-   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/North-East/261127%20Sampur%20Alankulam%20Maaveerar%20Naal/261127%20Sampur%20Alankulam%20Maaveerar%20Naal%20%281%29.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka",
-    "jaffna"
-   ],
-   "published": "2026-11-27T23:08:40+00:00",
-   "fetched": "2026-11-28T01:49:20.502060+00:00",
-   "page_chars": 2290
-  },
-  {
-   "id": "45f62ac3b50c",
-   "type": "auto",
-   "title": "Thousands gather at Theravil as Mullaitivu shuts down for Maaveerar Naal",
-   "summary": "Thousands gathered at the Theravil Maaveerar Thuyilum Illam in Visuvamadu, Mullaitivu. Thousands of Tamils filled the Theravil Maaveerar Thuyilum Illam in Visuvamadu on Friday evening, flames held above their heads, as Mullaitivu marked Tamil Eelam National Maaveerar Naal. Remembrance was held at…",
-   "link": "http://www.tamilguardian.com/content/thousands-gather-theravil-mullaitivu-shuts-down-maaveerar-naal",
-   "source": "Tamil Guardian",
-   "source_domain": "tamilguardian.com",
-   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/North-East/261127-theravil-crowd-flames.jpg",
-   "lang": "en",
-   "category": "jaffna",
-   "tags": [
-    "jaffna"
-   ],
-   "published": "2026-11-27T22:41:41+00:00",
-   "fetched": "2026-11-28T01:49:20.502060+00:00",
-   "page_chars": 4550,
-   "ai_title": "மாவீரர் நாளுக்காக முல்லைத்தீவு முடங்கிய நிலையில் ஆயிரக்கணக்கானோர் தேராவில் ஒன்று கூடினர்",
-   "title_ta": "மாவீரர் நாளுக்காக முல்லைத்தீவு முடங்கிய நிலையில் ஆயிரக்கணக்கானோர் தேராவில் ஒன்று கூடினர்",
-   "ai_summary": "முல்லைத்தீவு, விசுவமடுவில் உள்ள தெரவில் மாவீரர் துயிலுமில்லத்தில் ஆயிரக்கணக்கானோர் ஒன்று கூடினர்.",
-   "ai_body": [
-    "முல்லைத்தீவு, விசுவமடுவில் உள்ள தெரவில் மாவீரர் துயிலுமில்லத்தில் ஆயிரக்கணக்கானோர் ஒன்று கூடினர். முல்லைத்தீவு தமிழீழ தேசிய மாவீரர் நாளைக் கொண்டாடிய நிலையில், வெள்ளிக்கிழமை மாலை முல்லைத்தீவு விசுவமடுவில் உள்ள தெரவில் மாவீரர் துயிலுமில்லத்தை ஆயிரக்கணக்கான தமிழர்கள் நிரப்பி, தங்கள் தலைக்கு மேல் தீபங்களை ஏந்தியிருந்தனர்.",
-    "கடற்கரையில் உள்ள அலம்பிலில் உள்ள இளைப்பாறும் இடத்திலிருந்து 2009க்குப் பிறகு இலங்கை இராணுவத்தால் சமன் செய்யப்பட்ட உள்நாட்டு மயானங்கள் வரை, மாவட்டம் முழுவதும் உள்ள மயானங்கள், நினைவு மண்டபங்கள் மற்றும் சாலையோரத்தில் உள்ள கோயில்களில் நாள் முழுவதும் நினைவேந்தல் நடைபெற்றது. புத்துக்குடியிருப்பில், அனைத்துக் கடைகளும் அடைக்கப்பட்டிருந்தன, வெறிச்சோடிய பிரதான வீதியின் மேலே சிவப்பு மற்றும் மஞ்சள்க் கொடிகள் தொங்கவிடப்பட்டிருந்தன."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-11-28T01:52:08.597620+00:00"
-  },
-  {
-   "id": "eebf5825a1eb",
-   "type": "auto",
-   "title": "NPP MP marks Prabhakaran’s birthday and Maaveerar Naal",
-   "summary": "Karunanathan Ilankumaran, NPP MP for Jaffna. Karunanathan Ilankumaran, a Jaffna MP from Sri Lanka’s ruling National People’s Power (NPP), marked LTTE leader Velupillai Prabhakaran’s birthday and Maaveerar Naal on social media this week, after a warning from a government minister to party members…",
-   "link": "http://www.tamilguardian.com/content/npp-mp-marks-prabhakarans-birthday-and-maaveerar-naal-sri-lankan-police-arrest-tamils",
-   "source": "Tamil Guardian",
-   "source_domain": "tamilguardian.com",
-   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/North-East/260716ilankumaran/1739081470-IMG-20250130-WA0032.jpg",
-   "lang": "en",
-   "category": "jaffna",
-   "tags": [
-    "jaffna",
-    "srilanka"
-   ],
-   "published": "2026-11-27T22:37:40+00:00",
-   "fetched": "2026-11-28T01:49:20.502060+00:00",
-   "page_chars": 3320,
-   "ai_title": "தேசிய மக்கள் சக்தி நாடாளுமன்ற உறுப்பினர் பிரபாகரனின் பிறந்த நாளையும் மாவீரர் நாளையும் நினைவு கூர்ந்தார்",
-   "title_ta": "தேசிய மக்கள் சக்தி நாடாளுமன்ற உறுப்பினர் பிரபாகரனின் பிறந்த நாளையும் மாவீரர் நாளையும் நினைவு கூர்ந்தார்",
-   "ai_summary": "யாழ்ப்பாணத்துக்கான NPP நாடாளுமன்ற உறுப்பினர் கருணநாதன் இளங்குமரன்.",
-   "ai_body": [
-    "யாழ்ப்பாணத்துக்கான NPP நாடாளுமன்ற உறுப்பினர் கருணநாதன் இளங்குமரன். இலங்கையின் ஆளும் தேசிய மக்கள் சக்தி (NPP) கட்சியைச் சேர்ந்த யாழ்ப்பாண நாடாளுமன்ற உறுப்பினர் கருணநாதன் இளங்குமரன், நினைவு நிகழ்வுகளில் கலந்து கொள்ள வேண்டாம் என்று கட்சி உறுப்பினர்களுக்கு அரசாங்க அமைச்சர் எச்சரித்ததைத் தொடர்ந்து, இந்த வாரம் சமூக ஊடகங்களில் விடுதலைப் புலிகளின் தலைவர் வேலுப்பிள்ளை பிரபாகரனின் பிறந்த நாளையும் மாவீரர் நாளையும் நினைவுகூர்ந்தார்.",
-    "வியாழக்கிழமை, பிரபாகரனின் 72வது பிறந்த நாளில், யாருடைய பிறந்தநாளை அன்று வாழ்த்த வேண்டும் என்பது தனக்கு \"தெளிவாக இல்லை\" என்று இளங்குமரன் தனது ஃபேஸ்புக் பக்கத்தில் எழுதியிருந்தார், \"ஆனால் அன்று ஒரு தலைவர் பிறந்தார் என்பது வரலாற்று உண்மை."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-11-28T01:52:13.285120+00:00"
-  },
-  {
-   "id": "25ce2e1c7d6d",
-   "type": "auto",
-   "title": "Tamil MPs light candles for the Maaveerar inside Sri Lanka's Parliament",
-   "summary": "Two Tamil MPs lit candles for the Maaveerar inside Sri Lanka's Parliament on Maaveerar Naal, standing in silence before an image of the karthigai flower on a table draped in red and yellow, the colours of the Tamil Eelam national flag. The Batticaloa MP Shanakiyan Rasamanickam and the Trincomalee…",
-   "link": "http://www.tamilguardian.com/content/tamil-mps-light-candles-maaveerar-inside-sri-lankas-parliament",
-   "source": "Tamil Guardian",
-   "source_domain": "tamilguardian.com",
-   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/Sri%20Lanka/261127%20Parliament%20Maaveerar/261127%20Parliament%20Maaveerar%20%282%29.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka",
-    "jaffna"
-   ],
-   "published": "2026-11-27T22:34:33+00:00",
-   "fetched": "2026-11-28T01:49:20.502060+00:00",
-   "page_chars": 2619
-  },
-  {
-   "id": "b42ae85ca1ed",
-   "type": "auto",
-   "title": "Thousands gather in Ambasamudram as Tamil Nadu marks Maaveerar Naal",
-   "summary": "Thousands fill the ground at Ambasamudram, beneath a banner reading ‘the life of the Tamil warrior who fell as a seed is our history’. Maaveerar Naal was commemorated across Tamil Nadu on Friday, with the leaders of two Tamil nationalist parties heading public meetings in Tirunelveli and Dharmapuri…",
-   "link": "http://www.tamilguardian.com/content/maaveerar-naal-marked-across-tamil-nadu-vck-and-ntk-lead-commemorations",
-   "source": "Tamil Guardian",
-   "source_domain": "tamilguardian.com",
-   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/North-East/261127-ambasamudram-ntk-crowd.jpg",
-   "lang": "en",
-   "category": "jaffna",
-   "tags": [
-    "jaffna"
-   ],
-   "published": "2026-11-27T20:51:40+00:00",
-   "fetched": "2026-11-28T01:49:20.502060+00:00",
-   "page_chars": 3780,
-   "ai_title": "தமிழ்நாடு மாவீரர் நாளைக் கொண்டாடும் நிலையில் ஆயிரக்கணக்கானோர் அம்பாசமுத்திரத்தில் கூடினர்",
-   "title_ta": "தமிழ்நாடு மாவீரர் நாளைக் கொண்டாடும் நிலையில் ஆயிரக்கணக்கானோர் அம்பாசமுத்திரத்தில் கூடினர்",
-   "ai_summary": "\"வித்தாக விழுந்த தமிழ்ப் போராளியின் வாழ்க்கைதான் நம் வரலாறு\" என்று எழுதப்பட்ட பதாகைக்குக் கீழே ஆயிரக்கணக்கானோர் அம்பாசமுத்திரத்தில் கூடியுள்ளனர்.",
-   "ai_body": [
-    "\"வித்தாக விழுந்த தமிழ்ப் போராளியின் வாழ்க்கைதான் நம் வரலாறு\" என்று எழுதப்பட்ட பதாகைக்குக் கீழே ஆயிரக்கணக்கானோர் அம்பாசமுத்திரத்தில் கூடியுள்ளனர். தமிழ் ஈழத்திற்காகப் போராடி உயிர்நீத்தவர்களை நினைவுகூரும் வகையில், இரண்டு தமிழ் தேசியக் கட்சிகளின் தலைவர்கள் திருநெல்வேலி மற்றும் தர்மபுரி மாவட்டங்களில் பொதுக் கூட்டங்களை நடத்திய நிலையில், வெள்ளிக்கிழமை அன்று தமிழ்நாடு முழுவதும் மாவீரர் நாள் அனுசரிக்கப்பட்டது.",
-    "திருநெல்வேலி மாவட்டம் அம்பாசமுத்திரத்தில் உள்ள அகத்தியர்பட்டியில் நடந்த மாவீரர் நாள் பொதுக் கூட்டத்திற்கு நாம்தமிழர் கட்சி ஆயிரக்கணக்கான மக்களைக் கவர்ந்தது. அங்கு கட்சியின் தலைமை ஒருங்கிணைப்பாளர் சீமான் தீபம் ஏற்றினார் மற்றும் நினைவஞ்சலி உரையை நிகழ்த்தினார் என்று கட்சி தெரிவித்துள்ளது."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-11-28T01:52:17.783090+00:00"
-  },
-  {
-   "id": "0716d6327d5e",
-   "type": "auto",
-   "title": "Navy seizes suspected drug vessel, arrests 7 foreigners",
-   "summary": "The Sri Lanka Navy has intercepted a stateless vessel suspected of carrying narcotics during a special operation in international waters Continue Reading The post Navy seizes suspected drug vessel, arrests 7 foreigners appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/28/navy-seizes-suspected-drug-vessel-arrests-7-foreigners/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/FB_IMG_1795811499420.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T20:33:55+00:00",
-   "fetched": "2026-11-28T01:49:20.502060+00:00",
-   "page_chars": 479
-  },
-  {
-   "id": "c3ac3735c24f",
-   "type": "auto",
-   "title": "PM leads remembrance ceremony for Cyclone Ditwah victims in Badulla",
-   "summary": "A special Buddhist religious programme was held at the Muthiyangana Raja Maha Viharaya in Badulla on November 26 to commemorate Continue Reading The post PM leads remembrance ceremony for Cyclone Ditwah victims in Badulla appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/28/pm-leads-remembrance-ceremony-for-cyclone-ditwah-victims-in-badulla/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/FB_IMG_1795811158157.jpg",
-   "lang": "en",
-   "category": "world",
-   "tags": [
-    "world",
-    "srilanka"
-   ],
-   "published": "2026-11-27T20:27:33+00:00",
-   "fetched": "2026-11-28T01:49:20.502060+00:00",
-   "page_chars": 606
-  },
-  {
-   "id": "ac7d74cfdce2",
-   "type": "auto",
-   "title": "Suspect arrested with leopard teeth in Anuradhapura",
-   "summary": "A suspect was arrested in Anuradhapura on Friday (27) for allegedly possessing two leopard teeth intended for illegal sale. The Continue Reading The post Suspect arrested with leopard teeth in Anuradhapura appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/28/suspect-arrested-with-leopard-teeth-in-anuradhapura/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Screenshot_20261128_014659_Facebook.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T20:18:03+00:00",
-   "fetched": "2026-11-28T01:49:20.502060+00:00",
-   "page_chars": 534
-  },
-  {
-   "id": "a61296b268ae",
-   "type": "auto",
-   "title": "Sri Lanka successfully hosts 1,200 Chinese tourists in mega MICE event",
-   "summary": "A group of 1,200 Chinese travellers successfully concluded a large-scale MICE tourism programme in Sri Lanka, marking a significant milestone Continue Reading The post Sri Lanka successfully hosts 1,200 Chinese tourists in mega MICE event appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/28/sri-lanka-successfully-hosts-1200-chinese-tourists-in-mega-mice-event/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Screenshot_20261128_014135_Editor-Lite.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T20:12:10+00:00",
-   "fetched": "2026-11-28T01:49:20.502060+00:00",
-   "page_chars": 926
-  },
-  {
-   "id": "448c142b8121",
-   "type": "auto",
-   "title": "In Pictures - Thousands light flames for their Maaveerar at Kanagapuram",
-   "summary": "Families hold flames aloft as darkness falls over the Kanagapuram Maaveerar thuyilum illam in Kilinochchi. Photograph: Uthayarasa Shalin Thousands of Eelam Tamils filled the Kanagapuram Maaveerar thuyilum illam in Kilinochchi on Friday to mark Maaveerar Naal, lighting flames at the graves of fallen…",
-   "link": "http://www.tamilguardian.com/content/pictures-thousands-light-flames-their-maaveerar-kanagapuram",
-   "source": "Tamil Guardian",
-   "source_domain": "tamilguardian.com",
-   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/North-East/261127-kanagapuram-pictures-16.jpg",
-   "lang": "en",
-   "category": "jaffna",
-   "tags": [
-    "jaffna"
-   ],
-   "published": "2026-11-27T20:05:52+00:00",
-   "fetched": "2026-11-28T01:49:20.502060+00:00",
-   "page_chars": 4237,
-   "ai_title": "படங்களில் - கனகாபுரத்தில் ஆயிரக்கணக்கானோர் தங்கள் மாவீரர்களுக்காகத் தீவட்டிகளை ஏற்றினர்",
-   "title_ta": "படங்களில் - கனகாபுரத்தில் ஆயிரக்கணக்கானோர் தங்கள் மாவீரர்களுக்காகத் தீவட்டிகளை ஏற்றினர்",
-   "ai_summary": "கிளிநொச்சியில் உள்ள கனகபுரம் மாவீரர் துயிலுமில்லம் மீது இருள் சூழ்ந்தபோது குடும்பத்தினர் தீபங்களை உயர்த்திப் பிடித்திருந்தனர்.",
-   "ai_body": [
-    "கிளிநொச்சியில் உள்ள கனகபுரம் மாவீரர் துயிலுமில்லம் மீது இருள் சூழ்ந்தபோது குடும்பத்தினர் தீபங்களை உயர்த்திப் பிடித்திருந்தனர். புகைப்படம்: உதயராசா ஷாலின் மாவீரர் நாளைக் கொண்டாடும் வகையில் ஆயிரக்கணக்கான ஈழத் தமிழர்கள் வெள்ளிக்கிழமை கிளிநொச்சியில் உள்ள கனகபுரம் மாவீரர் துயிலுமில்லத்தை நிரப்பி, மாலை நேரமாகி இரவு நேரமாக மாறியபோது மாவீரரான விடுதலைப் புலிகளின் கல்லறைகளில் தீபங்களை ஏற்றினர்.",
-    "மாவீரர் - அதாவது 'பெரிய ஹீரோக்கள்' - என்பது ஈழத் தமிழர்கள் தமிழீழ விடுதலைப் போரில் உயிர்நீத்தவர்களைக் குறிக்கப் பயன்படுத்தும் சொல். அவர்களின் நினைவாக ஒவ்வொரு ஆண்டும் நவம்பர் 27 அன்று மாவீரர் நாள் அனுசரிக்கப்படுகிறது.",
-    "துயிலுமில்லம் அல்லது ‘இளைப்பாறும் இடங்கள்’ என்பவை அவர்களில் பலர் அடக்கம் செய்யப்பட்ட கல்லறைகளாகும்."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-11-28T01:52:22.657559+00:00"
-  },
-  {
-   "id": "a385ac34fb83",
-   "type": "auto",
-   "title": "Maaveerar remembrance events held across North and East",
-   "summary": "Thousands of people gathered at several locations across Sri Lanka’s Northern and Eastern provinces on Friday to remember those who Continue Reading The post Maaveerar remembrance events held across North and East appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/28/maaveerar-remembrance-events-held-across-north-and-east/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/IMG-20261128-WA0001.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T20:01:33+00:00",
-   "fetched": "2026-11-28T01:49:20.502060+00:00",
-   "page_chars": 554
-  },
-  {
-   "id": "273811079699",
-   "type": "auto",
-   "title": "Remembering R.I.T. Alles: The Educator Whose Legacy Continues to Shape Generations",
-   "summary": "Thirteen years after his passing, the remarkable life of Ralph Ignatius Thomas Alles reminds Sri Lanka that the greatest achievement Continue Reading The post Remembering R.I.T. Alles: The Educator Whose Legacy Continues to Shape Generations appeared first on Newswire .",
-   "link": "https://www.newswire.lk/business/remembering-r-i-t-alles-the-educator-whose-legacy-continues-to-shape-generations/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/R-I-T-Alles-1000.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka",
-    "world"
-   ],
-   "published": "2026-11-27T18:31:11+00:00",
-   "fetched": "2026-11-27T18:49:36.710901+00:00",
-   "page_chars": 6546,
-   "ai_title": "ஆர்.ஐ.டி. அல்லேஸை நினைவுகூர்தல்: தலைமுறைகளைத் தொடர்ந்து வடிவமைத்து வரும் கல்வியாளரின் மரபு",
-   "title_ta": "ஆர்.ஐ.டி. அல்லேஸை நினைவுகூர்தல்: தலைமுறைகளைத் தொடர்ந்து வடிவமைத்து வரும் கல்வியாளரின் மரபு",
-   "ai_summary": "ரால்ஃப் இக்னேஷியஸ் தாமஸ் அல்லெஸ் மறைந்து பதின்மூன்று ஆண்டுகளுக்குப் பிறகு, ஒரு கல்வியாளரின் மிகப்பெரிய சாதனை அவர்கள் கட்டியெழுப்பும் நிறுவனங்கள் அல்ல, மாறாக அவர்கள் மாற்றியமைக்கும் வாழ்க்கைகள்தான் என்பதை அவரது குறிப்பிடத்தக்க வாழ்க்கை இலங்கைக்கு நினைவூட்டுகிறது.",
-   "ai_body": [
-    "ரால்ஃப் இக்னேஷியஸ் தாமஸ் அல்லெஸ் மறைந்து பதின்மூன்று ஆண்டுகளுக்குப் பிறகு, ஒரு கல்வியாளரின் மிகப்பெரிய சாதனை அவர்கள் கட்டியெழுப்பும் நிறுவனங்கள் அல்ல, மாறாக அவர்கள் மாற்றியமைக்கும் வாழ்க்கைகள்தான் என்பதை அவரது குறிப்பிடத்தக்க வாழ்க்கை இலங்கைக்கு நினைவூட்டுகிறது. ஒரு காலத்தில் ஒரு பள்ளி மாணவன் தனது பள்ளிக் கட்டணத்தை செலுத்த முடியாமல் தவித்து வந்தான்.",
-    "அவனது தந்தை இதய நோயால் இறந்துவிட்டதால், நான்கு குழந்தைகளும், தன் குடும்பத்தை ஆதரிக்கப் போராடும் ஒரு தாயும் இருந்தனர். மனமுடைந்து, தன் குழந்தைகளை ஊட்டிக்காக்க தன் தையல் இயந்திரத்தைக்கூட அவள் விற்றுவிட்டாள்.",
-    "தலைமை ஆசிரியர் அந்தச் சிறுவனை அழைத்தபோது, அவன் என்ன நடக்கும் என்று தெரியாமல் நடுநடுங்கி அவனுக்கு முன்பாக நின்றான். ஆனால் அவனைக் கடிந்துகொள்வதற்குப் பதிலாக, தலைமை ஆசிரியர் அவனது பேச்சைக் கேட்டார்."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-11-27T18:52:11.444422+00:00"
-  },
-  {
-   "id": "60e06e6acd9a",
-   "type": "auto",
-   "title": "கடற்றொழில் அமைச்சுக்கு வரலாற்றில் அதிகூடிய நிதி ஒதுக்கீடு!",
-   "summary": "2027ஆம் ஆண்டுக்கான வரவு செலவுத் திட்டத்தில் கடற்றொழில் அமைச்சுக்கு 24,024.5 மில்லியன் ரூபாய் ஒதுக்கப்பட்டுள்ளதுடன், இது அண்மைக்கால வரலாற்றில் கடற்றொழில் துறைக்காக ஒதுக்கப்பட்ட அதிகூடிய",
-   "link": "https://adaderanatamil.lk/news/252702",
-   "source": "அத தெரண தமிழ்",
-   "source_domain": "adaderanatamil.lk",
-   "image": null,
-   "lang": "ta",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T18:25:03+00:00",
-   "fetched": "2026-11-28T09:58:22.618844+00:00"
-  },
-  {
-   "id": "6deda7998df8",
-   "type": "auto",
-   "title": "கலை மற்றும் கலாசார கிராமம் ஒன்றை நிறுவுவதற்கு கூட்டு அமைச்சரவைப் பத்திரம்",
-   "summary": "புத்தசாசன, சமய மற்றும் கலாசார அலுவல்கள் பற்றிய அமைச்சுசார் ஆலோசனைக் குழு அதன் தலைவரும், அமைச்சருமான கலாநிதி ஹினிதும சுனில் செனெவியின் தலைமையில் அண்மையில் பாராளுமன்ற",
-   "link": "https://adaderanatamil.lk/news/252701",
-   "source": "அத தெரண தமிழ்",
-   "source_domain": "adaderanatamil.lk",
-   "image": null,
-   "lang": "ta",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T17:50:54+00:00",
-   "fetched": "2026-11-28T09:58:22.618844+00:00"
-  },
-  {
-   "id": "c9cc69ee8f02",
-   "type": "auto",
-   "title": "கடற்படையினரால் 116 பில்லியன் ரூபாய் பெறுமதியான போதைப்பொருட்கள் கைப்பற்றல்",
-   "summary": "'முழு நாடுமே ஒன்றாக' தேசிய நடவடிக்கைத் தொடரின் கீழ் இதுவரை 116 பில்லியன் ரூபாய் பெறுமதியான போதைப்பொருட்கள் கடற்படையினரால் கைப்பற்றப்பட்டுள்ளதாகப் பாதுகாப்பு பிரதி அமைச்சர் அருண",
-   "link": "https://adaderanatamil.lk/news/252700",
-   "source": "அத தெரண தமிழ்",
-   "source_domain": "adaderanatamil.lk",
-   "image": null,
-   "lang": "ta",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T17:32:50+00:00",
-   "fetched": "2026-11-28T09:58:22.618844+00:00"
-  },
-  {
-   "id": "1aa9037fa925",
-   "type": "auto",
-   "title": "சைபர் தாக்குதலுக்கு உள்ளான DMT கணினி அமைப்பு வழமைக்கு",
-   "summary": "சைபர் தாக்குதலுக்கு உள்ளான மோட்டார் வாகன போக்குவரத்துத் திணைக்களத்தின் கணினி அமைப்பு வழமைக்குத் திரும்பியுள்ளது.",
-   "link": "https://adaderanatamil.lk/news/252699",
-   "source": "அத தெரண தமிழ்",
-   "source_domain": "adaderanatamil.lk",
-   "image": null,
-   "lang": "ta",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T17:05:45+00:00",
-   "fetched": "2026-11-28T09:58:22.618844+00:00"
-  },
-  {
-   "id": "7cad09f6af28",
-   "type": "auto",
-   "title": "Thousands fill Kanagapuram cemetery as Kilinochchi marks Maaveerar Naal",
-   "summary": "Thousands fill the grounds at Kanagapuram, flames burning among the graves. Thousands of Eelam Tamils gathered at thuyilum illam across Kilinochchi on Friday to mark Maaveerar Naal, filling the Kanagapuram and Mulankavil cemeteries with flames, days after Sri Lankan police seized a Maaveerar Naal…",
-   "link": "http://www.tamilguardian.com/content/thousands-fill-kanagapuram-cemetery-kilinochchi-marks-maaveerar-naal",
-   "source": "Tamil Guardian",
-   "source_domain": "tamilguardian.com",
-   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/North-East/261127 Kanagapuram Maaveerar Naal/261127 Kanagapuram Maaveerar Naal (1).jpg",
-   "lang": "en",
-   "category": "jaffna",
-   "tags": [
-    "jaffna"
-   ],
-   "published": "2026-11-27T16:48:42+00:00",
-   "fetched": "2026-11-27T18:49:36.710901+00:00",
-   "page_chars": 2506,
-   "ai_title": "கிளிநொச்சி மாவீரர் நாளைக் கொண்டாடும் நிலையில் கனகபுரம் மயானம் ஆயிரக்கணக்கானோரால் நிரம்பியது",
-   "title_ta": "கிளிநொச்சி மாவீரர் நாளைக் கொண்டாடும் நிலையில் கனகபுரம் மயானம் ஆயிரக்கணக்கானோரால் நிரம்பியது",
-   "ai_summary": "கனகபுரத்தில் ஆயிரக்கணக்கானோர் கூடியுள்ளனர், கல்லறைகளுக்கு மத்தியில் தீவட்டிகள் எரிந்துகொண்டிருக்கின்றன.",
-   "ai_body": [
-    "கனகபுரத்தில் ஆயிரக்கணக்கானோர் கூடியுள்ளனர், கல்லறைகளுக்கு மத்தியில் தீவட்டிகள் எரிந்துகொண்டிருக்கின்றன. கிளிநொச்சியில் உள்ள கனகபுரம் துயிலுமில்லத்தை ஆயிரக்கணக்கானோர் நிரப்பியிருந்தனர்.",
-    "அங்கு கல்லறைகள் முழுவதும் தீபங்கள் ஏற்றப்பட்டிருந்தன. களிறாச்சியில் உள்ள கனகபுரம் துயிலுமில்லத்தில் மாவீரர் நாளைக் கடைப்பிடிப்பதற்காக வெள்ளிக்கிழமை மாலை ஆயிரக்கணக்கானோர் கூடி, தங்கள் பிள்ளைகளின் கல்லறைகளில் தீபங்களை ஏற்றினர்.",
-    "கல்லறை ஒளி மற்றும் அழுகைகளால் நிறைந்திருந்தது. நினைவு மணி அடிக்கப்பட்டு, தியாகத்தின் சுடர் ஏற்றப்பட்டது, அதன் பிறகு இறந்தவர்களின் உறவினர்கள் அஞ்சலி செலுத்தத் தொடங்கினர்.",
-    "மாலை 6.05 மணிக்கு பிரதான சுடர் ஏற்றப்பட்டது, மேலும் குடும்பத்தினர் தங்கள் குழந்தைகளின் இளைப்பாறும் இடங்களுக்குச் சென்று சுடர்களை ஏற்றி மலர்களைத் தூவினர். கல்லறைகளின் வரிசைகளில் தீபம் ஏற்றப்பட்டது."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-11-27T18:51:43.086804+00:00"
-  },
-  {
-   "id": "3fdcd695fa68",
-   "type": "auto",
-   "title": "Flames fill Batticaloa’s cemeteries and roadsides for Maaveerar Naal",
-   "summary": "A man stands with his palms pressed together before the main flame at the Tharavai thuyilum illam. Eelam Tamils lit flames at destroyed LTTE cemeteries and roadside memorials across the Batticaloa district on Friday evening to mark Maaveerar Naal, gathering from dusk at Tharavai, Kallady…",
-   "link": "http://www.tamilguardian.com/content/mother-three-fallen-fighters-lights-flame-batticaloa-marks-maaveerar-naal",
-   "source": "Tamil Guardian",
-   "source_domain": "tamilguardian.com",
-   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/North-East/261127-batticaloa-maaveerar-naal-tharavai-flame.jpg",
-   "lang": "en",
-   "category": "jaffna",
-   "tags": [
-    "jaffna"
-   ],
-   "published": "2026-11-27T16:43:24+00:00",
-   "fetched": "2026-11-27T18:49:36.710901+00:00",
-   "page_chars": 3631,
-   "ai_title": "மாவீரர் நாளையொட்டி, மட்டக்களப்பின் மயானங்களும் சாலையோங்களிலும் தீப்பந்தங்கள் எரியும்",
-   "title_ta": "மாவீரர் நாளையொட்டி, மட்டக்களப்பின் மயானங்களும் சாலையோங்களிலும் தீப்பந்தங்கள் எரியும்",
-   "ai_summary": "தரவை துயிலுமில்லத்தின் பிரதான சுடரொளிக்கு முன் ஒரு மனிதர் தன் உள்ளங்கைகளை ஒன்றாக இணைத்து நின்றுள்ளார்.",
-   "ai_body": [
-    "தரவை துயிலுமில்லத்தின் பிரதான சுடரொளிக்கு முன் ஒரு மனிதர் தன் உள்ளங்கைகளை ஒன்றாக இணைத்து நின்றுள்ளார். மாவீரர் நாளைக் கடைப்பிடிப்பதற்காக ஈழத் தமிழர்கள் வெள்ளிக்கிழமை மாலை முழுவதும் மட்டக்களப்பு மாவட்டத்தில் அழிக்கப்பட்ட புலிகளின் கல்லறைகளிலும் சாலையோரத்தில் உள்ள நினைவுச் சின்னங்களிலும் தீபங்களை ஏற்றினர்.",
-    "இதற்காக அவர்கள் மாலை வேளையில் தரவாய், கல்லடி, தாண்டியாடி, கல்குடா மற்றும் மாவாடிமுன்மாரி ஆகிய இடங்களில் ஒன்று கூடினர். தறவாய் துயிலுமில்லத்தில், நினைவிடக் கம்பத்தில் மாலை வேளையில் நினைவேந்தல் நிகழ்வுகள் தொடங்கியபோது, ஆயுதப் போராட்டத்தில் உயிரிழந்த ஆயிரக்கணக்கான போராளிகளுக்கு அஞ்சலி செலுத்தும் வகையில் தீபங்கள் ஏற்றப்படுவதற்கு முன்பு, பிரதானத் தீபம் ஏற்றப்பட்டபோது நூற்றுக்கணக்கானோர் மௌனமாக நின்றிருந்தனர்.",
-    "நூற்றுக்கணக்கானோர் பார்த்துக் கொண்டிருக்கும்போது, தரவையில் உள்ள மாலைகள் அணிவிக்கப்பட்ட நினைவுச் சின்னத்தின் அருகே சுடர் எரிந்துகொண்டிருக்கிறது."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-11-27T18:51:49.176605+00:00"
-  },
-  {
-   "id": "ba9483a90575",
-   "type": "auto",
-   "title": "பாடசாலைகளின் 2026 ஆம் ஆண்டின் மூன்றாம் தவணை டிசம்பர் மாதம் 04ஆம் திகதியுடன் முடிவடையும்: புதிய பாடசாலை தவணை 2027 ஜனவரி மாதம் 04ஆம் திகதி ஆரம்பமாகும்",
-   "summary": "பாடசாலை தவணையை நிறைவு செய்தல் மீண்டும் ஆரம்பித்தல் மற்றும் பாடசாலை கல்வி மற்றும் பரீட்சை நடவடிக்கைகளை தடையின்றி முன்னெடுத்துச் செல்லுதல் தொடர்பாக கல்வி, உயர்கல்வி மற்றும் தொழிற்கல்வி அமைச்சு அறிக்கை வெளியிட்டுள்ளது.",
-   "link": "https://tamil.news.lk/news/patacalaikalin-2026-am-antin-munram-tavanai-ticampar-matam-04am-tikatiyutan-mutivataiyum-putiya-patacalai-tavanai-2027-janavari-matam-04am-tikati-arampamakum",
-   "source": "அரச செய்திச் சேவை",
-   "source_domain": "tamil.news.lk",
-   "image": "https://tamil.news.lk/images/2026/11/27/image_870x580_6a744b2c2f9ee_large.webp",
-   "lang": "ta",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T16:34:43+00:00",
-   "fetched": "2026-11-27T18:49:36.710901+00:00",
-   "page_chars": 829,
-   "ai_title": "2026 ஆம் ஆண்டிற்கான பள்ளிகளின் மூன்றாம் பருவம் டிசம்பர் 4 ஆம் தேதியுடன் முடிவடையும்: புதிய பள்ளி பருவம் ஜனவரி 4, 2027 அன்று தொடங்கும்",
-   "title_ta": "2026 ஆம் ஆண்டிற்கான பள்ளிகளின் மூன்றாம் பருவம் டிசம்பர் 4 ஆம் தேதியுடன் முடிவடையும்: புதிய பள்ளி பருவம் ஜனவரி 4, 2027 அன்று தொடங்கும்",
-   "ai_summary": "பள்ளி பருவத்தை நிறைவு செய்தல், மீண்டும் தொடங்குதல் மற்றும் பள்ளி கல்வி மற்றும் தேர்வுச் செயல்பாடுகளைத் தடையில்லாமல் தொடர்வது குறித்து, கல்வி அமைச்சகம், உயர்கல்வி அமைச்சகம் மற்றும் தொழிற்கல்வி அமைச்சகம் ஒரு அறிக்கையை வெளியிட்டுள்ளன.",
-   "ai_body": [
-    "பள்ளி பருவத்தை நிறைவு செய்தல், மீண்டும் தொடங்குதல் மற்றும் பள்ளி கல்வி மற்றும் தேர்வுச் செயல்பாடுகளைத் தடையில்லாமல் தொடர்வது குறித்து, கல்வி அமைச்சகம், உயர்கல்வி அமைச்சகம் மற்றும் தொழிற்கல்வி அமைச்சகம் ஒரு அறிக்கையை வெளியிட்டுள்ளன. அதன்படி, அனைத்து அரசுப் பள்ளிகளிலும், அரசு அங்கீகாரம் பெற்ற தனியார் பள்ளிகளிலும் மூன்றாம் பருவக் காலம் 2026 ஆம் ஆண்டு டிசம்பர் மாதம் 4 ஆம் தேதி வெள்ளிக்கிழமையுடன் நிறைவடையும்.",
-    "2027 ஆம் ஆண்டிற்கான புதிய பள்ளித் தவணை 2027 ஆம் ஆண்டு ஜனவரி மாதம் 4 ஆம் தேதி திங்கட்கிழமை அன்று தொடங்கும்."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-11-27T18:52:17.875967+00:00"
-  },
-  {
-   "id": "2fb4abd680a9",
-   "type": "auto",
-   "title": "Mothers and fathers of the fallen light the flame as Maaveerar Naal marked across Jaffna",
-   "summary": "Crowds gather beneath the arch at Kopay, which reads “Maaveerar Thuyilum Illam, Maaveerar Naal, November 27”. Thousands gathered across Jaffna on Friday evening to mark Maaveerar Naal, with the mothers and fathers of the fallen lighting the flame of sacrifice at resting places and memorial halls…",
-   "link": "http://www.tamilguardian.com/content/mothers-and-fathers-fallen-light-flame-maaveerar-naal-marked-across-jaffna",
-   "source": "Tamil Guardian",
-   "source_domain": "tamilguardian.com",
-   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/North-East/261127 Jaffna Maaveerar Naal/261127 Jaffna Maaveerar Naal (1).jpg",
-   "lang": "en",
-   "category": "jaffna",
-   "tags": [
-    "jaffna"
-   ],
-   "published": "2026-11-27T16:25:40+00:00",
-   "fetched": "2026-11-27T18:49:36.710901+00:00",
-   "page_chars": 4375,
-   "ai_title": "யாழ்ப்பாணம் முழுவதும் மாவீரர் நாள் அனுசரிக்கப்பட்ட நிலையில், மாவீரர்களின் தாய்மார்களும் தந்தையரும் தீபம் ஏற்றினர்",
-   "title_ta": "யாழ்ப்பாணம் முழுவதும் மாவீரர் நாள் அனுசரிக்கப்பட்ட நிலையில், மாவீரர்களின் தாய்மார்களும் தந்தையரும் தீபம் ஏற்றினர்",
-   "ai_summary": "“மாவீரர் துயிலுமில்லம், மாவீரர் நாள், நவம்பர் 27” என்று எழுதப்பட்டிருக்கும் கோப்பாயில் உள்ள வளைவின் கீழ் மக்கள் திரண்டுள்ளனர்.",
-   "ai_body": [
-    "“மாவீரர் துயிலுமில்லம், மாவீரர் நாள், நவம்பர் 27” என்று எழுதப்பட்டிருக்கும் கோப்பாயில் உள்ள வளைவின் கீழ் மக்கள் திரண்டுள்ளனர். மாவீரர் நாளைக் கடைப்பிடிப்பதற்காக வெள்ளிக்கிழமை மாலை யாழ்ப்பாணம் முழுவதும் ஆயிரக்கணக்கானோர் கூடினர்.",
-    "மாவீரர்களின் தாய்மார்களும் தந்தையர்களும் மாவட்டத்தில் உள்ள இளைப்பாறும் இடங்களிலும் நினைவு மண்டபங்களிலும் தியாகத்தின் சுடர் ஏற்றினர். கோப்பாயில், இரண்டு வீர மரணமடைந்த போராளிகளின் தாய், துயிலுமில்லத்தின் முன்புறமுள்ள நிலத்தில் நடைபெற்ற நினைவேந்தல் நிகழ்வில் தீபம் ஏற்றினார்.",
-    "அந்த அடக்கஸ்தலம் இன்னும் அணுக முடியாத நிலையில் உள்ளது: ஆயுத மோதல் முடிந்த பிறகு இலங்கை இராணுவத்தின் 51வது டிவிஷன் அதன் மேல் தனது தளத்தை அமைத்தது. கோப்பாயில் உள்ள மைதானம் மக்கள் கூட்டத்தால் நிரம்பி வழிகின்ற அதே வேளையில், பிரதான சுடர் எரிந்துகொண்டிருக்கிறது."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-11-27T18:51:53.023083+00:00"
-  },
-  {
-   "id": "2f76799ac132",
-   "type": "auto",
-   "title": "மும்பை கேப்டனாக மீண்டும் ரோஹித்: மாலை 5.45 மணிக்கு அறிவிப்பு ஏன்? ரசிகர்கள் சுவாரஸ்ய பதிவு",
-   "summary": "2027 ஐபிஎல் தொடரில் மும்பை இந்தியன்ஸ் அணியின் கேப்டனாக ரோஹித் சர்மா மீண்டும் அறிவிக்கப்பட்டுள்ளார். மாலை 5.45 மணிக்கு அறிவிப்பு ஏன் என்பது பற்றி ரசிகர்கள் சுவாரஸ்ய பதிவு என்ன?",
-   "link": "https://www.bbc.com/tamil/articles/c6n4e3rr4p19o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC தமிழ்",
-   "source_domain": "bbc.com",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7981/live/b7be0aa0-ea7e-11f1-99a1-253766e7ad8b.jpg",
-   "lang": "ta",
-   "category": "world",
-   "tags": [
-    "world"
-   ],
-   "published": "2026-11-27T16:23:52+00:00",
-   "fetched": "2026-11-27T18:49:36.710901+00:00",
-   "page_chars": 5163
-  },
-  {
-   "id": "6da5e65005bc",
-   "type": "auto",
-   "title": "Tamils in the Netherlands mark Maaveerar Naal",
-   "summary": "The Dutch national flag is raised outside the venue, with a band in attendance and the flame of remembrance burning alongside. Photograph: Thaarakam Eelam Tamils in the Netherlands gathered on Friday to mark Maaveerar Naal, raising the national flags outside the venue and lighting flames at a…",
-   "link": "http://www.tamilguardian.com/content/tamils-netherlands-mark-maaveerar-naal",
-   "source": "Tamil Guardian",
-   "source_domain": "tamilguardian.com",
-   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/North-East/261127-netherlands-maaveerar-naal-flagraising.jpg",
-   "lang": "en",
-   "category": "jaffna",
-   "tags": [
-    "jaffna"
-   ],
-   "published": "2026-11-27T16:21:48+00:00",
-   "fetched": "2026-11-27T18:49:36.710901+00:00",
-   "page_chars": 2080,
-   "ai_title": "நெதர்லாந்தில் தமிழர்கள் மாவீரர் நாளைக் கொண்டாடுகின்றனர்",
-   "title_ta": "நெதர்லாந்தில் தமிழர்கள் மாவீரர் நாளைக் கொண்டாடுகின்றனர்",
-   "ai_summary": "நிகழ்ச்சி நடைபெறும் இடத்திற்கு வெளியே டச்சு தேசியக் கொடி ஏற்றப்பட்டுள்ளது, ஒரு இசைக்குழுவும் கலந்து கொண்டுள்ளதுடன், நினைவுகூரும் சுடர் அருகிலேயே எரிந்துகொண்டிருக்கிறது.",
-   "ai_body": [
-    "நிகழ்ச்சி நடைபெறும் இடத்திற்கு வெளியே டச்சு தேசியக் கொடி ஏற்றப்பட்டுள்ளது, ஒரு இசைக்குழுவும் கலந்து கொண்டுள்ளதுடன், நினைவுகூரும் சுடர் அருகிலேயே எரிந்துகொண்டிருக்கிறது. புகைப்படம்: நெதர்லாந்தில் உள்ள ஈழத் தமிழர்கள் வெள்ளிக்கிழமை மாவீரர் நாளைக் கடைப்பிடிப்பதற்காகக் கூடினர்.",
-    "ஐரோப்பா முழுவதும் நினைவுகூரல் நிகழ்வுகள் நடைபெற்று வரும் நிலையில், அவர்கள் நிகழ்வு நடைபெறும் இடத்திற்கு வெளியே தேசியக் கொடிகளை ஏற்றினர், உள்ளே மாவீரர் நினைவிடத்தில் தீபங்களை ஏற்றினர். நினைவு நிகழ்வு தொடங்குவதற்கு முன்பு, கலந்துகொண்டவர்கள் வெளியில் கூடினர்.",
-    "புகைப்படம்: தாரக மாவீரர்கள் - அதாவது 'பெரிய ஹீரோக்கள்' - என்பது ஈழத் தமிழர்கள் தமிழீழத்திற்காகப் போராடி இறந்தவர்களைக் குறிக்கப் பயன்படுத்தும் சொல். அவர்கள் ஒவ்வொரு ஆண்டும் நவம்பர் 27 அன்று நினைவுகூரப்படுகிறார்கள்.",
-    "இந்த நாளில்தான் 1982 ஆம் ஆண்டில் முதல் விடுதலைப் புலிகள் போராளியான லெப்டினன்ட் சங்கர் கொல்லப்பட்டார்."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-11-27T18:51:57.508342+00:00"
-  },
-  {
-   "id": "216cf902c1cc",
-   "type": "auto",
-   "title": "Tamils in New Zealand among first to mark Maaveerar Naal",
-   "summary": "The flame burns at the memorial as Tamils in New Zealand mark Maaveerar Naal. Photograph: Thaarakam Eelam Tamils in New Zealand became among the first in the world to mark Maaveerar Naal today, gathering for a commemoration organised by the Tamil Coordinating Committee there at which the flames…",
-   "link": "http://www.tamilguardian.com/content/tamils-new-zealand-among-first-mark-maaveerar-naal",
-   "source": "Tamil Guardian",
-   "source_domain": "tamilguardian.com",
-   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/North-East/261127-auckland-maaveerar-naal-memorial.jpg",
-   "lang": "en",
-   "category": "world",
-   "tags": [
-    "world",
-    "jaffna"
-   ],
-   "published": "2026-11-27T16:16:27+00:00",
-   "fetched": "2026-11-27T18:49:36.710901+00:00",
-   "page_chars": 2981
-  },
-  {
-   "id": "0606ee2e0558",
-   "type": "auto",
-   "title": "லலித் - குகன் வழக்கில் கோட்டாபயவின் சர்ச்சைக்குரிய வெளிப்படுத்தல்",
-   "summary": "2011 ஆம் ஆண்டில் லலித் வீரராஜ் மற்றும் குகன் முருகானந்தன் ஆகிய இரண்டு மனித உரிமை செயற்பாட்டாளர்களும் காணாமல் போனமை தொடர்பில் அவர்களது உறவினர்களால் யாழ்ப்பாணம் நீதவான்",
-   "link": "https://adaderanatamil.lk/news/252698",
-   "source": "அத தெரண தமிழ்",
-   "source_domain": "adaderanatamil.lk",
-   "image": null,
-   "lang": "ta",
-   "category": "jaffna",
-   "tags": [
-    "jaffna",
-    "srilanka"
-   ],
-   "published": "2026-11-27T16:02:17+00:00",
-   "fetched": "2026-11-28T09:58:22.618844+00:00"
-  },
-  {
-   "id": "c03edfc0ef9a",
-   "type": "auto",
-   "title": "Crowds throng Mannar's LTTE cemeteries for Maaveerar Naal",
-   "summary": "After weeks of communal clearing and preparations, Mannar's LTTE cemeteries - t huyilum illams - were ablaze with lamps amidst red and yellow flags as local residents, families of fallen Tamil fighters and religious and community leaders paid tribute to the thousands of Maaveerar that were born…",
-   "link": "http://www.tamilguardian.com/content/crowds-throng-mannars-ltte-cemeteries-maaveerar-naal",
-   "source": "Tamil Guardian",
-   "source_domain": "tamilguardian.com",
-   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/Maaveerar%20Naal/Mannar/Aatkaativeli/2026_MN_Mannar_Aatkaativeli_1.JPG",
-   "lang": "en",
-   "category": "jaffna",
-   "tags": [
-    "jaffna",
-    "world"
-   ],
-   "published": "2026-11-27T15:55:20+00:00",
-   "fetched": "2026-11-27T18:49:36.710901+00:00",
-   "page_chars": 1087,
-   "ai_title": "மாவீரர் நாளையொட்டி மன்னார் புலிப் புதைகுழிகள் மக்கள் கூட்டத்தால் நிரம்பி வழிகின்றன",
-   "title_ta": "மாவீரர் நாளையொட்டி மன்னார் புலிப் புதைகுழிகள் மக்கள் கூட்டத்தால் நிரம்பி வழிகின்றன",
-   "ai_summary": "வாரக்கணக்காக நடந்த சமூக அளவிலான சுத்தம் செய்தல் மற்றும் ஏற்பாடுகளுக்குப் பிறகு, மன்னாரில் உள்ள விடுதலைப் புலிகளின் கல்லறைகள் - துயில் இல்லங்கள் - சிவப்பு மற்றும் மஞ்சள் கொடிகளுக்கு மத்தியில் விளக்குகளால் ஒளிரத் தொடங்கின.",
-   "ai_body": [
-    "வாரக்கணக்காக நடந்த சமூக அளவிலான சுத்தம் செய்தல் மற்றும் ஏற்பாடுகளுக்குப் பிறகு, மன்னாரில் உள்ள விடுதலைப் புலிகளின் கல்லறைகள் - துயில் இல்லங்கள் - சிவப்பு மற்றும் மஞ்சள் கொடிகளுக்கு மத்தியில் விளக்குகளால் ஒளிரத் தொடங்கின. உள்ளூர்வாசிகள், உயிரிழந்த தமிழ்ப் போராளிகளின் குடும்பத்தினர், மத மற்றும் சமூகத் தலைவர்கள் ஆகியோர் தமிழீழ விடுதலைப் போராட்டத்தின்போது இந்த மாவட்டத்தில் பிறந்த, போரிட்ட அல்லது அடக்கம் செய்யப்பட்ட ஆயிரக்கணக்கான மாவீரர்களுக்கு அஞ்சலி செலுத்தினர்.",
-    "விDataContextுவில் உள்ள செயின்ட் ஜேம்ஸ் தேவாலயத்தில் ஒரு சிறப்பு நினைவேந்தல் திருப்பலியும், மெழுகுவர்த்தி ஊர்வலமும் நடைபெற்றது. ஒரு பத்திரிகையாளராக இருப்பதற்கு உலகிலேயே மிகவும் ஆபத்தான இடங்களில் ஒன்று இலங்கை."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-11-27T18:52:01.450787+00:00"
-  },
-  {
-   "id": "f205bff18f1e",
-   "type": "auto",
-   "title": "தவெக எம்.எல்.ஏ. அருள் விக்னேஷ் கைது",
-   "summary": "பெண் கலெக்டருக்கு ஆபாச குறுஞ்செய்தி அனுப்பிய தவெக எம்.எல்.ஏ. அருள் விக்னேஷ் கைது செய்யப்பட்டுள்ளார். கள்ளக்குறிச்சி (தனி) த.வெ.க. சட்டமன்ற உறுப்பினரான அருள் விக்னேஷ் (வயது 36), தனது செல்போனில்",
-   "link": "https://adaderanatamil.lk/news/252697",
-   "source": "அத தெரண தமிழ்",
-   "source_domain": "adaderanatamil.lk",
-   "image": null,
-   "lang": "ta",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T15:43:35+00:00",
-   "fetched": "2026-11-28T09:58:22.618844+00:00"
-  },
-  {
-   "id": "7354728c4ae3",
-   "type": "auto",
-   "title": "கோவை 10 வயது சிறுமி கொலை வழக்கு: கைதான இருவரும் குற்றவாளிகள் என நீதிமன்றம் தீர்ப்பு - சிறுமியின் தந்தை கூறியது என்ன?",
-   "summary": "சூலூர் அருகேயுள்ள ஒரு கிராமத்தில் 10 வயது சிறுமி, வீட்டுக்கு வெளியே விளையாடிக் கொண்டிருந்த சிறுமியை காணவில்லை என பெற்றோர் காவல் நிலையத்தில் புகார் அளித்தனர். மறுநாள் காலையில் சிறுமியின் உடல் அதே பகுதியிலுள்ள குளக்கரையில் கண்டெடுக்கப்பட்டது. சிறுமியை கொலை செய்துவிட்டு பெற்றோருடன் சேர்ந்து…",
-   "link": "https://www.bbc.com/tamil/articles/cj7524yxv7xyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC தமிழ்",
-   "source_domain": "bbc.com",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6c9a/live/bb5f7880-ea77-11f1-99b6-a35a62fa4264.jpg",
-   "lang": "ta",
-   "category": "world",
-   "tags": [
-    "world"
-   ],
-   "published": "2026-11-27T15:36:10+00:00",
-   "fetched": "2026-11-27T18:49:36.710901+00:00",
-   "page_chars": 8000
-  },
-  {
-   "id": "3b0096aeefa4",
-   "type": "auto",
-   "title": "Millions of wives in South Asia unprotected from marital rape – study",
-   "summary": "Failure to fully criminalise marital rape leaves millions of women and girls unprotected in eight South Asian countries, where intimate partner violence is 35% higher than the global average, says a new study. More than 100 countries have outlawed marital rape, but a large part of South Asia –…",
-   "link": "http://island.lk/millions-of-wives-in-south-asia-unprotected-from-marital-rape-study/",
-   "source": "The Island",
-   "source_domain": "island.lk",
-   "image": "https://ichef.bbci.co.uk/news/480/cpsprodpb/7c3d/live/3748a2a0-8201-11ef-a56e-130bd491f2ab.jpg.webp",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T15:31:03+00:00",
-   "fetched": "2026-11-27T18:49:36.710901+00:00",
-   "page_chars": 8000
-  },
-  {
-   "id": "a867e622322d",
-   "type": "auto",
-   "title": "The strong bond of humanity built during times of disaster is vital in the task of rebuilding the nation – PM",
-   "summary": "Prime Minister Dr. Harini Amarasuriya stated that it is crucial for the bond of humanity demonstrated by the people of this country during natural disasters such as ‘Ditwa’ to remain strong in the task of rebuilding the nation. The Prime Minister made these remarks while joining the national…",
-   "link": "http://island.lk/the-strong-bond-of-humanity-built-during-times-of-disaster-is-vital-in-the-task-of-rebuilding-the-nation-pm/",
-   "source": "The Island",
-   "source_domain": "island.lk",
-   "image": "http://island.lk/wp-content/uploads/2026/11/M00000001781_WhatsApp-Image-2026-11-27-at-11.53.20-1000x600.jpeg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T15:14:57+00:00",
-   "fetched": "2026-11-27T18:49:36.710901+00:00",
-   "page_chars": 8000
-  },
-  {
-   "id": "c78e14b0e1ef",
-   "type": "auto",
-   "title": "கிழக்கு முனையத்தின் தானியங்கி முனையச் செயற்பாடுகள் விரைவுபடுத்தப்படும் என அறிவிப்பு",
-   "summary": "கிழக்கு முனையத்தின் (East Terminal) தானியங்கி முனையச் செயற்பாட்டு நடவடிக்கைகளை விரைவாகச் செயற்படுத்தி, அதன் செயற்பாடுகளை 50 சதவீத கொள்ளளவில் முன்னெடுக்கவுள்ளதாகத் துறைமுகங்கள்",
-   "link": "https://adaderanatamil.lk/news/252696",
-   "source": "அத தெரண தமிழ்",
-   "source_domain": "adaderanatamil.lk",
-   "image": null,
-   "lang": "ta",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T14:57:40+00:00",
-   "fetched": "2026-11-28T09:58:22.618844+00:00"
-  },
-  {
-   "id": "9e28e5c8e2f9",
-   "type": "auto",
-   "title": "திருப்பரங்குன்றம் தீபம்: உச்ச நீதிமன்ற உத்தரவு பற்றி ஸ்டாலின், திருமா உள்ளிட்ட தலைவர்கள் கூறியது என்ன?",
-   "summary": "திருப்பரங்குன்றம் மலை உச்சியில் சனிக்கிழமையன்று (நவம்பர் 28) தீபம் ஏற்ற உச்ச நீதிமன்றம் உத்தரவிட்டுள்ளது. இந்த உத்தரவு குறித்த தமிழ்நாட்டு அரசியல் கட்சித் தலைவர்களின் கருத்து என்ன?",
-   "link": "https://www.bbc.com/tamil/articles/cvze7r220ydeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC தமிழ்",
-   "source_domain": "bbc.com",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9985/live/66bc9df0-ea70-11f1-99b6-a35a62fa4264.jpg",
-   "lang": "ta",
-   "category": "world",
-   "tags": [
-    "world"
-   ],
-   "published": "2026-11-27T14:56:58+00:00",
-   "fetched": "2026-11-27T18:49:36.710901+00:00",
-   "page_chars": 6084
-  },
-  {
-   "id": "0350be34fbd1",
-   "type": "auto",
-   "title": "தவெக எம்எல்ஏ அருள் விக்னேஷ் கைது: திமுக, அதிமுக விமர்சனம் - காவல்துறை கூறியது என்ன?",
-   "summary": "ஐஏஎஸ் அதிகாரி அளித்த புகாரின் பேரில் கள்ளக்குறிச்சி தவெக எம்எல்ஏ அருள் விக்னேஷ் கைது செய்யப்பட்டுள்ளார். அருள் விக்னேஷை விசாரணை அதிகாரி சிருஷ்டி சிங் தலைமையிலான காவல்துறையினர் வேனில் அழைத்துச் சென்ற காட்சி செய்தி ஊடகங்களில் வெளியான நிலையில், அவர் கைது செய்யப்பட்டதை தமிழக காவல்துறை…",
-   "link": "https://www.bbc.com/tamil/articles/ck5y1ez311l3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC தமிழ்",
-   "source_domain": "bbc.com",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/43f2/live/39e32420-ea70-11f1-a828-d384c0290f6b.jpg",
-   "lang": "ta",
-   "category": "world",
-   "tags": [
-    "world"
-   ],
-   "published": "2026-11-27T14:38:39+00:00",
-   "fetched": "2026-11-27T18:49:36.710901+00:00",
-   "page_chars": 5038
-  },
-  {
-   "id": "3f24c35904f7",
-   "type": "auto",
-   "title": "Sri Lanka appoints first female honorary consul in Türkiye",
-   "summary": "Sri Lanka has appointed entrepreneur Elif Yücelik as its new Honorary Consul in Erzurum, Türkiye, making her the first female Continue Reading The post Sri Lanka appoints first female honorary consul in Türkiye appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/27/sri-lanka-appoints-first-female-honorary-consul-in-turkiye/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/img2-1.jpeg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T14:34:36+00:00",
-   "fetched": "2026-11-27T18:49:36.710901+00:00",
-   "page_chars": 1035
-  },
-  {
-   "id": "8cbfe6c347b7",
-   "type": "auto",
-   "title": "France's AFP news agency hit by cyberattack, takes content platform offline",
-   "summary": "",
-   "link": "https://adaderana.lk/news/252361",
-   "source": "Ada Derana",
-   "source_domain": "adaderana.lk",
-   "image": null,
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T14:33:18+00:00",
-   "fetched": "2026-11-28T09:58:22.618844+00:00"
-  },
-  {
-   "id": "7f33c7aca25e",
-   "type": "auto",
-   "title": "திருப்பதி கோயிலுக்கு ரூ.206 கோடி தங்கம், வைர நகைகள் அளித்த சென்னை தொழிலதிபர் யார், எதற்காக? பின்னணி",
-   "summary": "திருப்பதி தேவஸ்தானத்துக்கு சென்னையைச் சேர்ந்த வர்த்தமான் ஜெயின் - ராதிகா தம்பதியினர் வியாழக்கிழமை (நவம்பர் 26) 206 கோடி ரூபாய் மதிப்பிலான தங்க, வைர ஆபரணங்களை வழங்கியுள்ளனர். யார் இந்த வர்த்தமான் ஜெயின்? 121 கிலோ தங்கம், வைர நகைகளை நன்கொடையாக அளித்த பின்னணி என்ன?",
-   "link": "https://www.bbc.com/tamil/articles/cqzjrmwd4xrxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC தமிழ்",
-   "source_domain": "bbc.com",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/16dc/live/8c4dd810-ea6e-11f1-a828-d384c0290f6b.jpg",
-   "lang": "ta",
-   "category": "world",
-   "tags": [
-    "world"
-   ],
-   "published": "2026-11-27T14:26:40+00:00",
-   "fetched": "2026-11-27T18:49:36.710901+00:00",
-   "page_chars": 5606
-  },
-  {
-   "id": "7546d752c77c",
-   "type": "auto",
-   "title": "Namal alleges TU officials attended President’s rally after signing in for duty",
-   "summary": "Opposition Member of Parliament Namal Rajapaksa has alleged in Parliament that public sector employees signed in for duty at their Continue Reading The post Namal alleges TU officials attended President’s rally after signing in for duty appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/27/namal-alleges-tu-officials-attended-presidents-rally-after-signing-in-for-duty/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Namal-Rajapaksa-5.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T14:18:13+00:00",
-   "fetched": "2026-11-27T18:49:36.710901+00:00",
-   "page_chars": 755
-  },
-  {
-   "id": "24089026bac8",
-   "type": "auto",
-   "title": "Socialist Youth Union stages ‘Let Palestine Live’ solidarity programme",
-   "summary": "Socialist Youth Union (SYU) National Organiser Eranga Gunasekara has called for global unity to secure a free Palestine, speaking at Continue Reading The post Socialist Youth Union stages ‘Let Palestine Live’ solidarity programme appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/27/socialist-youth-union-stages-let-palestine-live-solidarity-programme/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/1000021001.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T14:13:28+00:00",
-   "fetched": "2026-11-27T18:49:36.710901+00:00",
-   "page_chars": 1886
-  },
-  {
-   "id": "00ae1281ab65",
-   "type": "auto",
-   "title": "Tamils gather in Vavuniya to mark Maaveerar Naal",
-   "summary": "Families and residents gather at the Kalaimagal ground in Vavuniya on Maaveerar Naal Hundreds of Tamils gathered at the Kalaimagal ground in Vavuniya on Thursday evening to mark Maaveerar Naal, as families of the disappeared held their own remembrance at the Vavuniya Municipal Council hall. The…",
-   "link": "http://www.tamilguardian.com/content/tamils-gather-vavuniya-mark-maaveerar-naal",
-   "source": "Tamil Guardian",
-   "source_domain": "tamilguardian.com",
-   "image": "http://www.tamilguardian.com/sites/default/files/thuyilum%20ilam/MN%2026/Vavuniya/Vavuniya_2.jpg",
-   "lang": "en",
-   "category": "jaffna",
-   "tags": [
-    "jaffna"
-   ],
-   "published": "2026-11-27T14:09:18+00:00",
-   "fetched": "2026-11-27T18:49:36.710901+00:00",
-   "page_chars": 2286,
-   "ai_title": "மாவீரர் நாளைக் கடைப்பிடிக்க வவுனியாவில் தமிழர்கள் ஒன்று கூடுகின்றனர்",
-   "title_ta": "மாவீரர் நாளைக் கடைப்பிடிக்க வவுனியாவில் தமிழர்கள் ஒன்று கூடுகின்றனர்",
-   "ai_summary": "மாவீரர் நாளன்று வவுனியாவில் உள்ள கலைமகள் மைதானத்தில் குடும்பத்தினரும் குடியிருப்பாளர்களும் ஒன்று கூடினர்.",
-   "ai_body": [
-    "மாவீரர் நாளன்று வவுனியாவில் உள்ள கலைமகள் மைதானத்தில் குடும்பத்தினரும் குடியிருப்பாளர்களும் ஒன்று கூடினர். மாவீரர் நாளைக் கடைப்பிடிப்பதற்காக வியாழக்கிழமை மாலை வவுனியாவில் உள்ள கலைமகள் மைதானத்தில் நூற்றுக்கணக்கான தமிழர்கள் ஒன்று கூடினர்.",
-    "காணாமல் போனவர்களின் குடும்பத்தினர் வவுனியா மாநகரசபைக் கூட்ட அரங்கில் தங்களது சொந்த நினைவேந்தலை நடத்தினார்கள். குருமங்கடு மைதானத்தில் நடைபெற்ற இந்த நினைவேந்தல் நிகழ்வை போராளிகளின் நலன்புரிச் சங்கம் ஏற்பாடு செய்திருந்தது.",
-    "மூன்று மாவீரர்களின் தாயாரான கந்தையா தனலட்சுமி பிரதானத் தீயை ஏற்றினார்."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-11-27T18:52:04.635096+00:00"
-  },
-  {
-   "id": "a2eeea5e9f73",
-   "type": "auto",
-   "title": "கிராமிய அபிவிருத்தி, கடற்றொழில் அமைச்சுகளின் செலவுத் தலைப்புக்கள் நிறைவேற்றம்",
-   "summary": "கிராமிய அபிவிருத்தி, சமூகப் பாதுகாப்பு மற்றும் சமூக வலுவூட்டல் அமைச்சு மற்றும் கடற்றொழில், நீரியல் வளங்கள் மற்றும் கடல் வளங்கள் அமைச்சு ஆகியவற்றுக்கான செலவுத் தலைப்புக்கள் பாராளுமன்றத்தில்",
-   "link": "https://adaderanatamil.lk/news/252695",
-   "source": "அத தெரண தமிழ்",
-   "source_domain": "adaderanatamil.lk",
-   "image": null,
-   "lang": "ta",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T14:03:48+00:00",
-   "fetched": "2026-11-28T09:58:22.618844+00:00"
-  },
-  {
-   "id": "d1aa5627c8d0",
-   "type": "auto",
-   "title": "Today’s News Digest – November 27",
-   "summary": "Today’s News Digest: Your go-to summary of the key events and headlines that shaped the day. From major developments to Continue Reading The post Today’s News Digest – November 27 appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/27/todays-news-digest-november-27/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Digest-Nov-27-pix.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T13:59:06+00:00",
-   "fetched": "2026-11-27T18:49:36.710901+00:00",
-   "page_chars": 3162
-  },
-  {
-   "id": "e5fab82de4b9",
-   "type": "auto",
-   "title": "‘Pure City’ material recovery facility opened in Kattankudy",
-   "summary": "A new Material Recovery Facility (MRF) was officially opened at the Kattankudy Urban Council premises yesterday (Nov.26) under the patronage Continue Reading The post ‘Pure City’ material recovery facility opened in Kattankudy appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/27/pure-city-material-recovery-facility-opened-in-kattankudy/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Clean-Sri-Lanka-–-පිවිතුරු-පුරවර-17.jpeg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T13:51:44+00:00",
-   "fetched": "2026-11-27T18:49:36.710901+00:00",
-   "page_chars": 1504
-  },
-  {
-   "id": "3ba870c3b709",
-   "type": "auto",
-   "title": "IRD denies reports of weekend operations",
-   "summary": "The Inland Revenue Department (IRD) has clarified that reports claiming its offices will remain open this weekend to facilitate the Continue Reading The post IRD denies reports of weekend operations appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/27/ird-denies-reports-of-weekend-operations/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/IMG_4652.jpeg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T13:44:09+00:00",
-   "fetched": "2026-11-27T18:49:36.710901+00:00",
-   "page_chars": 567
-  },
-  {
-   "id": "9a9828b15632",
-   "type": "auto",
-   "title": "மும்பை இந்தியன்ஸ் அணியின் தலைவராக மீண்டும் ரோகித் சர்மா நியமனம்!",
-   "summary": "மும்பை இந்தியன்ஸ் அணியின் தலைவராக ரோகித் சர்மா மீண்டும் நியமனம் செய்யப்பட்டுள்ளார் என அணி நிர்வாகம் தெரிவித்துள்ளது.",
-   "link": "https://adaderanatamil.lk/news/252694",
-   "source": "அத தெரண தமிழ்",
-   "source_domain": "adaderanatamil.lk",
-   "image": null,
-   "lang": "ta",
-   "category": "world",
-   "tags": [
-    "world",
-    "srilanka"
-   ],
-   "published": "2026-11-27T13:39:29+00:00",
-   "fetched": "2026-11-28T09:58:22.618844+00:00"
-  },
-  {
-   "id": "2d16c7240cf6",
-   "type": "auto",
-   "title": "Mumbai Indians announce New Captain",
-   "summary": "Rohit Sharma has been reappointed as captain of Mumbai Indians ahead of the 2027 Indian Premier League (IPL), marking his Continue Reading The post Mumbai Indians announce New Captain appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/27/mumbai-indians-announce-new-captain/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/images-1.png",
-   "lang": "en",
-   "category": "world",
-   "tags": [
-    "world",
-    "srilanka"
-   ],
-   "published": "2026-11-27T13:23:06+00:00",
-   "fetched": "2026-11-27T18:49:36.710901+00:00",
-   "page_chars": 792
-  },
-  {
-   "id": "253e171e47da",
-   "type": "auto",
-   "title": "Up in smoke: Three passengers caught with 47,000 cigarettes at BIA",
-   "summary": "Three Sri Lankan passengers were intercepted by Sri Lanka Customs at the Bandaranaike International Airport (BIA) today (27) while attempting Continue Reading The post Up in smoke: Three passengers caught with 47,000 cigarettes at BIA appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/11/27/up-in-smoke-three-passengers-caught-with-47000-cigarettes-at-bia/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/1000021014.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-11-27T13:20:54+00:00",
-   "fetched": "2026-11-27T18:49:36.710901+00:00",
-   "page_chars": 692
   }
  ]
 }
