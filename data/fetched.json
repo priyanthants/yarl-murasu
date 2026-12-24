@@ -1,6 +1,456 @@
 {
- "updated": "2026-12-23T21:27:52.569961+00:00",
+ "updated": "2026-12-24T01:46:22.813776+00:00",
  "items": [
+  {
+   "id": "165ea5448f01",
+   "type": "auto",
+   "title": "சுறா மீன் கக்கிய மனிதக் கை - 90 ஆண்டுகளாக நீடிக்கும் விடை தெரியாத கொலை மர்மம்",
+   "summary": "சுறா மீன்கள் மனிதர்கள் தாக்கக்கூடிய உலகில் ஆபத்தான விலங்கில் ஒன்று என்ற எண்ணம், ஆஸ்திரேலியாவின் 90 ஆண்டு காலமாக நீளும் மர்மமான கொலை வழக்குடன் தொடர்புடையது.",
+   "link": "https://www.bbc.com/tamil/articles/c6933pzv91geo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC தமிழ்",
+   "source_domain": "bbc.com",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1e1a/live/6454ab50-fecc-11f1-83aa-1be806eb3ef7.jpg",
+   "lang": "ta",
+   "category": "world",
+   "tags": [
+    "world"
+   ],
+   "published": "2026-12-24T01:44:10+00:00",
+   "fetched": "2026-12-24T01:46:22.813776+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "bf7228280125",
+   "type": "auto",
+   "title": "பெஷாவர்: முதல் பெண் பேருந்து ஓட்டுநராக நம்பிக்கை தரும் ரூத் மரியம்",
+   "summary": "பாகிஸ்தானின் முதல் பெண் பேருந்து ஓட்டுநர் பல தடைகளை தாண்டி சாதித்துள்ளார்.",
+   "link": "https://www.bbc.com/tamil/watch/crq88x8x17vpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC தமிழ்",
+   "source_domain": "bbc.com",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7919/live/f54543d0-fee1-11f1-b462-6bbda1ac84cb.jpg",
+   "lang": "ta",
+   "category": "world",
+   "tags": [
+    "world"
+   ],
+   "published": "2026-12-24T01:08:01+00:00",
+   "fetched": "2026-12-24T01:46:22.813776+00:00",
+   "page_chars": 514
+  },
+  {
+   "id": "f85333982507",
+   "type": "auto",
+   "title": "Pakistani intelligence accused of disappearing 16-year-old Baloch student",
+   "summary": "File photo: Women hold portraits of missing Baloch men at a Pashtun Tahafuz Movement protest in Karachi in May 2018. Photograph: Voice of America The family of a 16-year-old Baloch student has accused Pakistan's intelligence agencies of forcibly disappearing him in the coastal city of Gwadar…",
+   "link": "http://www.tamilguardian.com/content/pakistani-intelligence-accused-disappearing-16-year-old-baloch-student",
+   "source": "Tamil Guardian",
+   "source_domain": "tamilguardian.com",
+   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/International/261223 Baloch student/Baloch student (1).jpg",
+   "lang": "en",
+   "category": "world",
+   "tags": [
+    "world",
+    "jaffna"
+   ],
+   "published": "2026-12-23T23:19:27+00:00",
+   "fetched": "2026-12-24T01:46:22.813776+00:00",
+   "page_chars": 3857
+  },
+  {
+   "id": "29db6951cf22",
+   "type": "auto",
+   "title": "Somaliland makes day of Israeli recognition a national holiday",
+   "summary": "File photo: Somaliland's House of Representatives in Hargeisa, March 2015. Photograph: Vincent van Zeijst/Wikimedia Commons (CC BY 3.0) Somaliland's House of Representatives has voted to make 26 December an annual public holiday, marking the day in 2025 when Israel became the first United Nations…",
+   "link": "http://www.tamilguardian.com/content/somaliland-makes-day-israeli-recognition-national-holiday",
+   "source": "Tamil Guardian",
+   "source_domain": "tamilguardian.com",
+   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/International/261223 Somaliland Recognition Day/261223 Somaliland Recognition Day (1).jpg",
+   "lang": "en",
+   "category": "jaffna",
+   "tags": [
+    "jaffna"
+   ],
+   "published": "2026-12-23T23:19:11+00:00",
+   "fetched": "2026-12-24T01:46:22.813776+00:00",
+   "page_chars": 4627,
+   "ai_title": "இஸ்ரேலை அங்கீகரித்த நாளை சோமாலிலாந்து தேசிய விடுமுறையாக அறிவிக்கிறது",
+   "title_ta": "இஸ்ரேலை அங்கீகரித்த நாளை சோமாலிலாந்து தேசிய விடுமுறையாக அறிவிக்கிறது",
+   "ai_summary": "கோப்புப் புகைப்படம்: ஹர்கேய்சாவில் உள்ள சோமாலிலாந்தின் பிரதிநிதிகள் சபை, மார்ச் 2015.",
+   "ai_body": [
+    "கோப்புப் புகைப்படம்: ஹர்கேய்சாவில் உள்ள சோமாலிலாந்தின் பிரதிநிதிகள் சபை, மார்ச் 2015. புகைப்படம்: வின்சென்ட் வான் ஸெய்ஸ்ட்/விக்கிமீடியா காமன்ஸ் (CC BY 3.0) சோமாலிலாந்தின் பிரதிநிதிகள் சபை டிசம்பர் 26 ஆம் தேதியை வருடாந்திர பொது விடுமுறையாக அறிவிக்க வாக்களித்துள்ளது.",
+    "இது 2025 ஆம் ஆண்டில் இஸ்ரேல் சோமாலிலாந்தைத் தனிநாடாக அங்கீகரித்த முதல் ஐக்கிய நாடுகள் சபையின் உறுப்பு நாடாக மாறிய நாளைக் குறிக்கிறது. டிசம்பர் 22 அன்று ஹர்கெய்சாவில் நடைபெற்ற கூட்டத்தில் கலந்துகொண்ட 47 சட்டமன்ற உறுப்பினர்களில் 36 பேர் ஆதரவாக வாக்களித்தனர், ஒருவர் முன்மொழிவை எதிர்த்தார், ஆறு பேர் வாக்களிப்பதைத் தவிர்த்தனர்.",
+    "இந்த நாள் \"சோமாலிலாந்து அங்கீகார நாளாக\" அனுசரிக்கப்படும், மேலும் இதன் மூலம் அதிகாரப்பூர்வ பொது விடுமுறை நாட்களின் எண்ணிக்கை 12-லிருந்து 13 ஆக உயர்கிறது. முதல் ஆண்டு விழா சனிக்கிழமை வருகிறது."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-24T01:48:45.829162+00:00"
+  },
+  {
+   "id": "ce13382e73b8",
+   "type": "auto",
+   "title": "NPP went against own committee’s advice in abolishing ex-Presidents’ and MPs’ pensions",
+   "summary": "Spouses of MPs assassinated by LTTE and JVP among those affected By Shamindra Ferdinando Former Minister Themiya Hurulle yesterday (22) said the National People’s Power (NPP) government had abolished the entitlements, allowances and privileges of former Presidents, Members of Parliament and…",
+   "link": "http://island.lk/npp-went-against-own-committees-advice-in-abolishing-ex-presidents-and-mps-pensions/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/12/themiya-and-chithrasiri-6b2bd4f9212d5.webp",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-23T22:35:32+00:00",
+   "fetched": "2026-12-24T01:46:22.813776+00:00",
+   "page_chars": 8000,
+   "ai_title": "முன்னாள் ஜனாதிபதிகளின் மற்றும் பாராளுமன்ற உறுப்பினர்களின் ஓய்வூதியங்களை ரத்து செய்வதில் NPP தனது சொந்தக் குழுவின் ஆலோசனைக்கு எதிராகச் செயல்பட்டது",
+   "title_ta": "முன்னாள் ஜனாதிபதிகளின் மற்றும் பாராளுமன்ற உறுப்பினர்களின் ஓய்வூதியங்களை ரத்து செய்வதில் NPP தனது சொந்தக் குழுவின் ஆலோசனைக்கு எதிராகச் செயல்பட்டது",
+   "ai_summary": "முன்னாள் உச்சநீதிமன்ற நீதிபதி கே.டி.சித்திரசிறி தலைமையிலான குழு, சில சலுகைகளை பின்னோக்கித் திரும்பப் பெறுவதற்கு எதிராக பரிந்துரைத்த போதிலும், முன்னாள் ஜனாதிபதிகள், பாராளுமன்ற உறுப்பினர்கள் மற்றும் அமைச்சர்களின் உரிமைகள், கொடுப்பனவுகள் மற்றும் சலுகைகளை தேசிய மக்கள் சக்தி (NPP) அரசாங்கம் ரத்து செய்துவிட்டதாக முன்னாள் அமைச்சர் தேமியா ஹுருல்லை நேற்று (22) தெரிவித்தார்.",
+   "ai_body": [
+    "முன்னாள் உச்சநீதிமன்ற நீதிபதி கே.டி.சித்திரசிறி தலைமையிலான குழு, சில சலுகைகளை பின்னோக்கித் திரும்பப் பெறுவதற்கு எதிராக பரிந்துரைத்த போதிலும், முன்னாள் ஜனாதிபதிகள், பாராளுமன்ற உறுப்பினர்கள் மற்றும் அமைச்சர்களின் உரிமைகள், கொடுப்பனவுகள் மற்றும் சலுகைகளை தேசிய மக்கள் சக்தி (NPP) அரசாங்கம் ரத்து செய்துவிட்டதாக முன்னாள் அமைச்சர் தேமியா ஹுருல்லை நேற்று (22) தெரிவித்தார். 1989 முதல் 1994 வரை ஐக்கிய தேசியக் கட்சியின் பாராளுமன்றக் குழு உறுப்பினராக இருந்த ஹுருல்லே, பின்னர் வட மத்திய மாகாண சபையில் கட்சிக்குச் சேவையாற்றியவர், அரசாங்கம் முன்னாள் ஜனாதிபதிகளின் உரிமைகளையும் சலுகைகளையும் 2025 செப்டம்பர் 10 ஆம் திகதியும், பாராளுமன்ற ஓய்வூதியங்களை 2026 பெப்ரவரி 17 ஆம் திகதியும் முறையே ரத்துச் செய்துவிட்டதாக தி ஐலண்டு பத்திரிகைக்குத் தெரிவித்தார்."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-24T01:48:58.793554+00:00"
+  },
+  {
+   "id": "850f87b6ff60",
+   "type": "auto",
+   "title": "Editors’ Guild of Sri Lanka asks govt. to safeguard institutional independence of RTI Commission",
+   "summary": "The Editors’ Guild of Sri Lanka (TEGOSL) has formally urged the Ministry of Mass Media to strictly uphold the institutional, administrative, and financial independence of the Right to Information (RTI) Commission of Sri Lanka. The TEGOSL has raised the issue close on the heels of the Sri Lanka…",
+   "link": "http://island.lk/editors-guild-of-sri-lanka-asks-govt-to-safeguard-institutional-independence-of-rti-commission/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/12/tegosl-6b2bd4f97d4a3.webp",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-23T22:33:30+00:00",
+   "fetched": "2026-12-24T01:46:22.813776+00:00",
+   "page_chars": 8000,
+   "ai_title": "இலங்கை எடிட்டர்கள் கில்ட் அரசாங்கத்திடம் தகவல் அறியும் உரிமை ஆணையத்தின் நிறுவன சுதந்திரத்தைப் பாதுகாக்கக் கோருகிறது",
+   "title_ta": "இலங்கை எடிட்டர்கள் கில்ட் அரசாங்கத்திடம் தகவல் அறியும் உரிமை ஆணையத்தின் நிறுவன சுதந்திரத்தைப் பாதுகாக்கக் கோருகிறது",
+   "ai_summary": "இலங்கைத் தகவல் உரிமை (RTI) ஆணையத்தின் நிறுவன, நிர்வாக மற்றும் நிதிச் சுதந்திரத்தை கண்டிப்பாக நிலைநிறுத்துமாறு இலங்கை எடிட்டர்கள் சங்கம் (TEGOSL) வெகுஜன ஊடக அமைச்சகத்தை உத்தியோகபூர்வமாக வலியுறுத்தியுள்ளது.",
+   "ai_body": [
+    "இலங்கைத் தகவல் உரிமை (RTI) ஆணையத்தின் நிறுவன, நிர்வாக மற்றும் நிதிச் சுதந்திரத்தை கண்டிப்பாக நிலைநிறுத்துமாறு இலங்கை எடிட்டர்கள் சங்கம் (TEGOSL) வெகுஜன ஊடக அமைச்சகத்தை உத்தியோகபூர்வமாக வலியுறுத்தியுள்ளது. இலங்கை பத்திரிகை நிறுவனம் (SLPI) தனது பணிப்பாளர் நாயகம்/தலைமை நிறைவேற்று அதிகாரியின் நியமனம் தொடர்பில் அரசாங்கத்தின் அழுத்தத்தை எதிர்க்குமாறு புதிதாக அமைக்கப்பட்ட தகவல் அறியும் உரிமை ஆணைக்குழுவை வலியுறுத்தியதைத் தொடர்ந்து TEGOSL இந்த விடயத்தை எழுப்பியுள்ளது.",
+    "2026 டிசம்பர் 19 தேதியிட்ட கடிதத்தில், டாக்டர்"
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-24T01:49:02.111254+00:00"
+  },
+  {
+   "id": "568d788d9e9e",
+   "type": "auto",
+   "title": "Champika decries govt.’s ‘misguided policies’ aggravating energy crisis",
+   "summary": "Former Minister Patali Champika Ranawaka says the government lacks a clear policy on vehicle imports and that taxes on electric vehicles should be reduced to encourage their use. Speaking at a media briefing on Monday (21), he said there had been reports that the surcharge imposed on vehicle…",
+   "link": "http://island.lk/champika-decries-govt-s-misguided-policies-aggravating-energy-crisis/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2024/11/Patali-2.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-23T22:32:28+00:00",
+   "fetched": "2026-12-24T01:46:22.813776+00:00",
+   "page_chars": 8000,
+   "ai_title": "ஆளும் அரசின் 'தவறான கொள்கைகள்' எரிசக்தி நெருக்கடியை மோசமாக்குவதாக சாம்பிகா சாடுகிறார்",
+   "title_ta": "ஆளும் அரசின் 'தவறான கொள்கைகள்' எரிசக்தி நெருக்கடியை மோசமாக்குவதாக சாம்பிகா சாடுகிறார்",
+   "ai_summary": "வாகன இறக்குமதிகள் குறித்து அரசாங்கத்திடம் தெளிவான கொள்கை இல்லை என்றும், மின்சார வாகனங்களின் பயன்பாட்டை ஊக்குவிக்க அவற்றின் மீதான வரிகளை குறைக்க வேண்டும் என்றும் முன்னாள் அமைச்சர் பத்தாலி சம்பிக்க ரணவக்க தெரிவித்துள்ளார்.",
+   "ai_body": [
+    "வாகன இறக்குமதிகள் குறித்து அரசாங்கத்திடம் தெளிவான கொள்கை இல்லை என்றும், மின்சார வாகனங்களின் பயன்பாட்டை ஊக்குவிக்க அவற்றின் மீதான வரிகளை குறைக்க வேண்டும் என்றும் முன்னாள் அமைச்சர் பத்தாலி சம்பிக்க ரணவக்க தெரிவித்துள்ளார். திங்கட்கிழமை (21) நடைபெற்ற ஊடகவியலாளர் சந்திப்பில் உரையாற்றிய அவர், வாகன இறக்குமதிகளுக்கு விதிக்கப்பட்ட கூடுதல் வரி டிசம்பர் 31 ஆம் திகதி நீக்கப்படவுள்ளதாக தகவல்கள் வெளியாகியுள்ளதாகக் கூறினார்.",
+    "மின்சார வாகனங்களுக்கு விதிக்கப்படும் வரிகளை மறுபரிசீலனை செய்ய அரசாங்கம் ஒரு குழுவையும் நியமித்திருந்தது. 2025 ஆம் ஆண்டில் வாகன இறக்குமதிகள் மீண்டும் தொடங்கப்பட்டபோது அரசாங்கம் தெளிவான கொள்கையை வகுப்பதில் தோல்வியுற்றதை சுட்டிக்காட்டிய ரணவக்க, இதன் விளைவாக ரோல்ஸ் ராய்ஸ் போன்ற சொகுசு மாடல்கள் உட்பட அனைத்து வகையான வாகனங்களும் நாட்டிற்குள் அனுமதிக்கப்படுவதாகக் கூறினார்."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-24T01:49:06.095413+00:00"
+  },
+  {
+   "id": "59bd576968cd",
+   "type": "auto",
+   "title": "French airline launches services to SL",
+   "summary": "After several years without a French airline operating scheduled services to Sri Lanka, Frenchbee made its inaugural arrival in Colombo on 20 December 2026, marking an important milestone in the country’s international air connectivity and reviving longstanding aviation and tourism ties between the…",
+   "link": "http://island.lk/french-airline-launches-services-to-sl/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/12/french-bee-6b2bd4f956b19.webp",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-23T22:31:12+00:00",
+   "fetched": "2026-12-24T01:46:22.813776+00:00",
+   "page_chars": 8000,
+   "ai_title": "பிரெஞ்சு விமான நிறுவனம் இலங்கைக்கு சேவைகளைத் தொடங்குகிறது",
+   "title_ta": "பிரெஞ்சு விமான நிறுவனம் இலங்கைக்கு சேவைகளைத் தொடங்குகிறது",
+   "ai_summary": "பல ஆண்டுகளாக எந்தவொரு பிரெஞ்சு விமான நிறுவனமும் இலங்கைக்கு திட்டமிடப்பட்ட சேவைகளை மேற்கொள்ளாத நிலையில், பிரெஞ்ச்பீ விமான நிறுவனம் 2026 ஆம் ஆண்டு டிசம்பர் மாதம் 20 ஆம் திகதி கொழும்பில் தனது முதல் வருகையை மேற்கொண்டது.",
+   "ai_body": [
+    "பல ஆண்டுகளாக எந்தவொரு பிரெஞ்சு விமான நிறுவனமும் இலங்கைக்கு திட்டமிடப்பட்ட சேவைகளை மேற்கொள்ளாத நிலையில், பிரெஞ்ச்பீ விமான நிறுவனம் 2026 ஆம் ஆண்டு டிசம்பர் மாதம் 20 ஆம் திகதி கொழும்பில் தனது முதல் வருகையை மேற்கொண்டது. இது நாட்டின் சர்வதேச விமான இணைப்புத் தொடர்பில் ஒரு முக்கியமான மைல்கல்லைக் குறிப்பதுடன், இரு நாடுகளுக்கும் இடையிலான நீண்டகால விமானப் போக்குவரத்து மற்றும் சுற்றுலாத் தொடர்புகளை மீண்டும் உயிர்ப்பிக்கிறது என்று அந்த விமான நிறுவனம் ஒரு செய்திக்குறிப்பில் தெரிவித்துள்ளது.",
+    "முதல் விமானம் நண்பகல் 12.55 மணிக்கு பண்டாரநாயக்க சர்வதேச விமான நிலையத்தை (BIA) வந்தடைந்தது. திட்டமிட்டபடி, சர்வதேச சுற்றுலா நடத்துநர்கள், சுற்றுலாத் துறை செல்வாக்குச் செலுத்துநர்கள், பத்திரிகையாளர்கள் மற்றும் ஃப்ரெஞ்ச்பீயின் மூத்த நிர்வாகப் பிரதிநிதிகள் அடங்கிய 20 விருந்தினர்கள் கொண்ட குழுவினருடன் சேர்த்து மொத்தம் 246 பயணிகளை ஏற்றிச் சென்றது.",
+    "இந்தக் குழுவுக்குத் தலைமை வகித்தவர் திருமதி."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-24T01:49:10.676385+00:00"
+  },
+  {
+   "id": "3cf0e28e6b1c",
+   "type": "auto",
+   "title": "Oil, inflation and rising living costs",
+   "summary": "Thursday, 24 December 2026 Volatility in the global oil market persists. Oil prices fell, albeit marginally, on Wednesday, following a surge the previous day amidst attacks on commercial shipping and energy infrastructure in West Asia, which heightened fears of supply disruptions. Yemen’s Houthi…",
+   "link": "http://island.lk/oil-inflation-and-rising-living-costs/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2023/05/editorial-768x485-1.jpg",
+   "lang": "en",
+   "category": "world",
+   "tags": [
+    "world",
+    "srilanka"
+   ],
+   "published": "2026-12-23T22:30:38+00:00",
+   "fetched": "2026-12-24T01:46:22.813776+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "69e517f352cf",
+   "type": "auto",
+   "title": "International Human Rights Day meets with near global silence",
+   "summary": "If the majority of the people of Asia are seen as being ‘in chains’ or as repressed, this shouldn’t come as a complete surprise to human rights watchers. The issue, raised by concerned sections, is bound up with the degree to which the democratic process, correctly understood, has taken hold over…",
+   "link": "http://island.lk/international-human-rights-day-meets-with-near-global-silence/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2024/03/lynn.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-23T22:30:36+00:00",
+   "fetched": "2026-12-24T01:46:22.813776+00:00",
+   "page_chars": 8000,
+   "ai_title": "சர்வதேச மனித உரிமைகள் தினம் கிட்டத்தட்ட உலகளாவிய மௌனத்துடன் கொண்டாடப்படுகிறது",
+   "title_ta": "சர்வதேச மனித உரிமைகள் தினம் கிட்டத்தட்ட உலகளாவிய மௌனத்துடன் கொண்டாடப்படுகிறது",
+   "ai_summary": "ஆசிய மக்களில் பெரும்பாலோர் ‘சங்கிலியால் கட்டப்பட்டவர்களாக’ அல்லது ஒடுக்கப்பட்டவர்களாகக் கருதப்பட்டால், அது மனித உரிமைகள் கண்காணிப்பாளர்களுக்கு முற்றிலும் ஆச்சரியமாக இருக்கக் கூடாது.",
+   "ai_body": [
+    "ஆசிய மக்களில் பெரும்பாலோர் ‘சங்கிலியால் கட்டப்பட்டவர்களாக’ அல்லது ஒடுக்கப்பட்டவர்களாகக் கருதப்பட்டால், அது மனித உரிமைகள் கண்காணிப்பாளர்களுக்கு முற்றிலும் ஆச்சரியமாக இருக்கக் கூடாது. கவலை கொண்ட பிரிவுகளால் எழுப்பப்பட்ட இந்தச் சிக்கல், சரியாகப் புரிந்து கொள்ளப்பட்ட ஜனநாயகச் செயல்முறை, பல தசாப்தங்களாகக் கண்டத்தில் எந்த அளவுக்குப் பரவியுள்ளது என்பதுடன் தொடர்புடையது.",
+    "பின்னைய துறையில் முன்னேற்றம், 1948 ஆம் ஆண்டின் যুগப்புரட்சிகரமான மனித உரிமைகள் உலகளாவிய பிரகடனத்தில் (UDHR) குறிப்பிடப்பட்டுள்ளபடி, குடிமக்கள் தங்கள் உரிமைகளைப் பற்றிய விழிப்புணர்வையும் அவற்றைப் பாராட்டுதலையும் பெரிதும் சார்ந்துள்ளது. நிச்சயமாக, இந்த ஜனநாயகப் பற்றாக்குறை ஆசியாவை மட்டும் பாதிப்பதாகக் கருதப்படக் கூடாது."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-24T01:49:14.125261+00:00"
+  },
+  {
+   "id": "7d23175db69a",
+   "type": "auto",
+   "title": "Opportunity, and a language to share it in",
+   "summary": "by Professor Chanaka Jayawardhena, Professor of Marketing, Aston University, UK. Chanaka.j@gmail.com The government’s education reforms talk about cohesion. They could do more to bring together children who now grow up in separate schools and separate languages. In a recent interview, Minister…",
+   "link": "http://island.lk/opportunity-and-a-language-to-share-it-in/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/12/transforming-education-2025-6b2bd4f74b3ab.webp",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-23T22:30:31+00:00",
+   "fetched": "2026-12-24T01:46:22.813776+00:00",
+   "page_chars": 8000,
+   "ai_title": "வாய்ப்பு, அதைப் பகிர்வதற்கான மொழி",
+   "title_ta": "வாய்ப்பு, அதைப் பகிர்வதற்கான மொழி",
+   "ai_summary": "இங்கிலாந்தின் ஆஸ்டன் பல்கலைக்கழகத்தின் சந்தைப்படுத்தல் பேராசிரியர் பேராசிரியர் சனகா ஜெயவர்தனாவால்.",
+   "ai_body": [
+    "இங்கிலாந்தின் ஆஸ்டன் பல்கலைக்கழகத்தின் சந்தைப்படுத்தல் பேராசிரியர் பேராசிரியர் சனகா ஜெயவர்தனாவால். [email protected] அரசாங்கத்தின் கல்விச் சீர்திருத்தங்கள் ஒற்றுமையைப் பற்றி பேசுகின்றன.",
+    "தற்போது தனித்தனி பள்ளிகளிலும் தனித்தனி மொழிகளிலும் வளர்ந்து வரும் குழந்தைகளை ஒன்றிணைக்க அவர்கள் கூடுதலாகச் செய்யலாம். சமீபத்திய பேட்டி ஒன்றில், அமைச்சர் சதுரங்க அபேசிங்க இலங்கையின் இனப் பிரிவினைகளை “வாய்ப்பு மறுப்பு” என்று குறிப்பிட்டார்.",
+    "இது ஒரு முக்கியமான வாதமாகும், மேலும் அதில் பெரும்பாலானவை சரியானவை. ஒவ்வொரு மாவட்டத்திலும் உள்ள இளைஞர்களால் வேலைவாய்ப்பைப் பெற்று, தொழில் தொடங்க முடிந்து, எதிர்காலத்தை காண முடிந்தால், இன அரசியலின் ஈர்ப்பு பலவீனமடையும்.",
+    "அவர் விளையாட்டு, தொழில்முனைவு மற்றும் சுற்றுலாவை ஒருங்கிணைவதற்கான வழிகளாக முன்வைத்தார்."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-24T01:49:17.412323+00:00"
+  },
+  {
+   "id": "baeadd227a03",
+   "type": "auto",
+   "title": "Western Province extends economic lead as nominal GDP reaches Rs. 32.75 trillion",
+   "summary": "Sri Lanka’s nominal gross domestic product expanded to Rs. 32,750,844 million in 2025 on a provisional basis, up from a revised Rs. 30,095,825 million in 2024, with provincial output remaining heavily anchored in the Western, North Western and Central provinces, according to joint data from the…",
+   "link": "http://island.lk/western-province-extends-economic-lead-as-nominal-gdp-reaches-rs-32-75-trillion/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/12/western-province-6b2bd4f637b6c.webp",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-23T22:30:27+00:00",
+   "fetched": "2026-12-24T01:46:22.813776+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "2d4ad603ed46",
+   "type": "auto",
+   "title": "India look for more of the same in Cuttack, Sri Lanka need much more",
+   "summary": "Rajkot proved to be the mismatch it was anticipated to be but Sri Lanka would have had India worried for a while. Lahiru Udara and Kamindu Mendis scored 85 runs from overs three through nine, making India go through six different bowlers. The only glitch there is that to challenge India in India…",
+   "link": "http://island.lk/india-look-for-more-of-the-same-in-cuttack-sri-lanka-need-much-more/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/12/mahish-thekshana-6b2bd4f88c6c8.webp",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka",
+    "world"
+   ],
+   "published": "2026-12-23T22:30:22+00:00",
+   "fetched": "2026-12-24T01:46:22.813776+00:00",
+   "page_chars": 7198,
+   "ai_title": "கட்டக்கில் இந்தியா இதேபோன்ற வெற்றியை எதிர்பார்க்கிறது, இலங்கைக்கு இன்னும் நிறைய தேவை",
+   "title_ta": "கட்டக்கில் இந்தியா இதேபோன்ற வெற்றியை எதிர்பார்க்கிறது, இலங்கைக்கு இன்னும் நிறைய தேவை",
+   "ai_summary": "ராஜ்கோட் போட்டி எதிர்பார்த்தபடி ஒரு ஏற்றத்தாழ்வாகவே அமைந்தது, ஆனால் இலங்கை அணி சிறிது நேரம் இந்தியாவை கவலையடையச் செய்திருக்கும்.",
+   "ai_body": [
+    "ராஜ்கோட் போட்டி எதிர்பார்த்தபடி ஒரு ஏற்றத்தாழ்வாகவே அமைந்தது, ஆனால் இலங்கை அணி சிறிது நேரம் இந்தியாவை கவலையடையச் செய்திருக்கும். லஹிரு உடாராவும் கமிந்து மெண்டிஸும் மூன்றாவது ஓவரிலிருந்து ஒன்பதாவது ஓவர் வரை 85 ரன்கள் எடுத்தனர், இதனால் இந்தியா ஆறு வெவ்வேறு பந்துவீச்சாளர்களை பயன்படுத்த வேண்டியிருந்தது.",
+    "இந்தியாவில் இந்தியாவைச் சவால் செய்ய, குறிப்பாக நீங்கள் முதலில் பேட்டிங் செய்தால், இதை 20 ஓவர்கள் வரை நீடிக்க வேண்டும் என்பதே ஒரே சிக்கல். நல்ல விஷயம் என்னவென்றால், அதைச் செய்வதற்குத் தேவையான ஆற்றல் மற்றும் புதுமையின் கலவை தன்னிடம் இருப்பதை இலங்கை காட்டியுள்ளது.",
+    "பதும் நிஸ்ஸங்காவும் குசால் மெண்டிஸும் இதில் இணைந்தால், அவர்கள் தங்கள் இன்னிங்ஸின் நீண்ட காலத்திற்கு இதே போல் தொடர முடியும் என்பது சாத்தியமற்றது அல்ல."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-24T01:49:21.801150+00:00"
+  },
+  {
+   "id": "a21e4767ffb0",
+   "type": "auto",
+   "title": "PPD-Thondamannar road opened after 30 years",
+   "summary": "Bus services on the Point Pedro-Thondamannar road have been restored after a lapse of three decades. The military closed the road at the onset of major hostilities in the Jaffna peninsula. Services commenced on 21 December. Sources said that initially only SLTB buses would operate and private bus…",
+   "link": "http://island.lk/ppd-thondamannar-road-opened-after-30-years/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/12/ppd-thondamannar-road-bus-service-6b2bd4f9bc8f1.webp",
+   "lang": "en",
+   "category": "jaffna",
+   "tags": [
+    "jaffna",
+    "world",
+    "srilanka"
+   ],
+   "published": "2026-12-23T22:30:14+00:00",
+   "fetched": "2026-12-24T01:46:22.813776+00:00",
+   "page_chars": 8000,
+   "ai_title": "30 ஆண்டுகளுக்குப் பிறகு PPD-தொண்டைமானார் சாலை திறக்கப்பட்டது",
+   "title_ta": "30 ஆண்டுகளுக்குப் பிறகு PPD-தொண்டைமானார் சாலை திறக்கப்பட்டது",
+   "ai_summary": "மூன்று தசாப்தங்களுக்குப் பிறகு, பருத்தித்துறை-தொண்டைமானார் சாலையில் பேருந்து சேவைகள் மீண்டும் தொடங்கப்பட்டுள்ளன.",
+   "ai_body": [
+    "மூன்று தசாப்தங்களுக்குப் பிறகு, பருத்தித்துறை-தொண்டைமானார் சாலையில் பேருந்து சேவைகள் மீண்டும் தொடங்கப்பட்டுள்ளன. யாழ்ப்பாண தீபகற்பத்தில் பாரிய மோதல்கள் ஆரம்பித்தபோது இராணுவம் இந்தச் சாலையை மூடியது.",
+    "டிசம்பர் 21 ஆம் திகதி சேவைகள் ஆரம்பிக்கப்பட்டன. ஆரம்பத்தில் இலங்கை போக்குவரத்துச் சபையின் பேருந்துகள் மட்டுமே இயங்கும் என்றும், தனியார் பேருந்து நிறுவனங்களும் விரைவில் சேவைகளைத் தொடங்கலாம் என்றும் வட்டாரங்கள் தெரிவிக்கின்றன.",
+    "கட்டிலின் மேல் சூரிய மின் உற்பத்தி நிலையங்கள் தற்காலிகமாக துண்டிக்கப்பட்டன. முன்னாள் உச்சநீதிமன்ற நீதிபதி கே.டி.",
+    "தலைமையில் ஒரு குழு இருந்த போதிலும், முன்னாள் ஜனாதிபதிகள், பாராளுமன்ற உறுப்பினர்கள் மற்றும் அமைச்சர்களின் உரிமைகள், கொடுப்பனவுகள் மற்றும் சலுகைகளை தேசிய மக்கள் சக்தி (NPP) அரசாங்கம் ரத்து செய்துவிட்டதாக முன்னாள் அமைச்சர் தெமியா ஹுருல்லே நேற்று (22) தெரிவித்தார்."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-24T01:48:49.666596+00:00"
+  },
+  {
+   "id": "0a1c8e692486",
+   "type": "auto",
+   "title": "Fifteen phones seized from Sri Lankan army officer held over Easter bombings",
+   "summary": "A banner on the gate of Zion Church in Batticaloa, photographed in April 2025, shows those killed in the Easter Sunday bombing. Photograph: Tamil Guardian Fifteen mobile phones and six SIM cards were seized from the home of a Sri Lankan army lieutenant colonel accused of supplying weapons to the…",
+   "link": "http://www.tamilguardian.com/content/fifteen-phones-seized-sri-lankan-army-officer-held-over-easter-bombings",
+   "source": "Tamil Guardian",
+   "source_domain": "tamilguardian.com",
+   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2025/North-East/250422church/20250422_180310.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka",
+    "jaffna"
+   ],
+   "published": "2026-12-23T22:11:34+00:00",
+   "fetched": "2026-12-24T01:46:22.813776+00:00",
+   "page_chars": 4251
+  },
+  {
+   "id": "4961d82b25c1",
+   "type": "auto",
+   "title": "Sri Lanka thanks Pakistan for defence support as security ties deepen",
+   "summary": "Pakistani Prime Minister Shehbaz Sharif meets Sri Lankan Public Security Minister Ananda Wijepala and his delegation in Islamabad on 23 December. Photograph: Prime Minister's Office, Pakistan/X Sri Lanka's Public Security Minister Ananda Wijepala has thanked Pakistan for its support to the Sri…",
+   "link": "http://www.tamilguardian.com/content/sri-lanka-thanks-pakistan-defence-support-security-ties-deepen",
+   "source": "Tamil Guardian",
+   "source_domain": "tamilguardian.com",
+   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/Sri Lanka/261223 Pakistan Wijepala/261223 Pakistan Wijepala (1).jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka",
+    "jaffna"
+   ],
+   "published": "2026-12-23T22:11:29+00:00",
+   "fetched": "2026-12-24T01:46:22.813776+00:00",
+   "page_chars": 5148
+  },
+  {
+   "id": "1e305fcc9bbd",
+   "type": "auto",
+   "title": "‘She will never apologise’ - Archchuna defends Jaffna MP’s Prabhakaran tribute",
+   "summary": "Ramanathan Archchuna speaks in Parliament while he was an MP. Photograph: Daily Mirror Jaffna MP Kausalya Narendran will “never apologise” to Sri Lanka’s Parliament for paying tribute to Liberation Tigers of Tamil Eelam (LTTE) leader Velupillai Prabhakaran, her secretary and predecessor Ramanathan…",
+   "link": "http://www.tamilguardian.com/content/she-will-never-apologise-archchuna-defends-jaffna-mps-prabhakaran-tribute",
+   "source": "Tamil Guardian",
+   "source_domain": "tamilguardian.com",
+   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/Sri%20Lanka/261205%20Archchuna%20resigns/261205%20Archchuna%20resigns%20(1).jpg",
+   "lang": "en",
+   "category": "jaffna",
+   "tags": [
+    "jaffna",
+    "srilanka"
+   ],
+   "published": "2026-12-23T22:11:26+00:00",
+   "fetched": "2026-12-24T01:46:22.813776+00:00",
+   "page_chars": 4056,
+   "ai_title": "'அவர் ஒருபோதும் மன்னிப்பு கேட்க மாட்டார்' - யாழ்ப்பாண எம்.பி. பிரபாகரனுக்கு அஞ்சலி செலுத்தியதை அர்ச்சூனா நியாயப்படுத்துகிறார்",
+   "title_ta": "'அவர் ஒருபோதும் மன்னிப்பு கேட்க மாட்டார்' - யாழ்ப்பாண எம்.பி. பிரபாகரனுக்கு அஞ்சலி செலுத்தியதை அர்ச்சூனா நியாயப்படுத்துகிறார்",
+   "ai_summary": "ராமநாதன் அர்ச்சூனா நாடாளுமன்ற உறுப்பினராக இருந்தபோது நாடாளுமன்றத்தில் உரையாற்றுகிறார்.",
+   "ai_body": [
+    "ராமநாதன் அர்ச்சூனா நாடாளுமன்ற உறுப்பினராக இருந்தபோது நாடாளுமன்றத்தில் உரையாற்றுகிறார். புகைப்படம்: டெய்லி மிரர் யாழ்ப்பாண பாராளுமன்ற உறுப்பினர் கௌசல்யா நரேந்திரன், தமிழீழ விடுதலைப் புலிகளின் (புலி) தலைவர் வேலுப்பிள்ளை பிரபாகரனுக்கு அஞ்சலி செலுத்தியதற்காக இலங்கைப் பாராளுமன்றத்திடம் \"ஒருபோதும் மன்னிப்பு கேட்க மாட்டார்\" என்று அவரது செயலாளரும் முந்தைய பாராளுமன்ற உறுப்பினருமான ராமநாதன் அர்ச்சூனா தெரிவித்துள்ளார்.",
+    "“எங்களிடம் மன்னிப்புக் கேட்க எதுவும் இல்லை. நாங்கள் அங்கு எந்தத் தவறும் செய்யவில்லை,” என்று அர்ச்சூனா டிசம்பர் 20 அன்று தி மார்னிங் செய்தித்தாளிடம் கூறினார்.",
+    "“அவளுடைய செயலாளராக, அவள் ஒருபோதும் மன்னிப்பு கேட்க மாட்டாள் என்று நான் அதிகாரப்பூர்வமாக கூறுகிறேன். சலுகைகள் குழு தனது முடிவை எடுக்கும்போது நாங்கள் இறுதியான முடிவை எடுப்போம்."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-24T01:48:53.890136+00:00"
+  },
+  {
+   "id": "5ae6da41eacc",
+   "type": "auto",
+   "title": "One million ‘trapped in a war zone’ as UN warns of catastrophe in Yemen’s Taiz",
+   "summary": "A view over the city of Taiz, Yemen, in August 2013. File photograph: Rod Waddington/Wikimedia Commons (CC BY-SA 2.0) One million people are “effectively trapped in a war zone” in the besieged Yemeni city of Taiz, the United Nations (UN) human rights chief has warned, as food, fuel, water and…",
+   "link": "http://www.tamilguardian.com/content/one-million-trapped-war-zone-un-warns-catastrophe-yemens-taiz",
+   "source": "Tamil Guardian",
+   "source_domain": "tamilguardian.com",
+   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/International/261223%20Yemen%20Taiz%20siege/taiz-city-2013.jpg",
+   "lang": "en",
+   "category": "world",
+   "tags": [
+    "world",
+    "jaffna"
+   ],
+   "published": "2026-12-23T21:43:28+00:00",
+   "fetched": "2026-12-24T01:46:22.813776+00:00",
+   "page_chars": 5673
+  },
+  {
+   "id": "49d3090e8f59",
+   "type": "auto",
+   "title": "VCK MP tells Jaishankar to withdraw Dissanayake's Republic Day invite",
+   "summary": "Indian External Affairs Minister S Jaishankar with Sri Lankan President Anura Kumara Dissanayake in New Delhi in December 2024. Photograph: Ministry of External Affairs (GODL-India)/Wikimedia Commons A Viduthalai Chiruthaigal Katchi (VCK) MP has called on Indian External Affairs Minister S…",
+   "link": "http://www.tamilguardian.com/content/vck-mp-tells-jaishankar-withdraw-dissanayakes-republic-day-invite",
+   "source": "Tamil Guardian",
+   "source_domain": "tamilguardian.com",
+   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/India/261223%20VCK%20Republic%20Day/261223%20VCK%20Republic%20Day%20%281%29.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka",
+    "world",
+    "jaffna"
+   ],
+   "published": "2026-12-23T21:29:35+00:00",
+   "fetched": "2026-12-24T01:46:22.813776+00:00",
+   "page_chars": 3784
+  },
   {
    "id": "92e94c065e88",
    "type": "auto",
@@ -213,7 +663,7 @@
    ],
    "published": "2026-12-23T15:24:20+00:00",
    "fetched": "2026-12-23T16:24:08.729854+00:00",
-   "page_chars": 5528
+   "page_chars": 5494
   },
   {
    "id": "71d74340f103",
@@ -8533,383 +8983,6 @@
    "published": "2026-12-19T12:32:00+00:00",
    "fetched": "2026-12-19T16:45:50.775076+00:00",
    "page_fails": 2
-  },
-  {
-   "id": "a152914a27de",
-   "type": "auto",
-   "title": "INS Jamuna sets sail after official visit",
-   "summary": "Indian Naval Ship (INS) Jamuna set sail from Sri Lanka today, 19 December 2026, following the successful completion of her official visit. The Sri Lanka Navy accorded the departing ship a traditional naval farewell at the port of Colombo. During its stay, the ship’s crew took part in several…",
-   "link": "http://island.lk/ins-jamuna-sets-sail-after-official-visit/",
-   "source": "The Island",
-   "source_domain": "island.lk",
-   "image": "http://island.lk/wp-content/uploads/2026/12/IMG-20261219-WA0005-1000x600.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka",
-    "world"
-   ],
-   "published": "2026-12-19T12:29:38+00:00",
-   "fetched": "2026-12-19T16:45:50.775076+00:00",
-   "page_chars": 5734,
-   "ai_title": "அதிகாரப்பூர்வ வருகைக்குப் பிறகு INS ஜமுனா புறப்படுகிறது",
-   "title_ta": "அதிகாரப்பூர்வ வருகைக்குப் பிறகு INS ஜமுனா புறப்படுகிறது",
-   "ai_summary": "இந்தியக் கடற்படை கப்பல் (INS) ஜமுனா தனது உத்தியோகபூர்வ விஜயத்தை வெற்றிகரமாக நிறைவுசெய்ததைத் தொடர்ந்து, இன்று 19 டிசம்பர் 2026 அன்று இலங்கையிலிருந்து புறப்பட்டது.",
-   "ai_body": [
-    "இந்தியக் கடற்படை கப்பல் (INS) ஜமுனா தனது உத்தியோகபூர்வ விஜயத்தை வெற்றிகரமாக நிறைவுசெய்ததைத் தொடர்ந்து, இன்று 19 டிசம்பர் 2026 அன்று இலங்கையிலிருந்து புறப்பட்டது. கொழும்பு துறைமுகத்தில் இருந்து புறப்படும் கப்பலுக்கு இலங்கை கடற்படை பாரம்பரிய கடற்படை வழியனுப்பல் மரியாதை அளித்தது.",
-    "கப்பல் தங்கியிருந்த காலத்தில், இரு கடற்படைகளுக்கும் இடையிலான நட்புறவையும் ஒத்துழைப்பையும் வலுப்படுத்தும் நோக்கில் இலங்கை கடற்படையால் ஏற்பாடு செய்யப்பட்ட பல நிகழ்ச்சிகளில் கப்பல் குழுவினர் கலந்து கொண்டனர். நாட்டுக்குரிய பல இடங்களை பார்வையிடுவதற்காக குழுவினர் நாட்டின் பல பகுதிகளுக்கும் விஜயம் செய்தனர்.",
-    "இந்த வருகையானது, ஐ.என்.எஸ் ஜமுனாவின் செயல்பாட்டுத் திறன்களை இலங்கை கடற்படை வீரர்கள் பார்வையிடவும் வாய்ப்பளித்தது."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-12-19T20:13:27.237954+00:00"
-  },
-  {
-   "id": "d7c487a97d0a",
-   "type": "auto",
-   "title": "'இந்து பெயரை கொண்டவரும் முஸ்லிமாக இருக்க முடியும்' - சென்னை உயர் நீதிமன்ற தீர்ப்பின் பின்னணி",
-   "summary": "'ஒருவரின் பெயரை வைத்து அவரது மதத்தைத் தீர்மானிக்க முடியாது' என்று சொத்துரிமை தொடர்பான ஒரு வழக்கில் சென்னை உயர் நீதிமன்றம் தெரிவித்துள்ளது. ஒருவர் இஸ்லாம் மதத்திற்கு மாறுவதற்கு ஏதேனும் ஒரு குறிப்பிட்ட சடங்கிற்கு உட்படுவது அல்லது சான்றிதழ் பெறுவது அவசியமில்லை என்றும் உயர் நீதிமன்றம் தெரிவித்துள்ளது…",
-   "link": "https://www.bbc.com/tamil/articles/cqzr5rk1y2z4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC தமிழ்",
-   "source_domain": "bbc.com",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6335/live/2a1a2920-fba1-11f1-83aa-1be806eb3ef7.jpg",
-   "lang": "ta",
-   "category": "world",
-   "tags": [
-    "world"
-   ],
-   "published": "2026-12-19T12:29:32+00:00",
-   "fetched": "2026-12-19T16:45:50.775076+00:00",
-   "page_chars": 6067
-  },
-  {
-   "id": "02b5160f1d82",
-   "type": "auto",
-   "title": "Ton-up Kusal Mendis helps Sri Lanka post 311/5 against India",
-   "summary": "",
-   "link": "https://adaderana.lk/news/253604",
-   "source": "Ada Derana",
-   "source_domain": "adaderana.lk",
-   "image": "https://media.adaderanaenglish.lk/articles/253604/MediaFile_20261219_122409_463.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka",
-    "world"
-   ],
-   "published": "2026-12-19T12:24:09+00:00",
-   "fetched": "2026-12-19T16:45:50.775076+00:00",
-   "page_chars": 3018,
-   "page_fails": 2
-  },
-  {
-   "id": "91e570132b48",
-   "type": "auto",
-   "title": "Kusal Mendis scores 9th ODI hundred",
-   "summary": "",
-   "link": "https://adaderana.lk/news/253603",
-   "source": "Ada Derana",
-   "source_domain": "adaderana.lk",
-   "image": "https://media.adaderanaenglish.lk/articles/253603/MediaFile_20261219_121653_434.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-12-19T12:16:54+00:00",
-   "fetched": "2026-12-19T16:45:50.775076+00:00",
-   "page_chars": 2152,
-   "page_fails": 2
-  },
-  {
-   "id": "5bd82b775f64",
-   "type": "auto",
-   "title": "பெண்கள், ஊடகவியலாளர்கள் உள்ளிட்ட தனிநபர்களை இலக்குவைத்தவருக்கு எதிராக மன்னாரில் பொலிஸ் முறைப்பாடு!",
-   "summary": "சமூக வலைத்தளமான முகநூல் (Facebook) ஊடாகப் பெண்கள் மற்றும் தனி நபர்களுக்கு எதிராக ஆபாசமான, அவதூறான மற்றும் அச்சுறுத்தும் வகையில் கருத்துக்களைத் தொடர்ச்சியாக பதிவிட்டு வருவதாக குற்றம் சாட்டப்பட்ட நபருக்கு எதிராக மன்னார் பொலிஸ் நிலையத்தில் முறைப்பாடு செய்யப்பட்டுள்ளது. குறித்த நபர் பெண்களை…",
-   "link": "https://www.virakesari.lk/article/270821",
-   "source": "வீரகேசரி",
-   "source_domain": "virakesari.lk",
-   "image": "https://cdn.virakesari.lk/uploads/post/featured_image/270821/thumb_large_447.jpg",
-   "lang": "ta",
-   "category": "jaffna",
-   "tags": [
-    "jaffna",
-    "srilanka"
-   ],
-   "published": "2026-12-19T12:15:00+00:00",
-   "fetched": "2026-12-19T16:45:50.775076+00:00",
-   "page_fails": 2
-  },
-  {
-   "id": "bddda53b96eb",
-   "type": "auto",
-   "title": "குசல் மெண்டிஸ் அபார சதம்; இந்தியாவுக்கு 312 ஓட்டங்களை வெற்றி இலக்காக நிர்ணயித்தது இலங்கை!",
-   "summary": "இந்தியாவுக்கு எதிரான மூன்றாவதும் இறுதியுமான ஒருநாள் சர்வதேச கிரிக்கெட் போட்டியில் முதலில் துடுப்பெடுத்தாடிய இலங்கை அணி, நிர்ணயிக்கப்பட்ட 50",
-   "link": "https://adaderanatamil.lk/news/253778",
-   "source": "அத தெரண தமிழ்",
-   "source_domain": "adaderanatamil.lk",
-   "image": "https://media.adaderanatamil.lk/news-articles/253778/MediaFile_20261219_122330_936.jpg",
-   "lang": "ta",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "srilanka",
-    "world"
-   ],
-   "published": "2026-12-19T12:14:39+00:00",
-   "fetched": "2026-12-19T16:45:50.775076+00:00",
-   "page_chars": 1703,
-   "page_fails": 2
-  },
-  {
-   "id": "5c4fe7553958",
-   "type": "auto",
-   "title": "இலஞ்சம் பெற்ற அதிபர், கிராம உத்தியோகத்தர் மற்றும் அபிவிருத்தி உத்தியோகத்தர் கைது!",
-   "summary": "பாடசாலையின் முதலாம் தரத்துக்கு மாணவர் ஒருவரை இணைத்துக் கொள்வதற்காகப் பெற்றோரிடமிருந்து 25,000 ரூபா இலஞ்சம் பெற்ற குற்றச்சாட்டின் பேரில் கேகாலை",
-   "link": "https://adaderanatamil.lk/news/253777",
-   "source": "அத தெரண தமிழ்",
-   "source_domain": "adaderanatamil.lk",
-   "image": "https://media.adaderanatamil.lk/news-articles/253777/MediaFile_20261219_121059_817.jpg",
-   "lang": "ta",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-12-19T12:10:13+00:00",
-   "fetched": "2026-12-19T16:45:50.775076+00:00",
-   "page_chars": 1088,
-   "page_fails": 2
-  },
-  {
-   "id": "0256140de0be",
-   "type": "auto",
-   "title": "பொறுப்புக்கூறலும் நல்லாட்சியும் சர்வதேச நம்பிக்கையின் அடித்தளம் - அமைச்சர் பிமல்",
-   "summary": "பொறுப்புக்கூறலும் நல்லாட்சியுமே நீடித்த சர்வதேச நம்பிக்கையின் அடித்தளமாகும் என்பதில் தேசிய மக்கள் சக்தி உறுதியாக உள்ளது என்று போக்குவரத்து, நெடுஞ்சாலைகள் மற்றும் நகர அபிவிருத்தி அமைச்சரும் சபை முதல்வருமான பிமல் ரத்நாயக்க தெரிவித்தார். கொழும்பு பண்டாரநாயக்க சர்வதேச ஞாபகார்த்த மண்டபத்தின் லோட்டர்ஸ்…",
-   "link": "https://www.virakesari.lk/article/270822",
-   "source": "வீரகேசரி",
-   "source_domain": "virakesari.lk",
-   "image": "https://cdn.virakesari.lk/uploads/post/featured_image/270822/thumb_large_thumb_large_vimal.jpg",
-   "lang": "ta",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-12-19T12:06:00+00:00",
-   "fetched": "2026-12-19T16:45:50.775076+00:00",
-   "page_fails": 2
-  },
-  {
-   "id": "9151f4da7a5d",
-   "type": "auto",
-   "title": "ரஷ்ய செனட்டருடன் அமைச்சர் விஜித ஹேரத் சந்திப்பு – இருதரப்பு உறவுகளை வலுப்படுத்த இணக்கம்",
-   "summary": "வெளிவிவகார, வெளிநாட்டு வேலைவாய்ப்பு மற்றும் சுற்றுலாத்துறை அமைச்சர் விஜித ஹேரத் ரஷ்ய கூட்டமைப்புக்காக ரஷ்ய நாட்டு விஜயத்தின்போது சர்வதேச விவகாரங்களுக்கான கூட்டமைப்புச் சபைக் குழுவின் முதலாவது பிரதித் தலைவரும் செனட்டருமான கிரிகோரி போரிசோவிச் கராசினை சந்தித்தார். 2027ஆம் ஆண்டில் இராஜதந்திர உறவுகளின்…",
-   "link": "https://www.virakesari.lk/article/270820",
-   "source": "வீரகேசரி",
-   "source_domain": "virakesari.lk",
-   "image": "https://cdn.virakesari.lk/uploads/post/featured_image/270820/thumb_large_vjitha-herath-russia-federation.jpg",
-   "lang": "ta",
-   "category": "srilanka",
-   "tags": [
-    "srilanka",
-    "world",
-    "jaffna"
-   ],
-   "published": "2026-12-19T12:03:00+00:00",
-   "fetched": "2026-12-19T16:45:50.775076+00:00",
-   "page_fails": 2
-  },
-  {
-   "id": "e7cb2ea60233",
-   "type": "auto",
-   "title": "பாகிஸ்தான் சூப்பர் லீக்கில் கோலி விளையாட ரூ.462 கோடி தர தயார் என்று கூறும் தொழிலதிபர் - யார் இவர்?",
-   "summary": "பாகிஸ்தான் சூப்பர் லீக் (பிஎஸ்எல்) தொடரில் இடம்பெற்றுள்ள ஹைதராபாத் கிங்ஸ்மென் அணியின் உரிமையாளர் ஃபவாத் சர்வார், விராட் கோலி தனது அணியில் இணைய 5 கோடி அமெரிக்க டாலர் (இந்திய மதிப்பில் சுமார் ரூ.462 கோடி) வழங்கத் தயாராக இருப்பதாகத் தெரிவித்துள்ளார்.",
-   "link": "https://www.bbc.com/tamil/articles/cm9d7d6858llo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC தமிழ்",
-   "source_domain": "bbc.com",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a1b7/live/916c4a30-fb98-11f1-b462-6bbda1ac84cb.jpg",
-   "lang": "ta",
-   "category": "world",
-   "tags": [
-    "world"
-   ],
-   "published": "2026-12-19T12:00:27+00:00",
-   "fetched": "2026-12-19T16:45:50.775076+00:00",
-   "page_chars": 5658
-  },
-  {
-   "id": "4df34ab70ace",
-   "type": "auto",
-   "title": "பண்டிகைக் காலத்தை முன்னிட்டு கொழும்பில் விசேட போக்குவரத்துத் திட்டம் : 900க்கும் மேற்பட்ட பொலிஸார் கடமையில்!",
-   "summary": "பண்டிகைக் காலத்தை முன்னிட்டு கொழும்பு நகரில் விசேட போக்குவரத்து முகாமைத்துவத் திட்டமொன்றை நடைமுறைப்படுத்த இலங்கை பொலிஸார் நடவடிக்கை எடுத்துள்ளனர். போக்குவரத்துக் கட்டுப்பாடு மற்றும் வீதிப் பாதுகாப்புப் பிரிவுக்குப் பொறுப்பான பிரதிப் பொலிஸ் மா அதிபர் டபிள்யூ.பி.ஜே. சேனாதீர இன்று சனிக்கிழமை (19)…",
-   "link": "https://www.virakesari.lk/article/270819",
-   "source": "வீரகேசரி",
-   "source_domain": "virakesari.lk",
-   "image": "https://cdn.virakesari.lk/uploads/post/featured_image/270819/thumb_large_446.jpg",
-   "lang": "ta",
-   "category": "srilanka",
-   "tags": [
-    "srilanka",
-    "jaffna"
-   ],
-   "published": "2026-12-19T11:58:00+00:00",
-   "fetched": "2026-12-19T16:45:50.775076+00:00",
-   "page_fails": 2
-  },
-  {
-   "id": "ef81aa6eca0b",
-   "type": "auto",
-   "title": "மாகாண சபை தேர்தலுக்கான விசேட செயற்குழுவின் கால நீட்டிப்பு : தேர்தல்கள் ஆணைக்குழு கடும் அதிருப்தி",
-   "summary": "மாகாண சபைத் தேர்தல் குறித்து ஆராயும் பாராளுமன்ற விசேட செயற்குழுவின் காலவகாசம் மேலும் மூன்று மாதங்களுக்கு நீட்டிக்கப்பட்டுள்ளமைக்கு தேர்தல்கள் ஆணைக்குழு அரசாங்கத்திடம் தனது கடும் அதிருப்தியை வெளிப்படுத்தியுள்ளதாக அறிய முடிகிறது. கல்முனை மாநகர சபை மற்றும் சாய்ந்தமருது நகர சபை தொடர்பில் எல்லை நிர்ணய…",
-   "link": "https://www.virakesari.lk/article/270818",
-   "source": "வீரகேசரி",
-   "source_domain": "virakesari.lk",
-   "image": "https://cdn.virakesari.lk/uploads/post/featured_image/270818/thumb_large_images__1_.jfif",
-   "lang": "ta",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-12-19T11:55:00+00:00",
-   "fetched": "2026-12-19T16:45:50.775076+00:00",
-   "page_fails": 2
-  },
-  {
-   "id": "318d1d2a91fd",
-   "type": "auto",
-   "title": "நத்தார் மற்றும் புதுவருடப் பிறப்பை முன்னிட்டு நாடளாவிய ரீதியில் விசேட பாதுகாப்பு",
-   "summary": "எதிர்வரும் நத்தார் பண்டிகை மற்றும் புதுவருடப் பிறப்பை முன்னிட்டு மத வழிபாட்டுத் தலங்கள் மற்றும் பொதுமக்கள் அதிகளவில் கூடும் இடங்களில் விசேட பாதுகாப்பு ஏற்பாடுகளை முன்னெடுக்க பொலிஸார் நடவடிக்கை எடுத்துள்ளனர். டிசம்பர் 25ஆம் திகதி கொண்டாடப்படவுள்ள நத்தார் பண்டிகையை முன்னிட்டு நாடளாவிய ரீதியில் உள்ள…",
-   "link": "https://www.virakesari.lk/article/270817",
-   "source": "வீரகேசரி",
-   "source_domain": "virakesari.lk",
-   "image": "https://cdn.virakesari.lk/uploads/post/featured_image/270817/thumb_large_104.jpg",
-   "lang": "ta",
-   "category": "jaffna",
-   "tags": [
-    "jaffna"
-   ],
-   "published": "2026-12-19T11:55:00+00:00",
-   "fetched": "2026-12-20T02:12:52.471320+00:00",
-   "page_fails": 2
-  },
-  {
-   "id": "712cd04700ce",
-   "type": "auto",
-   "title": "தெற்கு கடற்பரப்பில் 2.8 பில்லியன் ரூபா பெறுமதியான ஹெரோயின் கடற்படையினரால் கைப்பற்றல்",
-   "summary": "இலங்கை கடற்படையினர், தேவேந்திரமுனைக்கு அப்பாலான தெற்கு கடற்பரப்பில் மேற்கொண்ட விசேட தேடுதல் நடவடிக்கையின்போது, போதைப்பொருட்கள் அடங்கியிருக்கலாம் எனச் சந்தேகிக்கப்படும் 4 பொதிகளை ஏற்றிச் சென்ற பலநாள் மீன்பிடிப் படகொன்றுடன் 6 சந்தேக நபர்களை நேற்று வெள்ளிக்கிழமை (18) இரவு கடற்படையினரின் பொறுப்பில்…",
-   "link": "https://www.virakesari.lk/article/270815",
-   "source": "வீரகேசரி",
-   "source_domain": "virakesari.lk",
-   "image": "https://cdn.virakesari.lk/uploads/post/featured_image/270815/thumb_large_445.jpg",
-   "lang": "ta",
-   "category": "srilanka",
-   "tags": [
-    "srilanka",
-    "jaffna"
-   ],
-   "published": "2026-12-19T11:52:00+00:00",
-   "fetched": "2026-12-20T02:12:52.471320+00:00",
-   "page_fails": 2
-  },
-  {
-   "id": "1f5e5976ac00",
-   "type": "auto",
-   "title": "Festive season crackdown: 66 supermarket raids in a single day",
-   "summary": "The Consumer Affairs Authority (CAA) conducted 66 special raids targeting supermarkets across all nine provinces on December 15 as part Continue Reading The post Festive season crackdown: 66 supermarket raids in a single day appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/12/19/festive-season-crackdown-66-supermarket-raids-in-a-single-day/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261219_171657_Facebook-390x300.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-12-19T11:49:11+00:00",
-   "fetched": "2026-12-19T16:45:50.775076+00:00",
-   "page_chars": 1182,
-   "ai_title": "பண்டிகை காலத் தடைகள்: ஒரே நாளில் 66 சூப்பர் மார்க்கெட்டுகளில் சோதனை",
-   "title_ta": "பண்டிகை காலத் தடைகள்: ஒரே நாளில் 66 சூப்பர் மார்க்கெட்டுகளில் சோதனை",
-   "ai_summary": "நுகர்வோர் விவகார ஆணையம் (CAA) தனது பண்டிகை கால நுகர்வோர் பாதுகாப்புத் திட்டத்தின் ஒரு பகுதியாக டிசம்பர் 15 அன்று ஒன்பது மாகாணங்களிலும் உள்ள சூப்பர் மார்க்கெட்டுகளை இலக்காகக் கொண்டு 66 சிறப்புத் திடீர் சோதனைகளை நடத்தியது.",
-   "ai_body": [
-    "நுகர்வோர் விவகார ஆணையம் (CAA) தனது பண்டிகை கால நுகர்வோர் பாதுகாப்புத் திட்டத்தின் ஒரு பகுதியாக டிசம்பர் 15 அன்று ஒன்பது மாகாணங்களிலும் உள்ள சூப்பர் மார்க்கெட்டுகளை இலக்காகக் கொண்டு 66 சிறப்புத் திடீர் சோதனைகளை நடத்தியது. அதிக எண்ணிக்கையிலான சோதனைகள் வட மாகாணத்தில் (13) மேற்கொள்ளப்பட்டன, அதைத் தொடர்ந்து கிழக்கு மாகாணம் (10), தெற்கு மற்றும் மத்திய மாகாணங்கள் (தலா எட்டு) மற்றும் மேல் மாகாணம் (ஏழு) ஆகியவை இடம்பெற்றன.",
-    "சோதனைகள் நான்கு முக்கியப் பகுதிகளில் கவனம் செலுத்தின: * தயாரிப்பு லேபிளிங் மற்றும் விலை-குறிக்கும் விதிமுறைகளின் மீறல்கள். * நிர்ணயிக்கப்பட்ட அதிகபட்ச சில்லறை விலையை விட அதிகமாக பொருட்களை விற்பது.",
-    "நுகர்வோர் பாதுகாப்புச் சட்டங்களை மீறுவதாகக் கண்டறியப்படும் வணிகங்கள், அவற்றின் அளவு அல்லது நற்பெயரைப் பொருட்படுத்தாமல், அவற்றின் மீது சட்ட நடவடிக்கை எடுக்கப்படும் என்று CAA தெரிவித்துள்ளது."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-12-19T20:13:31.646836+00:00"
-  },
-  {
-   "id": "a10a34807839",
-   "type": "auto",
-   "title": "சீன தேசிய மக்கள் காங்கிரஸுடன் ஒத்துழைப்பை வலுப்படுத்த வேண்டும் - சபாநாயகர் ஜெகத் விக்ரமரட்ன வலியுறுத்து",
-   "summary": "பாராளுமன்றத்துக்கும் சீனாவின் தேசிய மக்கள் காங்கிரஸுக்கும் இடையிலான நெருங்கிய ஒத்துழைப்பு மேலும் வலுப்படுத்தப்படவேண்டும் என்று சபாநாயகர் கலாநிதி ஜெகத் விக்ரமரட்ன தெரிவித்தார். கொழும்பு பண்டாரநாயக்க சர்வதேச ஞாபகார்த்த மண்டபத்தின் லோட்டர்ஸ் அரங்கில் சீனாவுக்கும் இலங்கைக்கும் இடையிலான இறப்பர் – அரிசி…",
-   "link": "https://www.virakesari.lk/article/270811",
-   "source": "வீரகேசரி",
-   "source_domain": "virakesari.lk",
-   "image": "https://cdn.virakesari.lk/uploads/post/featured_image/270811/thumb_large_vel.jpg",
-   "lang": "ta",
-   "category": "srilanka",
-   "tags": [
-    "srilanka",
-    "world"
-   ],
-   "published": "2026-12-19T11:40:00+00:00",
-   "fetched": "2026-12-19T16:45:50.775076+00:00",
-   "page_fails": 2
-  },
-  {
-   "id": "7884ce199710",
-   "type": "auto",
-   "title": "Sri Lanka crowned Asia Rugby Men’s U19 champions for first time",
-   "summary": "",
-   "link": "https://adaderana.lk/news/253602",
-   "source": "Ada Derana",
-   "source_domain": "adaderana.lk",
-   "image": "https://media.adaderanaenglish.lk/articles/253602/MediaFile_20261219_113521_089.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-12-19T11:35:22+00:00",
-   "fetched": "2026-12-19T16:45:50.775076+00:00",
-   "page_chars": 2521,
-   "page_fails": 2
-  },
-  {
-   "id": "81bba3e6e388",
-   "type": "auto",
-   "title": "உயிர்த்த ஞாயிறு தாக்குதல் : ஸஹ்ரான் குழுவுக்கு ஆயுதம் வழங்கிய குற்றச்சாட்டில் இராணுவ உயர் அதிகாரி கைது",
-   "summary": "உயிர்த்த ஞாயிறு தற்கொலை குண்டுதாரிகளான ஸஹ்ரான் ஹாஷிம் குழுவுக்கு ஆயுதங்கள் வழங்கிய குற்றச்சாட்டில் இராணுவ லெப்டினன்ட் கேணல் ஒருவரை ஏறாவூரில் வைத்து நேற்று வியாழக்கிழமை (18) இரவு 7 மணியளவில் உயிர்த்த ஞாயிறு தாக்குதல் சூத்திரதாரிகளை கைது செய்யும் சிறப்பு குற்றப் புலனாய்வு பிரிவினர் கைது செய்துள்ளனர்…",
-   "link": "https://www.virakesari.lk/article/270816",
-   "source": "வீரகேசரி",
-   "source_domain": "virakesari.lk",
-   "image": "https://cdn.virakesari.lk/uploads/post/featured_image/270816/thumb_large_sss.jpg",
-   "lang": "ta",
-   "category": "jaffna",
-   "tags": [
-    "jaffna"
-   ],
-   "published": "2026-12-19T11:33:00+00:00",
-   "fetched": "2026-12-20T02:12:52.471320+00:00",
-   "page_fails": 2
-  },
-  {
-   "id": "b04d5772c529",
-   "type": "auto",
-   "title": "அணுஆயுதங்களுடன் மூழ்கிய சோவியத் நீர்மூழ்கியை தேடிய அமெரிக்கா - காணாமல் போன அணுகுண்டுகளின் வரலாறு",
-   "summary": "அமெரிக்கா குறைந்தது மூன்று அணுகுண்டுகளைத் தொலைத்துவிட்டது. இதுவரை கண்டுபிடிக்கப்படாத அவை இன்றும் எங்கோ இருக்கின்றன. இது எப்படி நடந்தது? அவை எங்கே இருக்கக்கூடும்? அவற்றை நாம் எப்போதாவது கண்டுபிடிப்போமா?",
-   "link": "https://www.bbc.com/tamil/articles/c54gnngm19mlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC தமிழ்",
-   "source_domain": "bbc.com",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a4a6/live/5b913940-fad8-11f1-857b-116d6e26972c.jpg",
-   "lang": "ta",
-   "category": "world",
-   "tags": [
-    "world"
-   ],
-   "published": "2026-12-19T11:21:37+00:00",
-   "fetched": "2026-12-19T11:42:09.594056+00:00",
-   "page_chars": 8000
   }
  ]
 }
