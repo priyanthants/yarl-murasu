@@ -1,6 +1,776 @@
 {
- "updated": "2026-12-28T09:31:21.249089+00:00",
+ "updated": "2026-12-28T20:40:20.251990+00:00",
  "items": [
+  {
+   "id": "c3cb74978f8d",
+   "type": "auto",
+   "title": "Sinhala nationalist monk defends three ex-presidents' record on Buddhism",
+   "summary": "Battaramulla Seelarathana, leader of the Janasetha Peramuna. File photograph: Virakesari A Sinhala nationalist monk has defended the record of former Sri Lankan presidents Mahinda Rajapaksa, Ranil Wickremesinghe and Chandrika Bandaranaike Kumaratunga on Buddhism, and claimed that only his own party…",
+   "link": "http://www.tamilguardian.com/content/seelaratne-claims-only-janasetha-peramuna-can-protect-buddhist-sasana",
+   "source": "Tamil Guardian",
+   "source_domain": "tamilguardian.com",
+   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2025/North-East/261227seelrathna/261227seelarathna.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka",
+    "jaffna"
+   ],
+   "published": "2026-12-28T20:16:12+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 3913,
+   "ai_title": "மூன்று முன்னாள் ஜனாதிபதிகளின் பௌத்த மதப் பதிவை சிங்கள தேசியவாதப் பாதிரியார் பாதுகாத்தல்",
+   "title_ta": "மூன்று முன்னாள் ஜனாதிபதிகளின் பௌத்த மதப் பதிவை சிங்கள தேசியவாதப் பாதிரியார் பாதுகாத்தல்",
+   "ai_summary": "ஜனசேத பெரமுனவின் தலைவரான பத்தரமுல்லை சீலரத்தின.",
+   "ai_body": [
+    "ஜனசேத பெரமுனவின் தலைவரான பத்தரமுல்லை சீலரத்தின. கோப்புப் புகைப்படம்: வீரகேசரி ஒரு சிங்கள தேசியவாதப் பிக்கு, இலங்கையின் முன்னாள் ஜனாதிபதிகளான மஹிந்த ராஜபக்‌ஷ, ரணில் விக்ரமசிங்க மற்றும் சந்திரிகா பண்டாரநாயக்க குமாரதுங்க ஆகியோரின் பௌத்த மதத்தைப் பற்றிய பதிவை ஆதரித்து, இப்போது தனது கட்சியால் மட்டுமே அந்த மதத்தைப் பாதுகாக்க முடியும் என்று உரிமை கோரியுள்ளார்.",
+    "ஜனசேத பெரமுனாவின் தலைவரான பத்தரமுல்லை சீலரத்தினன், மூவரும் பதவியில் இருந்தபோது புத்த சசனாவை அல்லது மத ஒழுங்கை அழிக்க ஒருபோதும் முயற்சித்ததில்லை என்று கூறினார். அவர் டிசம்பர் 25 ஆம் திகதி மொனராகல, சியம்பலந்துவையில் பிக்குகளையும் உள்ளூர் மக்களையும் சந்தித்த பின்னர் உரையாற்றினார்."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-28T20:44:51.440875+00:00"
+  },
+  {
+   "id": "12a19605a487",
+   "type": "auto",
+   "title": "Sri Lankan police thank Sinhala Buddhist monk on bail over alleged Pulmoddai assault",
+   "summary": "The letter from Sri Lankan police in Pulmoddai to Panamure Thilakawansa, dated 27 December. Photograph: whatnews.lk Sri Lankan police in Pulmoddai have written to thank a Sinhala Buddhist monk who is on bail over the alleged assault of a mosque secretary, praising a march he organised as \"very…",
+   "link": "http://www.tamilguardian.com/content/sri-lankan-police-thank-sinhala-buddhist-monk-bail-over-alleged-pulmoddai-assault",
+   "source": "Tamil Guardian",
+   "source_domain": "tamilguardian.com",
+   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/North-East/261228 Pulmoddai police letters/261228 Pulmoddai police letters (1).jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka",
+    "jaffna"
+   ],
+   "published": "2026-12-28T20:10:45+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 5407,
+   "ai_title": "புல்மோட்டையில் நடந்ததாகக் கூறப்படும் தாக்குதல் தொடர்பாக ஜாமீனில் விடுவிக்கப்பட்ட சிங்கள பௌத்த பிக்குவுக்கு இலங்கை பொலிஸார் நன்றி தெரிவித்தனர்",
+   "title_ta": "புல்மோட்டையில் நடந்ததாகக் கூறப்படும் தாக்குதல் தொடர்பாக ஜாமீனில் விடுவிக்கப்பட்ட சிங்கள பௌத்த பிக்குவுக்கு இலங்கை பொலிஸார் நன்றி தெரிவித்தனர்",
+   "ai_summary": "புல்மோட்டையில் உள்ள இலங்கை காவல்துறையினரால் பனமுரே திலகவங்சாவுக்கு அனுப்பப்பட்ட கடிதம், திகதி 27 டிசம்பர்.",
+   "ai_body": [
+    "புல்மோட்டையில் உள்ள இலங்கை காவல்துறையினரால் பனமுரே திலகவங்சாவுக்கு அனுப்பப்பட்ட கடிதம், திகதி 27 டிசம்பர். புகைப்படம்: whatnews.lk புல்மோட்டையில் உள்ள இலங்கை காவல்துறையினர், ஒரு பள்ளிவாசலின் செயலாளரை தாக்கியதாகக் குற்றம் சாட்டப்பட்டு ஜாமீனில் இருக்கும் ஒரு சிங்கள பௌத்த பிக்குவுக்கு நன்றி தெரிவிக்கும் கடிதத்தை எழுதியுள்ளனர்.",
+    "அவர் ஏற்பாடு செய்த பேரணியை \"மிகவும் முன்மாதிரியானதாக\" புகழ்ந்து, சர்ச்சைக்குரிய முஸ்லிம் மயானம் அவரது கோயிலுக்கு வழங்கப்பட்ட புனித நிலத்தில் இருப்பதாகக் குறிப்பிட்டுள்ளனர். திருகோணமலையில் உள்ள அரிசிமலை ஆலயத்தின் தலைமைப் பூசாரியான பனமுரே திலகவங்சாவுக்கு அனுப்பப்பட்ட கடிதம் டிசம்பர் 27 ஆம் திகதியிடப்பட்டுள்ளது.",
+    "இது புல்மோட்டையில் உள்ள பொறுப்பு அதிகாரியின் கையொப்பத்தையும் முத்திரையையும் கொண்டுள்ளது, இவரை சிலோன் வயர் இன்ஸ்பெக்டர் ஏ.டி. பண்டார என்று குறிப்பிட்டுள்ளது.",
+    "நகல்கள் வாட்நியூஸ் தளத்தால் வெளியிடப்பட்டன."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-28T20:44:55.929141+00:00"
+  },
+  {
+   "id": "c0b2dae02fb4",
+   "type": "auto",
+   "title": "Bribery complaint filed against NPP deputy minister over business links",
+   "summary": "The sign outside Sri Lanka's Bribery Commission. Photograph: Daily Mirror A complaint has been filed with Sri Lanka's Bribery Commission against Sri Lankan Deputy Minister of Digital Economy Eranga Weeraratne, days after the National People's Power (NPP) politician dared critics to take their…",
+   "link": "http://www.tamilguardian.com/content/bribery-commission-receives-complaints-against-deputy-minister-and-health-ministry",
+   "source": "Tamil Guardian",
+   "source_domain": "tamilguardian.com",
+   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2025/North-East/261223corruption/image_230eb50c5c.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka",
+    "jaffna"
+   ],
+   "published": "2026-12-28T19:10:10+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 3716,
+   "ai_title": "வணிகத் தொடர்புகள் தொடர்பாக NPP துணை அமைச்சருக்கு எதிராக லஞ்சப் புகார் தாக்கல் செய்யப்பட்டது",
+   "title_ta": "வணிகத் தொடர்புகள் தொடர்பாக NPP துணை அமைச்சருக்கு எதிராக லஞ்சப் புகார் தாக்கல் செய்யப்பட்டது",
+   "ai_summary": "இலங்கையின் லஞ்ச ஒழிப்பு ஆணைக்குழுவின் வெளியே உள்ள அடையாளப் பலகை.",
+   "ai_body": [
+    "இலங்கையின் லஞ்ச ஒழிப்பு ஆணைக்குழுவின் வெளியே உள்ள அடையாளப் பலகை. புகைப்படம்: டெய்லி மிரர் தேசிய மக்கள் சக்தி (NPP) அரசியல்வாதி விமர்சகர்களை தங்கள் குற்றச்சாட்டுகளை அங்கு கொண்டு செல்லச் சவால் விட்ட சில நாட்களுக்குப் பிறகு, இலங்கையின் டிஜிட்டல் பொருளாதாரத்துறை துணை அமைச்சர் எரங்க வீரரத்னே மீது இலங்கையின் ஊழல் ஒழிப்பு ஆணைக்குழுவிடம் புகார் அளிக்கப்பட்டுள்ளது.",
+    "அரசாங்கத்துடன் வணிகம் செய்யும் நிறுவனங்களுடன் வீரரத்னவுக்கு இருப்பதாகக் கூறப்படும் தொடர்புகளை ஆராயுமாறு தேசிய தொழில்முறை மற்றும் சிவில் முன்னணி, லஞ்சம் அல்லது ஊழல் குற்றச்சாட்டுகளை விசாரிக்கும் ஆணையத்திடம் (CIABOC) கோரியுள்ளதாக டெய்லி மிரர் டிசம்பர் 22 அன்று செய்தி வெளியிட்டது. இதை குழுவின் இணை ஒருங்கிணைப்பாளர்களான சமல் சஞ்சீவா, அச்சாலா ஹெட்டிஜ் மற்றும் துசிதா பெரேரா ஆகியோர் சமர்ப்பித்தனர்."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-28T20:44:59.722151+00:00"
+  },
+  {
+   "id": "d1bbd3150963",
+   "type": "auto",
+   "title": "British barristers agree closer ties with Sri Lankan lawyers",
+   "summary": "Members of the Bar Association of Sri Lanka delegation outside the Royal Courts of Justice in London. Photograph: Rajeev Amarasuriya/Facebook The body that represents barristers in England and Wales has agreed to deepen its ties with the Bar Association of Sri Lanka (BASL), two months after BASL…",
+   "link": "http://www.tamilguardian.com/content/sri-lankan-and-british-legal-bodies-agree-strengthen-professional-ties",
+   "source": "Tamil Guardian",
+   "source_domain": "tamilguardian.com",
+   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/Sri Lanka/261228 BASL London/261228 BASL London (1).jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka",
+    "jaffna"
+   ],
+   "published": "2026-12-28T19:02:08+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 3980,
+   "ai_title": "இலங்கை வழக்கறிஞர்களுடன் நெருக்கமான உறவுகளைப் பேண இங்கிலாந்து வழக்கறிஞர்கள் ஒப்புக்கொள்கின்றனர்",
+   "title_ta": "இலங்கை வழக்கறிஞர்களுடன் நெருக்கமான உறவுகளைப் பேண இங்கிலாந்து வழக்கறிஞர்கள் ஒப்புக்கொள்கின்றனர்",
+   "ai_summary": "லண்டனில் உள்ள ராயல் கோர்ட்ஸ் ஆஃப் ஜஸ்டிஸ் கட்டிடத்தின் வெளியில் இலங்கை சட்டத்தரணிகள் சங்கத்தின் பிரதிநிதிகள் குழுவின் உறுப்பினர்கள்.",
+   "ai_body": [
+    "லண்டனில் உள்ள ராயல் கோர்ட்ஸ் ஆஃப் ஜஸ்டிஸ் கட்டிடத்தின் வெளியில் இலங்கை சட்டத்தரணிகள் சங்கத்தின் பிரதிநிதிகள் குழுவின் உறுப்பினர்கள். புகைப்படம்: ராஜீவ் அமரசூரிய/Facebook இங்கிலாந்து மற்றும் வேல்ஸில் வழக்கறிஞர்களைப் பிரதிநிதித்துவப்படுத்தும் அமைப்பு, இலங்கையின் புதிய பயங்கரவாத எதிர்ப்பு மசோதாவை திரும்பப் பெற வேண்டும் என்று இலங்கை வழக்கறிஞர்கள் சங்கம் (BASL) அழைப்பு விடுத்த இரண்டு மாதங்களுக்குப் பிறகு, இலங்கை வழக்கறிஞர்கள் சங்கத்துடனான தனது உறவுகளை வலுப்படுத்த ஒப்புக்கொண்டுள்ளது.",
+    "டிசம்பர் 21 முதல் 23 வரை ஒரு BASL குழு லண்டனைச் சந்தித்ததைத் தொடர்ந்து, இங்கிலாந்து மற்றும் வேல்ஸ் பார் கவுன்சிலும் BASL-ம் டிசம்பர் 24 அன்று கூட்டறிக்கையொன்றில் தங்கள் திட்டங்களை அறிவித்தன. இந்த பேச்சுவார்த்தைகளுக்கு பார் கவுன்சில் தலைவர் கிர்ஸ்டி பிரிமெலோ KC மற்றும் BASL தலைவர் ராஜீவ் அமரசூரிய ஆகியோர் தலைமை தாங்கினர்."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-28T20:45:04.312448+00:00"
+  },
+  {
+   "id": "fc0bd0178f9b",
+   "type": "auto",
+   "title": "Sri Lanka 'strongly objects' to US strike on Cuba, its ally at the UN",
+   "summary": "Cuban Ambassador Patricia Lázara Pego Guerra with the speaker of the Sri Lankan parliament, Jagath Wickramaratne, on 6 May 2026. Photograph: Parliament of Sri Lanka Sri Lanka has said it \"strongly objects to the use of force\" after the United States bombed a site in the Port of Havana, publicly…",
+   "link": "http://www.tamilguardian.com/content/sri-lanka-strongly-objects-us-strike-cuba-its-ally-un",
+   "source": "Tamil Guardian",
+   "source_domain": "tamilguardian.com",
+   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/Sri Lanka/261228 Sri Lanka Cuba statement/261228 Sri Lanka Cuba statement (1).jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka",
+    "world",
+    "jaffna"
+   ],
+   "published": "2026-12-28T18:02:14+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 5348,
+   "ai_title": "ஐ.நா.வில் தனது நட்பு நாடான கியூபா மீது அமெரிக்கா தாக்குதல் நடத்தியதற்கு இலங்கை 'கடும் எதிர்ப்பு' தெரிவித்துள்ளது",
+   "title_ta": "ஐ.நா.வில் தனது நட்பு நாடான கியூபா மீது அமெரிக்கா தாக்குதல் நடத்தியதற்கு இலங்கை 'கடும் எதிர்ப்பு' தெரிவித்துள்ளது",
+   "ai_summary": "கியூபா தூதுவர் பாட்ரிசியா லாசாரா பெகோ குவேரா, இலங்கை பாராளுமன்ற சபாநாயகர் ஜகத் விக்ரமரத்ன ஆகியோருடன் 6 மே 2026 அன்று.",
+   "ai_body": [
+    "கியூபா தூதுவர் பாட்ரிசியா லாசாரா பெகோ குவேரா, இலங்கை பாராளுமன்ற சபாநாயகர் ஜகத் விக்ரமரத்ன ஆகியோருடன் 6 மே 2026 அன்று. புகைப்படம்: இலங்கை பாராளுமன்றம் ஹவானா துறைமுகத்தில் உள்ள ஒரு இடத்தை அமெரிக்கா குண்டு வீசியதை அடுத்து இலங்கை \"படைப் பலத்தைப் பயன்படுத்துவதை கடுமையாக எதிர்க்கிறது\" என்று தெரிவித்துள்ளது.",
+    "ஐ.நா. மனித உரிமைகள் கவுன்சிலில் கொழும்பை மீண்டும் மீண்டும் ஆதரித்த ஒரு நாட்டைப் பாதுகாப்பதற்காக வாஷிங்டனை பகிரங்கமாக விமர்சித்துள்ளது.",
+    "திங்கட்கிழமை எக்ஸ் தளத்தில் மூன்று பகுதி அறிக்கையில், இலங்கை வெளியுறவு அமைச்சகம் கூறியது: \"கியூபாவின் இறையாண்மையுள்ள எல்லைக்குள் அமெரிக்க இராணுவ நடவடிக்கை நடந்ததாகக் கூறப்படுவதில் இலங்கை ஆழ்ந்த கவலையைத் தெரிவிக்கிறது, மேலும் இந்தச் சூழலில் கருத்து வேறுபாடுகளைத் தீர்ப்பதற்கான வழிமுறையாகப் பலத்தைப் பயன்படுத்துவதை வலுவாக எதிர்க்கிறது."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-28T20:45:08.863706+00:00"
+  },
+  {
+   "id": "e3c0aa391245",
+   "type": "auto",
+   "title": "Sri Lankan minister promises Palaly land by New Year, dismisses protests as 'tricks'",
+   "summary": "Sri Lankan Fisheries Minister Ramalingam Chandrasekar (left) at a press conference in Jaffna on Monday (28 December). Photograph: Tamil Guardian Sri Lankan Fisheries Minister Ramalingam Chandrasekar has promised that 203 acres of military-occupied Tamil land in Valikamam North, Jaffna, will be…",
+   "link": "http://www.tamilguardian.com/content/sri-lankan-minister-promises-palaly-land-new-year-dismisses-protests-tricks",
+   "source": "Tamil Guardian",
+   "source_domain": "tamilguardian.com",
+   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/North-East/261228 Chandrasekar Palaly land/261228 Chandrasekar Palaly land (2).jpg",
+   "lang": "en",
+   "category": "jaffna",
+   "tags": [
+    "jaffna",
+    "srilanka"
+   ],
+   "published": "2026-12-28T16:41:15+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 3769,
+   "ai_title": "புத்தாண்டுக்குள் யாழ்ப்பாணத்தில் உள்ள பாலாலி நிலத்தை வழங்குவதாக இலங்கை அமைச்சர் உறுதியளித்துள்ளார், போராட்டங்களை 'தந்திரங்கள்' என்று நிராகரிக்கிறார்",
+   "title_ta": "புத்தாண்டுக்குள் யாழ்ப்பாணத்தில் உள்ள பாலாலி நிலத்தை வழங்குவதாக இலங்கை அமைச்சர் உறுதியளித்துள்ளார், போராட்டங்களை 'தந்திரங்கள்' என்று நிராகரிக்கிறார்",
+   "ai_summary": "இலங்கை மீன்வள அமைச்சர் ராமலிங்கம் சந்திரசேகர் (இடது) திங்கட்கிழமை (டிசம்பர் 28) யாழ்ப்பாணத்தில் நடைபெற்ற செய்தியாளர் சந்திப்பில்.",
+   "ai_body": [
+    "இலங்கை மீன்வள அமைச்சர் ராமலிங்கம் சந்திரசேகர் (இடது) திங்கட்கிழமை (டிசம்பர் 28) யாழ்ப்பாணத்தில் நடைபெற்ற செய்தியாளர் சந்திப்பில். புகைப்படம்: தமிழ் கார்டியன் யாழ்ப்பாணத்தின் வட வல்லைப் பகுதியில் இராணுவத்தால் ஆக்கிரமிக்கப்பட்டிருக்கும் 203 ஏக்கர் தமிழ் நிலம் புத்தாண்டிற்கு முன்னர் மீள ஒப்படைக்கப்படும் என்று இலங்கை மீன்வள அமைச்சர் ராமலிங்கம் சந்திரசேகர் உறுதியளித்துள்ள அதேவேளை, நிலம் தொடர்பான சில போராட்டங்களை சில அரசியல்வாதிகளின் \"தந்திரங்கள்\" என்று தள்ளியுள்ளார்.",
+    "பலாலியில் உள்ள தமிழ் மக்கள் வாக்குறுதியளிக்கப்பட்ட எந்த நிலமும் திருப்பித் தரப்படவில்லை என்று கூறி கருப்புக்கொடிகளை ஏற்ற ஒரு நாளுக்குப் பிறகு, திங்கட்கிழமை (டிசம்பர் 28) யாழ்ப்பாணத்தில் நடைபெற்ற செய்தியாளர் சந்திப்பில் சந்திரசேகர் இந்த உறுதிமொழியை அளித்தார். இலங்கை இராணுவத் தளபதி லெப்டினன்ட் ஜெனரல் நிலந்த பெரேரா டிசம்பர் 17 அன்று 202 என்று கூறினார்."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-28T20:44:36.166094+00:00"
+  },
+  {
+   "id": "8b8744436fe7",
+   "type": "auto",
+   "title": "Explosive bait badly injures two cattle in Vavuniya",
+   "summary": "Warning: this article contains a graphic image of an injured animal that some readers may find distressing. One of the injured animals in Kathar Sinnakulam, Vavuniya. Photograph: Tamil Guardian Two cattle have been badly injured after eating explosives left by unidentified people in Kathar…",
+   "link": "http://www.tamilguardian.com/content/explosive-bait-badly-injures-two-cattle-vavuniya",
+   "source": "Tamil Guardian",
+   "source_domain": "tamilguardian.com",
+   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/North-East/261228 Vavuniya cattle explosives/261228 Vavuniya cattle explosives (2).jpg",
+   "lang": "en",
+   "category": "jaffna",
+   "tags": [
+    "jaffna"
+   ],
+   "published": "2026-12-28T16:39:39+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 2221,
+   "ai_title": "வாவுனியாவில் வெடிக்கும் தூண்டிலால் இரண்டு கால்நடைகள் மோசமாகக் காயமடைந்தன",
+   "title_ta": "வாவுனியாவில் வெடிக்கும் தூண்டிலால் இரண்டு கால்நடைகள் மோசமாகக் காயமடைந்தன",
+   "ai_summary": "எச்சரிக்கை: இந்தக் கட்டுரையில் காயமடைந்த விலங்கொன்றின் கொடூரமான படம் உள்ளது, சில வாசகர்களுக்கு இது மன உளைச்சலை ஏற்படுத்தலாம்.",
+   "ai_body": [
+    "எச்சரிக்கை: இந்தக் கட்டுரையில் காயமடைந்த விலங்கொன்றின் கொடூரமான படம் உள்ளது, சில வாசகர்களுக்கு இது மன உளைச்சலை ஏற்படுத்தலாம். வாவுனியாவின் கத்தார் சின்னக்குளத்தில் காயமடைந்த விலங்குகளில் ஒன்று.",
+    "புகைப்படம்: தமிழ் கார்டியன் வவுனியாவின் கத்தார் சின்னக்குளத்தில் அடையாளம் தெரியாத நபர்களால் விடப்பட்ட வெடிபொருட்களை உண்ட இரண்டு கால்நடைகள் மோசமாக காயமடைந்துள்ளன என்று உள்ளூர் கால்நடை வளர்ப்பாளர்கள் தெரிவிக்கின்றனர். தமிழ் மொழியில் “வெங்காய வெடி” அல்லது “வெங்காய வெடிமருந்துகள்” என்று அழைக்கப்படும் இந்தச் சாதனங்களை உண்ட பிறகு விலங்குகளின் கழுத்துப்பகுதியில் கடுமையான காயங்கள் ஏற்பட்டதாக விவசாயிகள் தெரிவித்தனர்.",
+    "அந்த விலங்குகளில் ஒன்றின் புகைப்படம் அதன் தாடையில் ஒரு பெரிய திறந்த காயத்தைக் காட்டுகிறது. இந்தத் தாக்குதல் தங்கள் வாழ்வாதாரத்தை கடுமையாகப் பாதித்துள்ளதாகவும், இலங்கை காவல்துறையில் புகார் அளித்துள்ளதாகவும் அவர்கள் தெரிவித்தனர்."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-28T20:44:40.669216+00:00"
+  },
+  {
+   "id": "720e2766fa7c",
+   "type": "auto",
+   "title": "Jaffna church bell from 1648 returns to fort from Colombo",
+   "summary": "The bell is rung at Jaffna Fort on Monday. Photograph: Tamil Guardian A church bell cast in 1648, when Jaffna was under Portuguese rule, was reinstalled at Jaffna Fort on Monday after decades in Colombo. Sri Lankan Buddhasasana, religious and cultural affairs minister Hiniduma Sunil Senevi led the…",
+   "link": "http://www.tamilguardian.com/content/jaffna-church-bell-1648-returns-fort-colombo",
+   "source": "Tamil Guardian",
+   "source_domain": "tamilguardian.com",
+   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/North-East/261228%20Jaffna%20Fort%20bell/261228%20Jaffna%20Fort%20bell%20(1).jpg",
+   "lang": "en",
+   "category": "jaffna",
+   "tags": [
+    "jaffna",
+    "srilanka",
+    "world"
+   ],
+   "published": "2026-12-28T16:38:02+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 3048,
+   "ai_title": "1648 ஆம் ஆண்டைச் சேர்ந்த யாழ்ப்பாண தேவாலய மணி கொழும்பிலிருந்து கோட்டைக்குத் திரும்புகிறது",
+   "title_ta": "1648 ஆம் ஆண்டைச் சேர்ந்த யாழ்ப்பாண தேவாலய மணி கொழும்பிலிருந்து கோட்டைக்குத் திரும்புகிறது",
+   "ai_summary": "திங்கட்கிழமை யாழ்ப்பாணக் கோட்டையில் மணி அடிக்கப்படுகிறது.",
+   "ai_body": [
+    "திங்கட்கிழமை யாழ்ப்பாணக் கோட்டையில் மணி அடிக்கப்படுகிறது. புகைப்படம்: தமிழ் கார்டியன் யாழ்ப்பாணம் போர்த்துக்கேயர் ஆட்சியின் கீழ் இருந்த 1648 ஆம் ஆண்டில் உருவாக்கப்பட்ட ஒரு தேவாலய மணிக்கூண்டு, பல தசாப்தங்களாக கொழும்பில் இருந்த பின்னர் திங்கட்கிழமை யாழ்ப்பாணக் கோட்டையில் மீண்டும் நிறுவப்பட்டது.",
+    "இலங்கை புத்தசாசன, சமய மற்றும் கலாசார அலுவல்கள் அமைச்சர் hiniடுமா சுனில் செனேவி டிசம்பர் 28 ஆம் திகதி இடம்பெற்ற நிகழ்வை வழிநடத்தினார். வடக்கு மாகாண ஆளுநர் நாகலிங்கம் வேதநாயகம், யாழ்ப்பாண மாநகர ஆணையர் வி.",
+    "மதிவதனி மற்றும் தேசிய மக்கள் சக்தி (NPP) நாடாளுமன்ற உறுப்பினர்களான கருணநாதன் இளங்குமரன், எஸ். ஸ்ரீபவானந்தராஜா மற்றும் ராஜீவன் ஜெயச்சந்திரமூர்த்தி ஆகியோரும் கலந்துகொண்டனர்.",
+    "திங்கட்கிழமை யாழ்ப்பாணக் கோட்டையில் நடைபெற்ற விழா."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-28T20:44:44.331353+00:00"
+  },
+  {
+   "id": "0dc8d6d7222f",
+   "type": "auto",
+   "title": "தோனி முதல் ஸ்டோக்ஸ் வரை: 2026-ல் ஓய்வை அறிவித்த 6 முக்கிய கிரிக்கெட் வீரர்கள்",
+   "summary": "2026 ஆம் ஆண்டு தோனி முதல் உஸ்மான் கவாஜா வரை பல முன்னணி கிரிக்கெட் வீரர்கள் ஓய்வறிவிப்பை வெளியிட்டுள்ளனர். இந்த ஆண்டு ஓய்வை அறிவித்த முக்கிய 6 வீரர்களை இங்கேப் பார்க்கலாம்.",
+   "link": "https://www.bbc.com/tamil/articles/cj3vvp0zq7pzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC தமிழ்",
+   "source_domain": "bbc.com",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2924/live/a08a7750-02b2-11f2-8f7a-674c63c71558.jpg",
+   "lang": "ta",
+   "category": "sports",
+   "tags": [
+    "sports",
+    "world"
+   ],
+   "published": "2026-12-28T16:14:44+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 7075
+  },
+  {
+   "id": "9d41fdd88c3e",
+   "type": "auto",
+   "title": "Sri Lanka’s exports to India surpass US$ 1 billion",
+   "summary": "Sri Lanka’s merchandise exports to India surpassed US$ 1 billion during the first 11 months of 2026, recording a Continue Reading The post Sri Lanka’s exports to India surpass US$ 1 billion appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/28/sri-lankas-exports-to-india-surpass-us-1-billion/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000028147.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka",
+    "world"
+   ],
+   "published": "2026-12-28T15:55:58+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 1180,
+   "ai_title": "இந்தியாவிற்கு இலங்கையின் ஏற்றுமதி US$ 1 பில்லியனைத் தாண்டியது",
+   "title_ta": "இந்தியாவிற்கு இலங்கையின் ஏற்றுமதி US$ 1 பில்லியனைத் தாண்டியது",
+   "ai_summary": "இலங்கை ஏற்றுமதி மேம்பாட்டுக் குழுவின் (EDB) தகவல்களின்படி, 2026 ஆம் ஆண்டின் முதல் 11 மாதங்களில் இந்தியாவுக்கு இலங்கையின் சரக்குப் பொருள் ஏற்றுமதி US$ 1 பில்லியன் தொகையைத் தாண்டி, ஆண்டுக்கு ஆண்டு 12.48% வளர்ச்சியைக் காட்டியது.",
+   "ai_body": [
+    "இலங்கை ஏற்றுமதி மேம்பாட்டுக் குழுவின் (EDB) தகவல்களின்படி, 2026 ஆம் ஆண்டின் முதல் 11 மாதங்களில் இந்தியாவுக்கு இலங்கையின் சரக்குப் பொருள் ஏற்றுமதி US$ 1 பில்லியன் தொகையைத் தாண்டி, ஆண்டுக்கு ஆண்டு 12.48% வளர்ச்சியைக் காட்டியது. 2025 ஆம் ஆண்டின் இதே காலகட்டத்தில் US$ 955.32 மில்லியன் இருந்த ஏற்றுமதி வருமானம், 2026 ஆம் ஆண்டின் ஜனவரி-நவம்பர் காலகட்டத்தில் US$ 1,074.52 மில்லியனாக அதிகரித்துள்ளது.",
+    "அமெரிக்காவுக்கு அடுத்தபடியாக இலங்கையின் இரண்டாவது பெரிய ஏற்றுமதி இலக்கு நாடாக இந்தியா தனது இடத்தை தக்கவைத்துக் கொண்டுள்ளது. பின்வருவன உட்பட பல முக்கியப் பொருள் வகைகளின் ஏற்றுமதி அதிகரிப்பால் இந்த வளர்ச்சிக்கு ஆதரவு கிடைத்தது: – மின்சார மற்றும் மின்னணுப் பொருட்கள் – – 65."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-28T20:45:11.952736+00:00"
+  },
+  {
+   "id": "ba125d7a938d",
+   "type": "auto",
+   "title": "Seven elephants, two people killed in one week across Sri Lanka",
+   "summary": "Seven elephant deaths and two human deaths were recorded across Sri Lanka between December 14 and December 20, 2026, Continue Reading The post Seven elephants, two people killed in one week across Sri Lanka appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/28/seven-elephants-two-people-killed-in-one-week-across-sri-lanka/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/humanelephant-692707.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-28T15:35:54+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 786
+  },
+  {
+   "id": "05c5b04e9ee7",
+   "type": "auto",
+   "title": "அன்றாட நிர்வாகப் பணிகளை வேறொருவர் செய்வதற்காக மாதம் ரூ.30,000 செலுத்தும் பெண் - இந்த நிறுவனங்கள் என்ன செய்கின்றன?",
+   "summary": "யார்க்ஷையரின் வேக்ஃபீல்டைச் சேர்ந்த இரண்டு பெண்களால் 2025ஆம் ஆண்டு தொடங்கப்பட்ட இந்த நிறுவனம், ஒருவரது அன்றாட நிர்வாகப் பணிகள் அனைத்தையும் பணம் பெற்றுக்கொண்டு செய்து தருகிறது. இத்தகைய நிறுவனங்கள் 'லைஃப் பர்சனல் அசிஸ்டென்ட்ஸ்' (Life Personal Assistants) என அழைக்கப்படுகின்றன. சமீபத்திய ஆண்டுகளில்…",
+   "link": "https://www.bbc.com/tamil/articles/cv2d95klep0xo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC தமிழ்",
+   "source_domain": "bbc.com",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a20/live/8564bf40-e7c2-11f1-a094-5fdc692f3e33.jpg",
+   "lang": "ta",
+   "category": "world",
+   "tags": [
+    "world"
+   ],
+   "published": "2026-12-28T15:24:53+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 7006
+  },
+  {
+   "id": "6295998d6830",
+   "type": "auto",
+   "title": "Cabin crew industrial action: SriLankan Airlines issues clarification",
+   "summary": "SriLankan Airlines has denied claims of flight disruptions made by the Flight Attendants’ Union (FAU), stating that all flights are Continue Reading The post Cabin crew industrial action: SriLankan Airlines issues clarification appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/28/cabin-crew-industrial-action-srilankan-airlines-issues-clarification/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/11/SriLankan-Airlines-1.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-28T15:23:51+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 372
+  },
+  {
+   "id": "170a36bc1c9e",
+   "type": "auto",
+   "title": "Former Bangladesh cricket captain Mashrafe Mortaza arrested",
+   "summary": "Former Bangladesh cricket captain and former Member of Parliament Mashrafe Bin Mortaza was arrested in Dhaka on Monday, according to Continue Reading The post Former Bangladesh cricket captain Mashrafe Mortaza arrested appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/28/former-bangladesh-cricket-captain-mashrafe-mortaza-arrested/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261228_231658_Editor-Lite.jpg",
+   "lang": "en",
+   "category": "sports",
+   "tags": [
+    "sports",
+    "srilanka"
+   ],
+   "published": "2026-12-28T15:17:23+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 1193
+  },
+  {
+   "id": "904c18da854c",
+   "type": "auto",
+   "title": "Mobile phone footage emerges of Kalawana police shooting",
+   "summary": "Mobile phone footage recorded by a police constable has emerged following the shooting incident involving a police sergeant at the Continue Reading The post Mobile phone footage emerges of Kalawana police shooting appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/28/mobile-phone-footage-emerges-of-kalawana-police-shooting/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/IMG-20261228-WA0024.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-28T15:05:53+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 661
+  },
+  {
+   "id": "794d7388b4fd",
+   "type": "auto",
+   "title": "Cuba warns of forceful response following US military strikes",
+   "summary": "Cuba has warned that it will respond forcefully to any further US military aggression following airstrikes on military facilities in Continue Reading The post Cuba warns of forceful response following US military strikes appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/28/cuba-warns-of-forceful-response-following-us-military-strikes/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000028130.jpg",
+   "lang": "en",
+   "category": "world",
+   "tags": [
+    "world",
+    "srilanka"
+   ],
+   "published": "2026-12-28T14:47:37+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 1437
+  },
+  {
+   "id": "c64b36cf1b2b",
+   "type": "auto",
+   "title": "Health Ministry issues appointments to 69 new dental surgeons",
+   "summary": "The Ministry of Health has appointed 69 new dental surgeons to strengthen dental health services across Sri Lanka’s hospital system. Continue Reading The post Health Ministry issues appointments to 69 new dental surgeons appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/28/health-ministry-issues-appointments-to-69-new-dental-surgeons/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/986132709_2452105802195587_2968702183551519640_n.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-28T14:11:05+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 1185
+  },
+  {
+   "id": "2c5dcfcaf089",
+   "type": "auto",
+   "title": "நீதிபதி ஜி.ஆர். சுவாமிநாதனை பதவி நீக்கக் கோரும் நோட்டீஸ்: திமுகவின் குற்றச்சாட்டுகள் என்ன? நடைமுறை என்ன?",
+   "summary": "நீதிபதி ஜி.ஆர்.சுவாமிநாதனை பதவி நீக்கக் கோரும் நோட்டீஸ் மீது நடவடிக்கை எடுக்கக் கோரி மக்களவைத் தலைவரை திமுக உறுப்பினர்கள் சந்தித்துள்ளனர்.",
+   "link": "https://www.bbc.com/tamil/articles/c68xxqned7jqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC தமிழ்",
+   "source_domain": "bbc.com",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7bdd/live/7c1655e0-02c8-11f2-b462-6bbda1ac84cb.jpg",
+   "lang": "ta",
+   "category": "world",
+   "tags": [
+    "world"
+   ],
+   "published": "2026-12-28T14:10:28+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 6128
+  },
+  {
+   "id": "5e5586e8155b",
+   "type": "auto",
+   "title": "Govt to establish disability inclusion units across all state institutions",
+   "summary": "A discussion on the effective and productive utilisation of funds allocated in the 2027 Budget for persons with disabilities was Continue Reading The post Govt to establish disability inclusion units across all state institutions appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/28/govt-to-establish-disability-inclusion-units-across-all-state-institutions/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000028108.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-28T13:57:24+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 1648
+  },
+  {
+   "id": "e727eea1cd38",
+   "type": "auto",
+   "title": "Sri Lanka’s Export Earnings surpass US$ 17 Billion during January–November 2026, Recording 7.81% Growth",
+   "summary": "Sri Lanka’s total exports, comprising both merchandise and services, reached US$ 17 billion during January–November 2026, recording a year-on-year growth of 7.81% compared with US$ 15.77 billion in the corresponding period of 2025. This represents a strong performance by the country’s export…",
+   "link": "http://island.lk/sri-lankas-export-earnings-surpass-us-17-billion-during-january-november-2026-recording-7-81-growth/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/12/Screenshot_20261228_190634_M365-Copilot.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-28T13:46:42+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "e60f3010c2a5",
+   "type": "auto",
+   "title": "Navy, Coast Guard help evacuate residents amid flooding in Valaichchenai",
+   "summary": "The Sri Lanka Navy and the Sri Lanka Coast Guard helped safely transfer residents affected by flooding in the Kiran Continue Reading The post Navy, Coast Guard help evacuate residents amid flooding in Valaichchenai appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/28/navy-coast-guard-help-evacuate-residents-amid-flooding-in-valaichchenai/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/982313500_1729954995200610_4549731124949187774_n.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-28T13:44:22+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 603
+  },
+  {
+   "id": "36159c2a84e0",
+   "type": "auto",
+   "title": "JVP condemns US military attack on Cuba",
+   "summary": "The Janatha Vimukthi Peramuna (JVP) has condemned the US military attack on Cuba, expressing solidarity with the Cuban government and Continue Reading The post JVP condemns US military attack on Cuba appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/28/jvp-condemns-us-military-attack-on-cuba/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/IMG_5309.jpeg",
+   "lang": "en",
+   "category": "world",
+   "tags": [
+    "world",
+    "srilanka"
+   ],
+   "published": "2026-12-28T13:09:55+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 1001
+  },
+  {
+   "id": "35fbed84065c",
+   "type": "auto",
+   "title": "100 ஆண்டுகளுக்கும் மேலாக அமெரிக்கா - கியூபா இடையே பகை நீடிப்பது ஏன்? அதன் ஆரம்பப்புள்ளி என்ன?",
+   "summary": "வெனிசுவேலாவைத் தொடர்ந்து, தற்போது அமெரிக்க அதிபர் டொனால்ட் டிரம்பின் கவனம் கியூபா மீது திரும்பியுள்ளது. ஒப்பந்தம் செய்துகொள்ள வேண்டும், இல்லையெனில் விளைவுகளைச் சந்திக்க நேரிடும் என்று கியூபாவுக்கு அவர் எச்சரிக்கை விடுத்துள்ளார்.",
+   "link": "https://www.bbc.com/tamil/articles/cqvggexdrk0jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC தமிழ்",
+   "source_domain": "bbc.com",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9cc3/live/59cceb30-02b3-11f2-b462-6bbda1ac84cb.jpg",
+   "lang": "ta",
+   "category": "world",
+   "tags": [
+    "world"
+   ],
+   "published": "2026-12-28T12:54:43+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "64f04cd9b808",
+   "type": "auto",
+   "title": "Apparel exports fall 4.63% and tea drops 5.95% in Jan-Nov 2026",
+   "summary": "Sri Lanka’s earnings from apparel and textile exports declined by 4.63%, while tea export earnings fell by 5.95% during the Continue Reading The post Apparel exports fall 4.63% and tea drops 5.95% in Jan-Nov 2026 appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/28/apparel-exports-fall-4-63-and-tea-drops-5-95-in-jan-nov-2026/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Images-2026-12-28T181718.046.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-28T12:47:43+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 831
+  },
+  {
+   "id": "ba19e753fa19",
+   "type": "auto",
+   "title": "Cabin crew TU action : Govt gives update on SriLankan Airlines operations",
+   "summary": "Deputy Minister of Ports and Civil Aviation Janitha Ruwan Kodithuwakku says SriLankan Airlines continues to operate without disruption despite industrial Continue Reading The post Cabin crew TU action : Govt gives update on SriLankan Airlines operations appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/28/cabin-crew-tu-action-govt-gives-update-on-srilankan-airlines-operations/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261228_204202_Editor-Lite.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-28T12:44:37+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 825
+  },
+  {
+   "id": "ad9888b511ad",
+   "type": "auto",
+   "title": "Frontline Socialist Party condemns US attack on Cuba",
+   "summary": "Sri Lanka’s Frontline Socialist Party (FSP) has condemned what it described as a US military attack on Cuba, calling on Continue Reading The post Frontline Socialist Party condemns US attack on Cuba appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/28/frontline-socialist-party-condemns-us-attack-on-cuba/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/03/Frontline-Socialist-Party-FSP.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka",
+    "world"
+   ],
+   "published": "2026-12-28T12:44:24+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 825
+  },
+  {
+   "id": "fbe5a970d1b3",
+   "type": "auto",
+   "title": "President appoints 10 new President’s Counsel",
+   "summary": "President Anura Kumara Dissanayake has appointed 10 attorneys-at-law as President’s Counsel, according to the President’s Media Division (PMD). The Letters Continue Reading The post President appoints 10 new President’s Counsel appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/28/president-appoints-10-new-presidents-counsel/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000028072.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-28T12:38:26+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 821
+  },
+  {
+   "id": "e6fc7bcab825",
+   "type": "auto",
+   "title": "Gas shortage: Litro Chairman provides fresh update on supplies",
+   "summary": "A ship carrying LP gas arrived in Sri Lanka today (28), with 250,000 gas cylinders scheduled to be distributed between Continue Reading The post Gas shortage: Litro Chairman provides fresh update on supplies appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/28/gas-shortage-litro-chairman-provides-fresh-update-on-supplies/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Zafran-News-2.jpeg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-28T12:36:11+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 497
+  },
+  {
+   "id": "3f977fe773e6",
+   "type": "auto",
+   "title": "Sajith questions missing 1,050 MT of promised gas, warns of worsening shortage",
+   "summary": "Opposition Leader Sajith Premadasa has accused the Litro Gas Chairman of misleading the public over gas supplies, claiming that a Continue Reading The post Sajith questions missing 1,050 MT of promised gas, warns of worsening shortage appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/28/sajith-questions-missing-1050-mt-of-promised-gas-warns-of-worsening-shortage/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261228_202906_Instagram.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-28T12:30:05+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 1222
+  },
+  {
+   "id": "d018ecb9643b",
+   "type": "auto",
+   "title": "Heavy showers over 100 mm expected tomorrow across Sri Lanka",
+   "summary": "A slight increase in rainfall across Sri Lanka is expected over the next few days, according to the Department of Continue Reading The post Heavy showers over 100 mm expected tomorrow across Sri Lanka appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/28/heavy-showers-over-100-mm-expected-tomorrow-across-sri-lanka/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/10/Rain-2.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-28T12:15:45+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 1259
+  },
+  {
+   "id": "03ec79cba78e",
+   "type": "auto",
+   "title": "Sri Lanka raises concerns over US military action on Cuban soil",
+   "summary": "Sri Lanka has expressed deep concern over the reported US military action within Cuban territory, strongly objecting to the use Continue Reading The post Sri Lanka raises concerns over US military action on Cuban soil appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/28/sri-lanka-raises-concerns-over-us-military-action-on-cuban-soil/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/images-40.jpeg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka",
+    "world"
+   ],
+   "published": "2026-12-28T12:09:08+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 646
+  },
+  {
+   "id": "9f8334f4e994",
+   "type": "auto",
+   "title": "Lorry accident disrupts traffic on Southern Expressway",
+   "summary": "An accident occurred this afternoon (Dec.28) when a lorry overturned near the Alamodera bridge at kilometre 23.06 on the Galanigama-Dodangoda Continue Reading The post Lorry accident disrupts traffic on Southern Expressway appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/28/lorry-accident-disrupts-traffic-on-southern-expressway/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot-2026-12-28-171611.png",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-28T11:52:39+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 966
+  },
+  {
+   "id": "f472f8ce0df8",
+   "type": "auto",
+   "title": "தேர்தலுக்கு முன் அறிவிக்கப்பட்ட மகளிருக்கான நேரடி பணப் பரிமாற்றத் திட்டங்கள் நிறைவேற்றப்பட்டனவா? தமிழ்நாட்டில் என்ன நிலை?",
+   "summary": "இந்தியாவில் சட்டப்பேரவைத் தேர்தல்களை முன்னிட்டு பெண்களுக்கு நேரடிப் பண உதவி வழங்கும் வாக்குறுதிகள் அதிகரித்து வருகின்றன. 2027ஆம் ஆண்டில் உத்தரப் பிரதேசம் உள்ளிட்ட தேர்தலைச் சந்திக்கவுள்ள மாநிலங்களிலும் இதுபோன்ற அறிவிப்புகள் வெளியாகியுள்ளன.",
+   "link": "https://www.bbc.com/tamil/articles/cqevvyr4vpdzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC தமிழ்",
+   "source_domain": "bbc.com",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3f0f/live/feaeb900-fee7-11f1-857b-116d6e26972c.jpg",
+   "lang": "ta",
+   "category": "world",
+   "tags": [
+    "world"
+   ],
+   "published": "2026-12-28T11:38:44+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 8000
+  },
+  {
+   "id": "42888e6f445d",
+   "type": "auto",
+   "title": "Bakery Owners’ Association warns of possible price hikes",
+   "summary": "The All-Ceylon Bakery Owners’ Association has warned that rising prices of eggs, sugar, margarine and other essential ingredients could lead Continue Reading The post Bakery Owners’ Association warns of possible price hikes appeared first on Newswire .",
+   "link": "https://www.newswire.lk/2026/12/28/bakery-owners-association-warns-of-possible-price-hikes/",
+   "source": "Newswire",
+   "source_domain": "newswire.lk",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/images-2026-12-28T162737.059.jpg",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-28T10:59:20+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 2325
+  },
+  {
+   "id": "af0c836bac65",
+   "type": "auto",
+   "title": "அறிவியல் புனைவில் காதலைப் பேசும் 'இரண்டு வானம்' எப்படி இருக்கிறது? - ஊடக விமர்சனம்",
+   "summary": "இயக்குநர் ராம் குமாரின் இயக்கத்தில் விஷ்ணு விஷால், மமிதா பைஜு நடிப்பில் வெளியாகியுள்ள இரண்டு வானம் திரைப்படம், அறிவியல் புனைக்கதைக்கான அம்சத்தைப் பின்னணியாகக் கொண்டிருந்தாலும், அதன் மையக்கருத்தாக மனித உறவுகளும் அன்பும் கருணையும் கூறப்பட்டுள்ளன.",
+   "link": "https://www.bbc.com/tamil/articles/c5j991pjgx4yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC தமிழ்",
+   "source_domain": "bbc.com",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b548/live/57d302e0-02a6-11f2-857b-116d6e26972c.png",
+   "lang": "ta",
+   "category": "world",
+   "tags": [
+    "world"
+   ],
+   "published": "2026-12-28T10:25:32+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 7114
+  },
+  {
+   "id": "d18d541bb022",
+   "type": "auto",
+   "title": "Japan executes two death-row inmates",
+   "summary": "Japan has executed two death-row prisoners, including a man who killed 19 people in a 2016 stabbing rampage at a care home for people with disabilities. Satoshi Uematsu was hanged along with another prisoner on Monday in the second round of executions under Prime Minister Sanae Takaichi’s…",
+   "link": "http://island.lk/japan-executes-two-death-row-inmates/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/12/2016-07-26T120000Z_653325680_S1AETRWSMAAA_RTRMADP_3_JAPAN-ATTACK-1798425101.webp",
+   "lang": "en",
+   "category": "srilanka",
+   "tags": [
+    "srilanka"
+   ],
+   "published": "2026-12-28T09:36:58+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 5495
+  },
+  {
+   "id": "35f18c7b1f0a",
+   "type": "auto",
+   "title": "Sheikh Hasina says ‘not allowed’ to enter Bangladesh",
+   "summary": "Ousted and exiled Prime Minister Sheikh Hasina says she was not allowed to enter Bangladesh from India, and that she will “try again next month”. Hasina, 79, faces a death sentence for the killing of an estimated 1,400 people during a student-led mass uprising in 2024 that toppled her 15-year rule…",
+   "link": "http://island.lk/sheikh-hasina-says-not-allowed-to-enter-bangladesh/",
+   "source": "The Island",
+   "source_domain": "island.lk",
+   "image": "http://island.lk/wp-content/uploads/2026/12/2026-12-28T055408Z_834392359_RC2TGPA5XNA4_RTRMADP_3_BANGLADESH-POLITICS-HASINA-1798439091.webp",
+   "lang": "en",
+   "category": "world",
+   "tags": [
+    "world",
+    "srilanka"
+   ],
+   "published": "2026-12-28T09:30:29+00:00",
+   "fetched": "2026-12-28T20:40:20.251990+00:00",
+   "page_chars": 5514
+  },
   {
    "id": "2277a8c582c9",
    "type": "auto",
@@ -35,7 +805,8 @@
     "jaffna"
    ],
    "published": "2026-12-28T09:26:00+00:00",
-   "fetched": "2026-12-28T09:31:21.249089+00:00"
+   "fetched": "2026-12-28T09:31:21.249089+00:00",
+   "page_fails": 1
   },
   {
    "id": "bfa7c64d9346",
@@ -72,7 +843,7 @@
    ],
    "published": "2026-12-28T09:20:54+00:00",
    "fetched": "2026-12-28T09:31:21.249089+00:00",
-   "page_chars": 5207
+   "page_chars": 8000
   },
   {
    "id": "735838910395",
@@ -90,7 +861,7 @@
    ],
    "published": "2026-12-28T09:19:56+00:00",
    "fetched": "2026-12-28T09:31:21.249089+00:00",
-   "page_chars": 1811
+   "page_chars": 1790
   },
   {
    "id": "1287a76cbf83",
@@ -109,7 +880,8 @@
    ],
    "published": "2026-12-28T09:16:52+00:00",
    "fetched": "2026-12-28T09:31:21.249089+00:00",
-   "page_chars": 5944
+   "page_chars": 5944,
+   "page_fails": 1
   },
   {
    "id": "db3c43781933",
@@ -162,7 +934,8 @@
     "srilanka"
    ],
    "published": "2026-12-28T09:12:00+00:00",
-   "fetched": "2026-12-28T09:31:21.249089+00:00"
+   "fetched": "2026-12-28T09:31:21.249089+00:00",
+   "page_fails": 1
   },
   {
    "id": "ca46c0c241cb",
@@ -257,7 +1030,8 @@
    ],
    "published": "2026-12-28T09:03:48+00:00",
    "fetched": "2026-12-28T09:31:21.249089+00:00",
-   "page_chars": 3259
+   "page_chars": 3259,
+   "page_fails": 1
   },
   {
    "id": "ec482ea997c9",
@@ -275,7 +1049,8 @@
    ],
    "published": "2026-12-28T08:59:35+00:00",
    "fetched": "2026-12-28T09:31:21.249089+00:00",
-   "page_chars": 4000
+   "page_chars": 4000,
+   "page_fails": 1
   },
   {
    "id": "90a6656618d0",
@@ -293,7 +1068,17 @@
    ],
    "published": "2026-12-28T08:59:16+00:00",
    "fetched": "2026-12-28T09:31:21.249089+00:00",
-   "page_chars": 4072
+   "page_chars": 4072,
+   "ai_title": "வாவுனியா தமிழர்கள் பொங்கு தமிழ் 2027 ஐ ஒழுங்குபடுத்த இயக்கம் ஒன்றை உருவாக்குகின்றனர்",
+   "title_ta": "வாவுனியா தமிழர்கள் பொங்கு தமிழ் 2027 ஐ ஒழுங்குபடுத்த இயக்கம் ஒன்றை உருவாக்குகின்றனர்",
+   "ai_summary": "டிசம்பர் 27 அன்று வவுனியாவில் நடைபெற்ற கூட்டத்தில் கலந்துகொண்டவர்கள்.",
+   "ai_body": [
+    "டிசம்பர் 27 அன்று வவுனியாவில் நடைபெற்ற கூட்டத்தில் கலந்துகொண்டவர்கள். புகைப்படம்: தமிழ் கார்டியன் வவுனியாவில் உள்ள தமிழர்கள், 2027 ஆம் ஆண்டில் வடகிழக்கு முழுவதும் திட்டமிடப்பட்டுள்ள பொங்கு தமிழ் நிகழ்வுகளை ஒழுங்கமைக்க உதவுவதற்காக பொங்கு தமிழ் மக்கள் எழுச்சி இயக்கத்தின் மாவட்டக் கிளையொன்றை உருவாக்கியுள்ளனர்.",
+    "முன்னாள் போராளிகளின் நலன்புரிச் சங்கமான (போராளிகள் நலன்புரிச் சங்கம்) ஏற்பாட்டில் கடந்த டிசம்பர் 27 ஆம் திகதி ஞாயிற்றுக்கிழமை நடைபெற்ற கூட்டத்தில் இந்த கிளை நிறுவப்பட்டது. சமூக அமைப்புக்களின் பிரதிநிதிகள், சமூக ஆர்வலர்கள் மற்றும் அரசியல் பிரதிநிதிகள் கலந்துகொண்டனர்.",
+    "டிசம்பர் 27 அன்று வவுனியாவில் நடைபெற்ற பொங்கு தமிழ் கூட்டம்."
+   ],
+   "ai_model": "mymemory",
+   "ai_at": "2026-12-28T20:44:47.573384+00:00"
   },
   {
    "id": "42c34a2eeb0c",
@@ -311,7 +1096,8 @@
     "world"
    ],
    "published": "2026-12-28T08:58:00+00:00",
-   "fetched": "2026-12-28T09:31:21.249089+00:00"
+   "fetched": "2026-12-28T09:31:21.249089+00:00",
+   "page_fails": 1
   },
   {
    "id": "49fed15b68c5",
@@ -328,7 +1114,8 @@
     "srilanka"
    ],
    "published": "2026-12-28T08:58:00+00:00",
-   "fetched": "2026-12-28T09:31:21.249089+00:00"
+   "fetched": "2026-12-28T09:31:21.249089+00:00",
+   "page_fails": 1
   },
   {
    "id": "8e79a9d6f1e0",
@@ -345,7 +1132,8 @@
     "srilanka"
    ],
    "published": "2026-12-28T08:56:00+00:00",
-   "fetched": "2026-12-28T09:31:21.249089+00:00"
+   "fetched": "2026-12-28T09:31:21.249089+00:00",
+   "page_fails": 1
   },
   {
    "id": "623488809871",
@@ -363,13 +1151,14 @@
     "world"
    ],
    "published": "2026-12-28T08:47:00+00:00",
-   "fetched": "2026-12-28T09:31:21.249089+00:00"
+   "fetched": "2026-12-28T09:31:21.249089+00:00",
+   "page_fails": 1
   },
   {
    "id": "75a13e115717",
    "type": "auto",
    "title": "கியூபா மீது அமெரிக்கா ராணுவத் தாக்குதல் நடத்தியதாக டிரம்ப் அறிவிப்பு",
-   "summary": "",
+   "summary": "கியூபா மீது அமெரிக்கா ராணுவத் தாக்குதல் நடத்தியதாக டிரம்ப் அறிவிப்பு",
    "link": "https://www.bbc.com/tamil/articles/cmq55gpdxlg7o?at_medium=RSS&at_campaign=rss",
    "source": "BBC தமிழ்",
    "source_domain": "bbc.com",
@@ -381,7 +1170,7 @@
    ],
    "published": "2026-12-28T08:46:34+00:00",
    "fetched": "2026-12-28T09:31:21.249089+00:00",
-   "page_chars": 3455
+   "page_chars": 8000
   },
   {
    "id": "cdecb59d7409",
@@ -398,7 +1187,8 @@
     "jaffna"
    ],
    "published": "2026-12-28T08:44:00+00:00",
-   "fetched": "2026-12-28T09:31:21.249089+00:00"
+   "fetched": "2026-12-28T09:31:21.249089+00:00",
+   "page_fails": 1
   },
   {
    "id": "512b33fbf21b",
@@ -416,7 +1206,8 @@
    ],
    "published": "2026-12-28T08:42:41+00:00",
    "fetched": "2026-12-28T09:31:21.249089+00:00",
-   "page_chars": 1897
+   "page_chars": 1897,
+   "page_fails": 1
   },
   {
    "id": "1f13c1dd16d2",
@@ -434,7 +1225,8 @@
     "world"
    ],
    "published": "2026-12-28T08:42:00+00:00",
-   "fetched": "2026-12-28T09:31:21.249089+00:00"
+   "fetched": "2026-12-28T09:31:21.249089+00:00",
+   "page_fails": 1
   },
   {
    "id": "56b9a743ce82",
@@ -8001,865 +8793,6 @@
    ],
    "ai_model": "mymemory",
    "ai_at": "2026-12-24T21:12:28.851934+00:00"
-  },
-  {
-   "id": "b17c35944ecc",
-   "type": "auto",
-   "title": "France enacts law ending marital obligation to have sex",
-   "summary": "France has enacted a new law explicitly stating that married couples are under no legal obligation to have sexual relations, Continue Reading The post France enacts law ending marital obligation to have sex appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/12/24/france-enacts-law-ending-marital-obligation-to-have-sex/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261224_182209_ChatGPT.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-12-24T12:52:36+00:00",
-   "fetched": "2026-12-24T15:53:36.702823+00:00",
-   "page_chars": 1280,
-   "ai_title": "திருமண உறவில் உடலுறவு கொள்ள வேண்டிய கடமையை முடிவுக்குக் கொண்டுவரும் சட்டத்தை பிரான்ஸ் இயற்றுகிறது",
-   "title_ta": "திருமண உறவில் உடலுறவு கொள்ள வேண்டிய கடமையை முடிவுக்குக் கொண்டுவரும் சட்டத்தை பிரான்ஸ் இயற்றுகிறது",
-   "ai_summary": "திருமணமான தம்பதிகள் உடலுறவு கொள்ள சட்டப்பூர்வமாக எந்தக் கடமைக்கும் உட்பட்டவர்கள் அல்ல என்று வெளிப்படையாகக் கூறும் ஒரு புதிய சட்டத்தை பிரான்ஸ் இயற்றியுள்ளது.",
-   "ai_body": [
-    "திருமணமான தம்பதிகள் உடலுறவு கொள்ள சட்டப்பூர்வமாக எந்தக் கடமைக்கும் உட்பட்டவர்கள் அல்ல என்று வெளிப்படையாகக் கூறும் ஒரு புதிய சட்டத்தை பிரான்ஸ் இயற்றியுள்ளது. இது பாலியல் ஒப்புதலை வலுப்படுத்துவதையும் திருமணத்திற்குள் பாலியல் வன்முறையைத் தடுப்பதையும் நோக்கமாகக் கொண்ட ஒரு நடவடிக்கையாகும்.",
-    "டிசம்பர் 17 அன்று செனட்டில் இருந்து இறுதி பாராளுமன்ற ஒப்புதலைப் பெறுவதற்கு முன்பு, இந்தச் சட்டம் தேசிய சபையால் ஒருமனதாக அங்கீகரிக்கப்பட்டது. இந்தச் சீர்திருத்தம் பிரெஞ்சு சிவில் சட்டத்தின் பிரிவு 215-ஐத் திருத்துகிறது.",
-    "இந்தச் சட்டப்பிரிவு முன்பு தம்பதிகள் ஒன்றாக வாழ்க்கையைப் பகிர்ந்துகொள்ள வேண்டும் என்று கோரியது. இந்தச் சட்டப்பிரிவை சில நீதிமன்றங்கள் பாலியல் உறவில் ஈடுபடும் கடமையை விதிக்கிறது என்று வியாக்கியானம் செய்திருந்தன.",
-    "இந்தச் சட்டம் டிசம்பர் 23 அன்று பிரகடனப்படுத்தப்பட்டு, டிசம்பர் 24 அன்று பிரான்சின் அதிகாரப்பூர்வப் பத்திரிகையில் வெளியிடப்பட்டது."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-12-24T21:12:33.914149+00:00"
-  },
-  {
-   "id": "f2bcf84b0bdd",
-   "type": "auto",
-   "title": "Body of 41-year-old man found in well near Aluthgama–Mathugama Road",
-   "summary": "A body has been recovered from a well near a closed restaurant along a byroad off the Aluthgama–Mathugama Road, police Continue Reading The post Body of 41-year-old man found in well near Aluthgama–Mathugama Road appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/12/24/body-of-41-year-old-man-found-in-well-near-aluthgama-mathugama-road/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/D834FFF5-5FB9-4695-9A3B-5B5766AB1039-1.png",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-12-24T12:42:39+00:00",
-   "fetched": "2026-12-24T15:53:36.702823+00:00",
-   "page_chars": 713,
-   "ai_title": "அளுத்கம-மதுகம சாலைக்கு அருகிலுள்ள கிணற்றில் 41 வயதுடைய நபரின் உடல் கண்டெடுக்கப்பட்டது",
-   "title_ta": "அளுத்கம-மதுகம சாலைக்கு அருகிலுள்ள கிணற்றில் 41 வயதுடைய நபரின் உடல் கண்டெடுக்கப்பட்டது",
-   "ai_summary": "அலுத்கம-மதுகம சாலையிலிருந்து விலகிச் செல்லும் ஒரு பக்கச் சாலையில் மூடப்பட்டிருக்கும் ஒரு உணவகத்துக்கு அருகிலுள்ள கிணற்றிலிருந்து ஒரு உடல் மீட்கப்பட்டுள்ளது என்று பொலிஸார் தெரிவித்தனர்.",
-   "ai_body": [
-    "அலுத்கம-மதுகம சாலையிலிருந்து விலகிச் செல்லும் ஒரு பக்கச் சாலையில் மூடப்பட்டிருக்கும் ஒரு உணவகத்துக்கு அருகிலுள்ள கிணற்றிலிருந்து ஒரு உடல் மீட்கப்பட்டுள்ளது என்று பொலிஸார் தெரிவித்தனர். இறந்தவர் அலுத்கம, தர்கா டவுனின் சீலலதென்ன கட்டம் I பகுதியில் வசித்து வந்த 41 வயதான இரண்டு பிள்ளைகளின் தந்தை என அடையாளம் காணப்பட்டுள்ளதாக வெலிப்பென்ன பொலிஸார் தெரிவித்தனர்.",
-    "கிணற்றின் அருகே பூக்களைப் பறிக்கச் சென்ற ஒருவர் துர்நாற்றத்தை உணர்ந்து விசாரித்தபோது, கிணற்றினுள் அந்த உடல் இருப்பது கண்டுபிடிக்கப்பட்டது. பின்னர் அந்த நபர் வெலிப்பென்ன பொலிஸிற்குத் தகவல் தெரிவித்தார்.",
-    "மத்துகம நீதவான் சம்பவ இட ஆய்வை மேற்கொள்ளவுள்ள நிலையில், மரணத்திற்கான காரணத்தை கண்டறிந்து, சம்பவத்தை சுற்றியுள்ள கூடுதல் விவரங்களை உறுதி செய்வதற்காக பொலிஸ் விசாரணைகள் நடைபெற்று வருகின்றன."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-12-24T21:12:38.089265+00:00"
-  },
-  {
-   "id": "1ee4a2af4c9b",
-   "type": "auto",
-   "title": "கொளத்தூரில் வீடுகளை இடிப்பதற்கு உச்ச நீதிமன்றம் தடை - வழக்கு தொடர்ந்த நபர் கூறுவது என்ன?",
-   "summary": "சென்னை கொளத்தூர் பாரத் ராஜீவ்காந்தி நகரில் உள்ள வீடுகளை இடிப்பதற்கு உச்ச நீதிமன்றம் வியாழக்கிழமையன்று (டிசம்பர் 24) இடைக்காலத் தடை விதித்துள்ளது.",
-   "link": "https://www.bbc.com/tamil/articles/c9144lgplpj4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC தமிழ்",
-   "source_domain": "bbc.com",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5b6a/live/c27b5230-fe1b-11f1-857b-116d6e26972c.jpg",
-   "lang": "ta",
-   "category": "world",
-   "tags": [
-    "world"
-   ],
-   "published": "2026-12-24T12:34:37+00:00",
-   "fetched": "2026-12-24T15:53:36.702823+00:00",
-   "page_chars": 4779
-  },
-  {
-   "id": "be5517305380",
-   "type": "auto",
-   "title": "'No ambulance, no road' - Valvettithurai Tamils protest against neglect",
-   "summary": "Tamil residents protest and sign a petition at Valvettithurai junction on 24 December. Video: Tamil Guardian Tamil residents of Valvettithurai, Jaffna, held a satyagraha and signature campaign on Thursday 24 December, demanding a working ambulance for their hospital, repairs to their main road and…",
-   "link": "http://www.tamilguardian.com/content/no-ambulance-no-road-valvettithurai-tamils-protest-against-neglect",
-   "source": "Tamil Guardian",
-   "source_domain": "tamilguardian.com",
-   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/North-East/261224 Valvettithurai protest/261224 Valvettithurai protest (1).jpg",
-   "lang": "en",
-   "category": "jaffna",
-   "tags": [
-    "jaffna"
-   ],
-   "published": "2026-12-24T12:30:36+00:00",
-   "fetched": "2026-12-24T15:53:36.702823+00:00",
-   "page_chars": 5202,
-   "ai_title": "'ஆம்புலன்ஸ் இல்லை, சாலை இல்லை' - புறக்கணிக்கப்பட்டதற்கு எதிராக வல்வெட்டித்துறைக் தமிழர்கள் போராட்டம்",
-   "title_ta": "'ஆம்புலன்ஸ் இல்லை, சாலை இல்லை' - புறக்கணிக்கப்பட்டதற்கு எதிராக வல்வெட்டித்துறைக் தமிழர்கள் போராட்டம்",
-   "ai_summary": "தமிழ் குடியிருப்பாளர்கள் டிசம்பர் 24 அன்று வல்வெட்டித்துறைக் கூட்டுச் சந்தியில் ஆர்ப்பாட்டத்தில் ஈடுபட்டு மனுவில் கையெழுத்திட்டனர்.",
-   "ai_body": [
-    "தமிழ் குடியிருப்பாளர்கள் டிசம்பர் 24 அன்று வல்வெட்டித்துறைக் கூட்டுச் சந்தியில் ஆர்ப்பாட்டத்தில் ஈடுபட்டு மனுவில் கையெழுத்திட்டனர். வீடியோ: தமிழ் கார்டியன் யாழ்ப்பாணத்தின் வல்வெட்டித்துறையைச் சேர்ந்த தமிழ் மக்கள், தங்கள் மருத்துவமனைக்கு ஒரு இயங்கும் ஆம்புலன்ஸையும், தங்கள் பிரதான சாலையைச் சீரமைப்பதையும், தங்கள் பேருந்து சேவையை மீண்டும் வழங்குவதையும் கோரி டிசம்பர் 24 வியாழக்கிழமை ஒரு சத்தியாகிரகப் போராட்டத்தையும் கையெழுத்து இயக்கத்தையும் நடத்தினார்கள்.",
-    "வல்வெட்டித்துறைக் கூட்டுச்சந்தியில் இடம்பெற்ற ஆர்ப்பாட்டம் காலை முதல் நண்பகல் வரை நீடித்தது. இது வல்வைக்கான நீதிக்கான குரல் என்ற குழுவால், வல்வை ஒண்டிரியம், உள்ளூர் இளைஞர்கள் மற்றும் மருத்துவமனையின் நோயாளிகள் நலச் சங்கத்துடன் இணைந்து ஏற்பாடு செய்யப்பட்டது.",
-    "\"இங்குள்ள நோயாளிகள் பருத்தித்துறைக்குச் செல்ல வேண்டியிருந்தால், ஆம்புலன்ஸ் வசதி இல்லை, சாலை வசதியும் இல்லை\" என்று ஏற்பாட்டாளர்களில் ஒருவர் நிருபர்களிடம் தெரிவித்தார்."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-12-24T15:56:17.644388+00:00"
-  },
-  {
-   "id": "fa27ca864ec9",
-   "type": "auto",
-   "title": "பாலகிருஷ்ணாவின் மாஸ் காட்சிகள், பழைய கதை - 'தாதா' திரைப்படம் எப்படி இருக்கிறது?",
-   "summary": "பாலகிருஷ்ணா கதாநாயகனாக நடித்து, கோபிசந்த் மாலினேனி இயக்கியுள்ள 'தாதா' திரைப்படம் திரையரங்குகளில் வெளியாகியுள்ளது.",
-   "link": "https://www.bbc.com/tamil/articles/cm9ddl0z1jnxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC தமிழ்",
-   "source_domain": "bbc.com",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a68/live/45737830-ff83-11f1-83aa-1be806eb3ef7.jpg",
-   "lang": "ta",
-   "category": "world",
-   "tags": [
-    "world"
-   ],
-   "published": "2026-12-24T12:21:34+00:00",
-   "fetched": "2026-12-24T15:53:36.702823+00:00",
-   "page_chars": 4169
-  },
-  {
-   "id": "ae5c89fc4363",
-   "type": "auto",
-   "title": "சிங்கப்பூரில் சாலையில் தாறுமாறாகச் சென்ற பேருந்து - இந்திய ஓட்டுநரைச் சுட்டுக் கொன்ற காவல்துறை",
-   "summary": "சிங்கப்பூரில் போக்குவரத்து நெரிசலுக்கு இடையே பல வாகனங்கள் மீது மோதியபடி சென்ற தனியார் பேருந்தின் ஓட்டுநர், காவல்துறையினர் நடத்திய துப்பாக்கிச்சூட்டில் உயிரிழந்தார்.",
-   "link": "https://www.bbc.com/tamil/articles/cr7889z8l2yvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC தமிழ்",
-   "source_domain": "bbc.com",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a281/live/d1aacf00-ff43-11f1-8330-bdc32ca227b5.jpg",
-   "lang": "ta",
-   "category": "world",
-   "tags": [
-    "world"
-   ],
-   "published": "2026-12-24T11:37:45+00:00",
-   "fetched": "2026-12-24T15:53:36.702823+00:00",
-   "page_chars": 3400
-  },
-  {
-   "id": "0efda4eeb77f",
-   "type": "auto",
-   "title": "No talks with India on proposed land bridge – Government",
-   "summary": "The post No talks with India on proposed land bridge – Government appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/12/24/no-talks-with-india-on-proposed-land-bridge-government-2/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Visual-Stories-19.jpg",
-   "lang": "en",
-   "category": "world",
-   "tags": [
-    "world",
-    "srilanka"
-   ],
-   "published": "2026-12-24T11:32:45+00:00",
-   "fetched": "2026-12-24T15:53:36.702823+00:00",
-   "page_chars": 94
-  },
-  {
-   "id": "91aac1c2a916",
-   "type": "auto",
-   "title": "Property worth Rs. 45 million linked to ‘Badovita Asanka’ frozen",
-   "summary": "Authorities have taken steps to freeze property valued at approximately Rs. 45 million, suspected to have been acquired through drug Continue Reading The post Property worth Rs. 45 million linked to ‘Badovita Asanka’ frozen appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/12/24/property-worth-rs-45-million-linked-to-badovita-asanka-frozen/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/IMG_5195.jpeg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-12-24T11:24:20+00:00",
-   "fetched": "2026-12-24T15:53:36.702823+00:00",
-   "page_chars": 1048,
-   "ai_title": "'படோவிட்ட அசன்கா'வுடன் தொடர்புடைய ரூ. 45 மில்லியன் மதிப்புள்ள சொத்து முடக்கப்பட்டது",
-   "title_ta": "'படோவிட்ட அசன்கா'வுடன் தொடர்புடைய ரூ. 45 மில்லியன் மதிப்புள்ள சொத்து முடக்கப்பட்டது",
-   "ai_summary": "பெரிய போதைப்பொருள் கடத்தல்காரரான 'படோவிட்ட அசன்கா' என்பவரால் போதைப்பொருள் கடத்தல் மூலம் கையகப்படுத்தப்பட்டதாக சந்தேகிக்கப்படும் சுமார் ரூ.",
-   "ai_body": [
-    "பெரிய போதைப்பொருள் கடத்தல்காரரான 'படோவிட்ட அசன்கா' என்பவரால் போதைப்பொருள் கடத்தல் மூலம் கையகப்படுத்தப்பட்டதாக சந்தேகிக்கப்படும் சுமார் ரூ. 45 மில்லியன் மதிப்புள்ள சொத்தை 14 நாட்களுக்கு முடக்குவதற்கான நடவடிக்கைகளை அதிகாரிகள் எடுத்துள்ளனர்.",
-    "இந்த சொத்து கேஸ்பேவாவில் ஏழு பேர்ச் நிலத்தில் கட்டப்பட்ட நவீன இரண்டு மாடி வீடு ஆகும். சட்டவிரோத சொத்துக்கள் விசாரணைப் பிரிவினால் வெளியிடப்பட்ட இந்த உத்தரவு இன்று (டிசம்பர் 24) முதல் நடைமுறைக்கு வருகிறது.",
-    "இந்தச் சொத்து குற்றச் சொத்தாகும் என்று நம்புவதற்கு நியாயமான காரணங்களின் அடிப்படையில், மேலும் அதை விற்கப்படுவதைத் தடுப்பதற்காக, பணமோசடி தடுப்புச் சட்டத்தின் கீழ் இந்த நடவடிக்கை எடுக்கப்பட்டது. இந்த சொத்து 2018 ஆம் ஆண்டு ஏப்ரல் 9 ஆம் தேதி ரூ."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-12-24T21:12:42.189571+00:00"
-  },
-  {
-   "id": "2216bff36c60",
-   "type": "auto",
-   "title": "154 Sri Lankans receive air tickets for jobs in Israel",
-   "summary": "A total of 154 Sri Lankans selected for employment in Israel’s industrial and service sectors have been provided with air Continue Reading The post 154 Sri Lankans receive air tickets for jobs in Israel appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/12/24/154-sri-lankans-receive-air-tickets-for-jobs-in-israel/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/IMG_5191.jpeg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-12-24T11:16:43+00:00",
-   "fetched": "2026-12-24T15:53:36.702823+00:00",
-   "page_chars": 661,
-   "ai_title": "இஸ்ரேலில் வேலைவாய்ப்புக்காக 154 இலங்கையர்களுக்கு விமான டிக்கெட்டுகள் வழங்கப்பட்டன",
-   "title_ta": "இஸ்ரேலில் வேலைவாய்ப்புக்காக 154 இலங்கையர்களுக்கு விமான டிக்கெட்டுகள் வழங்கப்பட்டன",
-   "ai_summary": "இலங்கை மற்றும் இஸ்ரேல் அரசாங்கங்களுக்கிடையேயான ஒப்பந்தங்களின்படி செயல்படுத்தப்படும் இஸ்ரேல் வேலைவாய்ப்புத் திட்டத்தின் கீழ், இஸ்ரேலின் தொழிற்சாலை மற்றும் சேவைத் துறைகளில் வேலைவாய்ப்புக்காகத் தெரிவுசெய்யப்பட்ட மொத்தம் 154 இலங்கையர்களுக்கு விமான டிக்கெட்டுகள் வழங்கப்பட்டுள்ளன.",
-   "ai_body": [
-    "இலங்கை மற்றும் இஸ்ரேல் அரசாங்கங்களுக்கிடையேயான ஒப்பந்தங்களின்படி செயல்படுத்தப்படும் இஸ்ரேல் வேலைவாய்ப்புத் திட்டத்தின் கீழ், இஸ்ரேலின் தொழிற்சாலை மற்றும் சேவைத் துறைகளில் வேலைவாய்ப்புக்காகத் தெரிவுசெய்யப்பட்ட மொத்தம் 154 இலங்கையர்களுக்கு விமான டிக்கெட்டுகள் வழங்கப்பட்டுள்ளன. இந்த டிக்கெட்டுகள் சமீபத்தில் இலங்கை வெளிநாட்டு வேலைவாய்ப்பு பணியகம் (SLBFE) வளாகத்தில் வழங்கப்பட்டன.",
-    "154 தொழிலாளர்களில் 51 பேர் உற்பத்தித் துறைக்கும், 10 பேர் வர்த்தகம் மற்றும் சேவைத் துறைக்கும், 73 பேர் உணவகத் துறைக்கும், 20 பேர் ஹோட்டல் துறைக்கும் தெரிவு செய்யப்பட்டனர். சில தொழிலாளர்கள் டிசம்பர் 20 அன்று இஸ்ரேலுக்கு புறப்பட்டனர், மீதமுள்ள குழு இன்று (24) புறப்பட உள்ளது.",
-    "(நியூஸ்வைர்)"
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-12-24T21:12:45.903891+00:00"
-  },
-  {
-   "id": "228346b0d34e",
-   "type": "auto",
-   "title": "KIU University and the Republic of Maldives Mark a Historic Milestone in Bilateral Higher Education Cooperation Through Landmark MoU",
-   "summary": "KIU University welcomed a high-level official delegation from the Republic of Maldives on Thursday, 17 December 2026, for the formal Continue Reading The post KIU University and the Republic of Maldives Mark a Historic Milestone in Bilateral Higher Education Cooperation Through Landmark MoU…",
-   "link": "https://www.newswire.lk/business/kiu-university-and-the-republic-of-maldives-mark-a-historic-milestone-in-bilateral-higher-education-cooperation-through-landmark-mou/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-4.43.51-PM.jpeg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-12-24T11:14:45+00:00",
-   "fetched": "2026-12-24T15:53:36.702823+00:00",
-   "page_chars": 3059,
-   "ai_title": "KIU பல்கலைக்கழகமும் மாலத்தீவு குடியரசும் வரலாற்றுச் சிறப்புமிக்க புரிந்துணர்வு ஒப்பந்தத்தின் மூலம் இருதரப்பு உயர்கல்வி ஒத்துழைப்பில் ஒரு வரலாற்றுச் சிறப்புமிக்க மைல்கல்லைக் குறிக்கின்றன",
-   "title_ta": "KIU பல்கலைக்கழகமும் மாலத்தீவு குடியரசும் வரலாற்றுச் சிறப்புமிக்க புரிந்துணர்வு ஒப்பந்தத்தின் மூலம் இருதரப்பு உயர்கல்வி ஒத்துழைப்பில் ஒரு வரலாற்றுச் சிறப்புமிக்க மைல்கல்லைக் குறிக்கின்றன",
-   "ai_summary": "KIU பல்கலைக்கழகம், மாலத்தீவு குடியரசின் உயர்மட்ட அதிகாரப்பூர்வக் குழுவினரை 2026 ஆம் ஆண்டு டிசம்பர் மாதம் 17 ஆம் திகதி வியாழக்கிழமை வரவேற்றது.",
-   "ai_body": [
-    "KIU பல்கலைக்கழகம், மாலத்தீவு குடியரசின் உயர்மட்ட அதிகாரப்பூர்வக் குழுவினரை 2026 ஆம் ஆண்டு டிசம்பர் மாதம் 17 ஆம் திகதி வியாழக்கிழமை வரவேற்றது. KIU பல்கலைக்கழகத்திற்கும் மாலத்தீவு குடியரசின் கல்வி, உயர்கல்வி மற்றும் திறன் மேம்பாட்டு அமைச்சுக்கும் இடையிலான புரிந்துணர்வு ஒப்பந்தம் (MoU) அதிகாரப்பூர்வமாக கையெழுத்திடப்பட்டது.",
-    "இந்த வரலாற்றுச் சிறப்புமிக்க ஒப்பந்தம், உயர்கல்வியில் இருதரப்பு உறவுகளை வலுப்படுத்துவதிலும், அண்டை நாடுகளாகிய இவ்விரு நாடுகளுக்கு இடையேயான கல்வி ஒத்துழைப்பை மேம்படுத்துவதிலும் ஒரு குறிப்பிடத்தக்க மைல்கல்லைக் குறித்தது. மாலத்தீவு குடியரசின் கல்வி, உயர்கல்வி மற்றும் திறன் மேம்பாட்டு அமைச்சின் இணை அமைச்சரான மாண்புமிகு அகமது ஷபீஉ மாலத்தீவு பிரதிநிதிகள் குழுவில் இடம்பெற்றிருந்தார்."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-12-24T21:12:50.190771+00:00"
-  },
-  {
-   "id": "10bfe54e1a7b",
-   "type": "auto",
-   "title": "CAA conducts festive season raids at Welisara and Peliyagoda markets",
-   "summary": "The Consumer Affairs Authority (CAA) has conducted special raids and investigations at the Welisara Economic Centre and Peliyagoda Public Market Continue Reading The post CAA conducts festive season raids at Welisara and Peliyagoda markets appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/12/24/caa-conducts-festive-season-raids-at-welisara-and-peliyagoda-markets/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Zafran-News-3.jpeg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-12-24T11:06:01+00:00",
-   "fetched": "2026-12-24T15:53:36.702823+00:00",
-   "page_chars": 836,
-   "ai_title": "வேலசாரா மற்றும் பெலியகொட சந்தைகளில் பண்டிகை கால சோதனைகளை நுகர்வோர் விவகார அதிகாரசபை (CAA) நடத்துகிறது",
-   "title_ta": "வேலசாரா மற்றும் பெலியகொட சந்தைகளில் பண்டிகை கால சோதனைகளை நுகர்வோர் விவகார அதிகாரசபை (CAA) நடத்துகிறது",
-   "ai_summary": "பண்டிகை கால அமலாக்கத் திட்டத்தின் ஒரு பகுதியாக, நுகர்வோர் விவகார ஆணையம் (CAA) வெலிசரா பொருளாதார மையம் மற்றும் பெலியகொட பொதுச் சந்தை வளாகத்தில் சிறப்புத் திடீர் சோதனைகளையும் விசாரணைகளையும் நடத்தியுள்ளது.",
-   "ai_body": [
-    "பண்டிகை கால அமலாக்கத் திட்டத்தின் ஒரு பகுதியாக, நுகர்வோர் விவகார ஆணையம் (CAA) வெலிசரா பொருளாதார மையம் மற்றும் பெலியகொட பொதுச் சந்தை வளாகத்தில் சிறப்புத் திடீர் சோதனைகளையும் விசாரணைகளையும் நடத்தியுள்ளது. இந்தச் செயற்பாடுகள் இன்று (டிசம்பர் 24) நுகர்வோர் விவகார அதிகார சபையின் கம்பஹா மாவட்ட அலுவலகத்தின் அதிகாரிகளால், வர்த்தகர்களுக்கான விழிப்புணர்வுத் திட்டங்களுடன் இணைந்து மேற்கொள்ளப்பட்டன.",
-    "அதிகாரிகள் நிர்ணயிக்கப்பட்ட விலைகளுக்கு மேல் பொருட்களை விற்பது, விலைகளைக் காட்டத் தவறுவது, காலாவதியான பொருட்களை விற்பது மற்றும் சட்டப்பூர்வ லேபிளிங் தேவைகளுக்கு இணங்காதது ஆகியவற்றில் கவனம் செலுத்தினர். தற்போதுள்ள சட்டங்கள் மற்றும் விதிமுறைகளுக்கு ஏற்ப வணிகத்தை நடத்துவதன் முக்கியத்துவத்தைப் பற்றியும் வணிகர்களுக்கு அறிவுறுத்தப்பட்டது."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-12-24T21:12:53.993487+00:00"
-  },
-  {
-   "id": "8d65406df08c",
-   "type": "auto",
-   "title": "பூமிக்கு மிக அருகில் வந்த சூப்பர் மூன் - உலகின் பல்வேறு நாடுகளில் எடுக்கப்பட்ட 13 புகைப்படங்கள்",
-   "summary": "இந்த ஆண்டின் கடைசி மற்றும் மிகப்பெரிய சூப்பர் மூன், பூமிக்கு மிக அருகில் வந்தபோது உலகம் முழுவதும் இரவு வானை ஒளிரச் செய்தது.",
-   "link": "https://www.bbc.com/tamil/articles/cr933q917xjzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC தமிழ்",
-   "source_domain": "bbc.com",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/106c/live/30d227b0-ff7d-11f1-83aa-1be806eb3ef7.jpg",
-   "lang": "ta",
-   "category": "world",
-   "tags": [
-    "world"
-   ],
-   "published": "2026-12-24T10:27:00+00:00",
-   "fetched": "2026-12-24T15:53:36.702823+00:00",
-   "page_chars": 1236
-  },
-  {
-   "id": "bad9e24ea7ff",
-   "type": "auto",
-   "title": "அடுத்த 3 நாட்களில் நாடு திரும்புவதாக கூறியுள்ள ஷேக் ஹசீனா: வங்கதேச எல்லையில் பதுங்கு குழி, மணல் மூட்டை, மூங்கில் கம்புகள் ஏன்?",
-   "summary": "வங்கதேச முன்னாள் பிரதமர் ஷேக் ஹசீனா, டிசம்பர் 25 முதல் 27ஆம் தேதிக்குள் இந்தியாவிலிருந்து நாடு திரும்பத் திட்டமிட்டுள்ளதாக அறிவித்துள்ளார். அதனை ஒட்டி எல்லையில் படைகளை வங்கதேச அரசு குவித்து வருகிறது.",
-   "link": "https://www.bbc.com/tamil/articles/c67448w03yz7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC தமிழ்",
-   "source_domain": "bbc.com",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f997/live/58b43600-ff83-11f1-857b-116d6e26972c.png",
-   "lang": "ta",
-   "category": "srilanka",
-   "tags": [
-    "srilanka",
-    "world"
-   ],
-   "published": "2026-12-24T10:19:02+00:00",
-   "fetched": "2026-12-24T15:53:36.702823+00:00",
-   "page_chars": 8000
-  },
-  {
-   "id": "4b3ccee5e19f",
-   "type": "auto",
-   "title": "Special prayers offered on pitch ahead of India-Sri Lanka 2nd T20I (Video)",
-   "summary": "A traditional religious ceremony was conducted on the cricket pitch at the Barabati Stadium in Cuttack ahead of the second Continue Reading The post Special prayers offered on pitch ahead of India-Sri Lanka 2nd T20I (Video) appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/12/24/special-prayers-offered-on-pitch-ahead-of-india-sri-lanka-2nd-t20i-video/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261224_153819_X.jpg",
-   "lang": "en",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "srilanka",
-    "world"
-   ],
-   "published": "2026-12-24T10:09:15+00:00",
-   "fetched": "2026-12-24T15:53:36.702823+00:00",
-   "page_chars": 820
-  },
-  {
-   "id": "5a6dd621bb6b",
-   "type": "auto",
-   "title": "Heavy showers of up to 100 mm expected in several areas on Christmas Day",
-   "summary": "Heavy showers of up to 100 mm are expected in several parts of Sri Lanka on Christmas Day (December 25), Continue Reading The post Heavy showers of up to 100 mm expected in several areas on Christmas Day appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/12/24/heavy-showers-of-up-to-100-mm-expected-in-several-areas-on-christmas-day/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/10/Rain-2.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-12-24T10:03:22+00:00",
-   "fetched": "2026-12-24T15:53:36.702823+00:00",
-   "page_chars": 1287,
-   "ai_title": "கிறிஸ்துமஸ் நாளன்று பல பகுதிகளில் 100 மிமீ வரையிலான கன மழை பெய்யும் என எதிர்பார்க்கப்படுகிறது",
-   "title_ta": "கிறிஸ்துமஸ் நாளன்று பல பகுதிகளில் 100 மிமீ வரையிலான கன மழை பெய்யும் என எதிர்பார்க்கப்படுகிறது",
-   "ai_summary": "கிறிஸ்துமஸ் நாளன்று (டிசம்பர் 25) இலங்கையின் பல பகுதிகளில், குறிப்பாக கிழக்கு மாகாணத்திலும் மத்திய மற்றும் வட மத்திய மாகாணங்களின் சில பகுதிகளிலும் 100 மிமீ வரையிலான பலத்த மழை பெய்யும் என்று எதிர்பார்க்கப்படுவதாக வானிலை ஆய்வுத் துறை தெரிவித்துள்ளது.",
-   "ai_body": [
-    "கிறிஸ்துமஸ் நாளன்று (டிசம்பர் 25) இலங்கையின் பல பகுதிகளில், குறிப்பாக கிழக்கு மாகாணத்திலும் மத்திய மற்றும் வட மத்திய மாகாணங்களின் சில பகுதிகளிலும் 100 மிமீ வரையிலான பலத்த மழை பெய்யும் என்று எதிர்பார்க்கப்படுவதாக வானிலை ஆய்வுத் துறை தெரிவித்துள்ளது. மதியம் 2.00 மணிக்கு வெளியிடப்பட்ட அதன் வானிலை முன்னறிவிப்பில் டிசம்பர் 24 அன்று, கிழக்கு, உவா மற்றும் வட மத்திய மாகாணங்களிலும், மத்திய மலைகளின் கிழக்குப் பகுதிகளிலும் மழைக்காலம் தீவிரமடையும் என்று எதிர்பார்க்கப்படுவதாகத் திணைக்களம் தெரிவித்துள்ளது.",
-    "கிழக்கு, வட மத்திய, ஊவா மற்றும் மத்திய மாகாணங்களிலும், அம்பாறை மாவட்டத்திலும் அவ்வப்போது மழை பெய்யும்."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-12-24T21:12:58.625098+00:00"
-  },
-  {
-   "id": "4a08ee4eeec3",
-   "type": "auto",
-   "title": "LPG shipment arrives today; Litro assures adequate supplies for January",
-   "summary": "Litro Gas Chairman Channa Gunawardena has assured that there will be no shortage of LP gas in January, with a Continue Reading The post LPG shipment arrives today; Litro assures adequate supplies for January appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/12/24/lpg-shipment-arrives-today-litro-assures-adequate-supplies-for-january/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Zafran-News-2.jpeg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-12-24T09:56:16+00:00",
-   "fetched": "2026-12-24T15:53:36.702823+00:00",
-   "page_chars": 1667
-  },
-  {
-   "id": "d9878fd6927f",
-   "type": "auto",
-   "title": "Last warning: DMT to destroy unclaimed vehicle number plates after January 31",
-   "summary": "The Department of Motor Traffic (DMT) has given vehicle owners until January 31, 2027, to collect more than 100,000 vehicle Continue Reading The post Last warning: DMT to destroy unclaimed vehicle number plates after January 31 appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/12/24/last-warning-dmt-to-destroy-unclaimed-vehicle-number-plates-after-january-31/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/IMG_5176.jpeg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-12-24T09:31:43+00:00",
-   "fetched": "2026-12-24T15:53:36.702823+00:00",
-   "page_chars": 1102
-  },
-  {
-   "id": "983d7c22199c",
-   "type": "auto",
-   "title": "Another section of historic Deegawapiya Stupa collapses",
-   "summary": "Another section of the historic Deegawapiya Stupa has collapsed, raising further concerns over the condition of the ancient Buddhist monument. Continue Reading The post Another section of historic Deegawapiya Stupa collapses appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/12/24/another-section-of-historic-deegawapiya-stupa-collapses/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/IMG_5174.jpeg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-12-24T09:24:58+00:00",
-   "fetched": "2026-12-24T15:53:36.702823+00:00",
-   "page_chars": 704
-  },
-  {
-   "id": "f707cf31f7ba",
-   "type": "auto",
-   "title": "Toyota recalls over 146,000 hybrid vehicles over engine defects",
-   "summary": "Japanese automaker Toyota is recalling 146,819 hybrid vehicles in the United States over manufacturing defects that could cause engines to Continue Reading The post Toyota recalls over 146,000 hybrid vehicles over engine defects appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/12/24/toyota-recalls-over-146000-hybrid-vehicles-over-engine-defects/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2023/08/Toyota.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-12-24T09:22:36+00:00",
-   "fetched": "2026-12-24T15:53:36.702823+00:00",
-   "page_chars": 1014
-  },
-  {
-   "id": "3615b32ac21f",
-   "type": "auto",
-   "title": "Invitation for Bid – National Competitive Bidding – Jaffna Thiruvalluvar Cultural Centre Trust",
-   "summary": "",
-   "link": "https://np.gov.lk/invitation-for-bid-national-competitive-bidding-jaffna-thiruvalluvar-cultural-centre-trust/",
-   "source": "வட மாகாண சபை",
-   "source_domain": "np.gov.lk",
-   "image": null,
-   "lang": "en",
-   "category": "jaffna",
-   "tags": [
-    "jaffna"
-   ],
-   "published": "2026-12-24T09:15:14+00:00",
-   "fetched": "2026-12-24T15:53:36.702823+00:00",
-   "page_chars": 0
-  },
-  {
-   "id": "12f6451d71a6",
-   "type": "auto",
-   "title": "Belgian Tamils remember Balasingham and Thamilselvan",
-   "summary": "A woman lights the public flame before the portraits of Anton Balasingham and S. P. Thamilselvan in Antwerp province. Photograph: Thaarakam Belgian Tamils gathered in Antwerp province on Sunday (20 December) to remember Anton Balasingham, the chief negotiator and political strategist of the…",
-   "link": "http://www.tamilguardian.com/content/belgian-tamils-remember-balasingham-and-thamilselvan",
-   "source": "Tamil Guardian",
-   "source_domain": "tamilguardian.com",
-   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/Diaspora/261220 Antwerp Balasingham remembrance/261220 Antwerp Balasingham remembrance (1).jpg",
-   "lang": "en",
-   "category": "jaffna",
-   "tags": [
-    "jaffna"
-   ],
-   "published": "2026-12-24T08:32:28+00:00",
-   "fetched": "2026-12-24T15:53:36.702823+00:00",
-   "page_chars": 2715,
-   "ai_title": "பெல்ஜியத் தமிழர்கள் பாலசிங்கத்தையும் தமிழ்ச்செல்வனையும் நினைவுகூர்கின்றனர்",
-   "title_ta": "பெல்ஜியத் தமிழர்கள் பாலசிங்கத்தையும் தமிழ்ச்செல்வனையும் நினைவுகூர்கின்றனர்",
-   "ai_summary": "ஆண்ட்வெர்ப் மாகாணத்தில் உள்ள அந்தன் பாலசிங்கம் மற்றும் எஸ்.பி.",
-   "ai_body": [
-    "ஆண்ட்வெர்ப் மாகாணத்தில் உள்ள அந்தன் பாலசிங்கம் மற்றும் எஸ்.பி. தம்பிச்செல்வன் ஆகியோரின் உருவப்படங்களுக்கு முன் ஒரு பெண் பொது விளக்கை ஏற்றுகிறார்.",
-    "புகைப்படம்: தாராகம் தமிழீழ விடுதலைப் புலிகளின் (புலி) தலைமைப் பேச்சாளரும் அரசியல் மூலோபாயவாதியுமான அந்தோன் பாலசிங்கத்தையும், இயக்கத்தின் அரசியல் பிரிவின் தலைவரான எஸ்.பி. தம்பிச்செல்வனையும், மேலும் ஐந்து புலி உறுப்பினர்களையும் நினைவுகூரும் வகையில் பெல்ஜியத் தமிழர்கள் ஞாயிற்றுக்கிழமை (டிசம்பர் 20) ஆண்ட்வெர்ப் மாகாணத்தில் ஒன்று கூடினர்.",
-    "2006 ஆம் ஆண்டு டிசம்பர் 14 ஆம் திகதி லண்டனில் பாலசிங்கம் காலமானதிலிருந்து 20 ஆண்டுகளையும், தமிழ்ச்செல்வன் கொல்லப்பட்டு 19 ஆண்டுகளையும் நினைவுகூரும் நிகழ்வு நடைபெற்றது. தமிழ் ஈழ தேசியக் கொடியின் கீழ், ஒரு பேச்சாளர் நினைவேந்தல் நிகழ்வில் உரையாற்றுகிறார்."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-12-24T15:56:23.057898+00:00"
-  },
-  {
-   "id": "2a13427e3357",
-   "type": "auto",
-   "title": "Sri Lanka and Rwanda sign two MoUs, agree on visa exemptions for officials",
-   "summary": "By Newswire Editorial Sri Lanka and Rwanda have signed two Memoranda of Understanding (MoUs) on mutual visa exemptions for holders Continue Reading The post Sri Lanka and Rwanda sign two MoUs, agree on visa exemptions for officials appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/12/24/sri-lanka-and-rwanda-sign-two-mous-agree-on-visa-exemptions-for-officials/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Sl-Rwanda.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-12-24T08:12:43+00:00",
-   "fetched": "2026-12-24T08:30:01.469794+00:00",
-   "page_chars": 1396,
-   "ai_title": "இலங்கையும் ருவாண்டாவும் இரண்டு புரிந்துணர்வு ஒப்பந்தங்களில் கையெழுத்திட்டு, அதிகாரிகளுக்கு விசா விலக்கு வழங்குவதில் உடன்படுகின்றன",
-   "title_ta": "இலங்கையும் ருவாண்டாவும் இரண்டு புரிந்துணர்வு ஒப்பந்தங்களில் கையெழுத்திட்டு, அதிகாரிகளுக்கு விசா விலக்கு வழங்குவதில் உடன்படுகின்றன",
-   "ai_summary": "இராஜதந்திர, உத்தியோகபூர்வ அல்லது சேவைப் பாஸ்போர்டுகளை வைத்திருப்பவர்களுக்கு பரஸ்பர விசா விலக்குகள் மற்றும் இருதரப்பு ஆலோசனைக் கட்டமைப்பை நிறுவுதல் தொடர்பாக இலங்கை மற்றும் ருவாண்டா ஆகிய நாடுகள் இரண்டு புரிந்துணர்வு ஒப்பந்தங்களில் (MoU) கையெழுத்திட்டுள்ளன.",
-   "ai_body": [
-    "இராஜதந்திர, உத்தியோகபூர்வ அல்லது சேவைப் பாஸ்போர்டுகளை வைத்திருப்பவர்களுக்கு பரஸ்பர விசா விலக்குகள் மற்றும் இருதரப்பு ஆலோசனைக் கட்டமைப்பை நிறுவுதல் தொடர்பாக இலங்கை மற்றும் ருவாண்டா ஆகிய நாடுகள் இரண்டு புரிந்துணர்வு ஒப்பந்தங்களில் (MoU) கையெழுத்திட்டுள்ளன. இலங்கையின் வெளிவிவகார, வெளிநாட்டு வேலைவாய்ப்பு மற்றும் சுற்றுலா அமைச்சர் விஜயதா ஹேரத் மற்றும் ருவாண்டாவின் வெளிவிவகார மற்றும் சர்வதேச ஒத்துழைப்பு அமைச்சர் ஒலியவர் ஜீன் பேட்ரிக் ந்துஹுங்கிரேஹே ஆகியோருக்கு இடையில் செவ்வாய்க்கிழமை (22) கிகாலி மாநாட்டு மையத்தில் நடைபெற்ற இருதரப்பு கலந்துரையாடல்களின் போது இந்த ஒப்பந்தங்கள் கையெழுத்திடப்பட்டன."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-12-24T08:32:34.371091+00:00"
-  },
-  {
-   "id": "6eb2b2494ac9",
-   "type": "auto",
-   "title": "கோவை: தலை துண்டிக்கப்பட்ட நிலையில் பெண்ணின் சடலம் கண்டெடுப்பு; 4 தனிப்படைகளை அமைத்து விசாரணை",
-   "summary": "கோவையில் உள்ள ஒரு சுடுகாட்டில் தலை இல்லாத பெண்ணின் சடலத்தைக் காவல்துறையினர் கண்டெடுத்துள்ளனர். இதுதொடர்பாக 4 தனிப்படைகளை அமைத்து விசாரணை மேற்கொண்டு வருகின்றனர்.",
-   "link": "https://www.bbc.com/tamil/articles/c54ggm23dkl3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC தமிழ்",
-   "source_domain": "bbc.com",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6087/live/83bbfce0-ff5e-11f1-857b-116d6e26972c.png",
-   "lang": "ta",
-   "category": "world",
-   "tags": [
-    "world"
-   ],
-   "published": "2026-12-24T08:05:17+00:00",
-   "fetched": "2026-12-24T08:30:01.469794+00:00",
-   "page_chars": 5582
-  },
-  {
-   "id": "2060cc49ac6b",
-   "type": "auto",
-   "title": "India-Sri Lanka bridge: Ranil was a strong advocate, says Shashi Tharoor",
-   "summary": "Indian Congress MP Shashi Tharoor has said former Sri Lankan President Ranil Wickremesinghe was a strong advocate of the proposed Continue Reading The post India-Sri Lanka bridge: Ranil was a strong advocate, says Shashi Tharoor appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/12/24/india-sri-lanka-bridge-ranil-was-a-strong-advocate-says-shashi-tharoor/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261224_133249_Editor-Lite.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka",
-    "world"
-   ],
-   "published": "2026-12-24T08:03:40+00:00",
-   "fetched": "2026-12-24T08:30:01.469794+00:00",
-   "page_chars": 1233,
-   "ai_title": "இந்தியா-இலங்கை பாலம்: ரணில் வலுவான ஆதரவாளராக இருந்தார் என்று சசி தரூர் கூறுகிறார்",
-   "title_ta": "இந்தியா-இலங்கை பாலம்: ரணில் வலுவான ஆதரவாளராக இருந்தார் என்று சசி தரூர் கூறுகிறார்",
-   "ai_summary": "இந்தியா மற்றும் இலங்கையை இணைக்கும் நிலப் பாலத்திற்கான திட்டத்தை முன்னாள் இலங்கை ஜனாதிபதி ரணில் விக்ரமசிங்க வலுவாக ஆதரித்ததாக இந்திய காங்கிரஸ் எம்.பி.",
-   "ai_body": [
-    "இந்தியா மற்றும் இலங்கையை இணைக்கும் நிலப் பாலத்திற்கான திட்டத்தை முன்னாள் இலங்கை ஜனாதிபதி ரணில் விக்ரமசிங்க வலுவாக ஆதரித்ததாக இந்திய காங்கிரஸ் எம்.பி. சசி தரூர் தெரிவித்துள்ளார்.",
-    "கேரளாவின் திருவனந்தபுரத்தில் பேசிய தாரூர், இந்த முன்மொழிவை முதலில் இலங்கை தரப்பால் முன்வைக்கப்பட்டது என்றும், இந்த ஆண்டின் தொடக்கத்தில் கொழும்பில் நடைபெற்ற சந்திப்பின்போது விக்ரமசிங்க தனது ஆதரவை மீண்டும் வலியுறுத்தியதாகவும் கூறினார். \"ஜனாதிபதி ரணில் விக்ரமசிங்க இதை மிகவும் தீவிரமாக ஆதரித்தவர்\" என்று அவர் கூறினார்.",
-    "இருப்பினும், இலங்கையில் கருத்துக்கள் முரண்பட்டே உள்ளன என்றும், நிலப்பாலத்தின் சாத்தியமான தாக்கங்கள் குறித்து சிலர் கவலைப்படுவதாகவும் തരூர் குறிப்பிட்டார்."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-12-24T08:32:38.118641+00:00"
-  },
-  {
-   "id": "585495d488aa",
-   "type": "auto",
-   "title": "பிக் பாஸ்: சல்மான் கானின் கருத்தால் வெற்றிக் கோப்பையைக் கழிப்பறையில் வைத்து புகைப்படம் பகிர்ந்த எம்.சி. ஸ்டான் - என்ன நடந்தது?",
-   "summary": "ரியாலிட்டி ஷோவான 'பிக் பாஸ் 20'-ன் இறுதிப் போட்டி முடிவடைந்துவிட்டாலும், அது தொடர்பான சர்ச்சைகள் முடிவுக்கு வருவதற்கான அறிகுறிகள் தென்படவில்லை.",
-   "link": "https://www.bbc.com/tamil/articles/c6eww2dklw5vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC தமிழ்",
-   "source_domain": "bbc.com",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b255/live/90a9a5e0-ff5b-11f1-857b-116d6e26972c.png",
-   "lang": "ta",
-   "category": "world",
-   "tags": [
-    "world"
-   ],
-   "published": "2026-12-24T07:53:14+00:00",
-   "fetched": "2026-12-24T08:30:01.469794+00:00",
-   "page_chars": 7222
-  },
-  {
-   "id": "f413dfb5d6d2",
-   "type": "auto",
-   "title": "Sri Lanka's reconciliation chief asked us to drop Thaiyiddy vihara protest, says Ponnambalam",
-   "summary": "Protesters with black flags and placards in Thaiyiddy on 23 December. Video: Tamil Guardian The chairman of Sri Lanka's Office for National Unity and Reconciliation (ONUR) asked Tamil protesters in Thaiyiddy, Jaffna, to give up their campaign against the illegal vihara built on private Tamil land…",
-   "link": "http://www.tamilguardian.com/content/sri-lankas-reconciliation-chief-asked-us-drop-thaiyiddy-vihara-protest-says-ponnambalam",
-   "source": "Tamil Guardian",
-   "source_domain": "tamilguardian.com",
-   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/North-East/261223%20Thaiyiddy%20protest/261223%20Thaiyiddy%20day%20two%20(1).jpg",
-   "lang": "en",
-   "category": "jaffna",
-   "tags": [
-    "jaffna",
-    "srilanka",
-    "world"
-   ],
-   "published": "2026-12-24T07:48:33+00:00",
-   "fetched": "2026-12-24T08:30:01.469794+00:00",
-   "page_chars": 4460,
-   "ai_title": "தைத்திடி விகாரை எதிர்ப்புப் போராட்டத்தை கைவிட வேண்டுமென இலங்கை நல்லிணக்கப் பொறுப்பாளர் எம்மிடம் கேட்டுக் கொண்டார் என்று பொன்னம்பலம் கூறுகிறார்",
-   "title_ta": "தைத்திடி விகாரை எதிர்ப்புப் போராட்டத்தை கைவிட வேண்டுமென இலங்கை நல்லிணக்கப் பொறுப்பாளர் எம்மிடம் கேட்டுக் கொண்டார் என்று பொன்னம்பலம் கூறுகிறார்",
-   "ai_summary": "டிசம்பர் 23 அன்று தையிட்டியில் கருப்புக்கொடிகளையும் பதாகைகளையும் ஏந்திய ஆர்ப்பாட்டக்காரர்கள்.",
-   "ai_body": [
-    "டிசம்பர் 23 அன்று தையிட்டியில் கருப்புக்கொடிகளையும் பதாகைகளையும் ஏந்திய ஆர்ப்பாட்டக்காரர்கள். வீடியோ: தமிழ் கார்டியன் இலங்கையின் தேசிய ஒற்றுமை மற்றும் நல்லிணக்க அலுவலகத்தின் (ONUR) தலைவர், யாழ்ப்பாணத்தின் தையிட்டியில் உள்ள தமிழ் ஆர்ப்பாட்டக்காரர்களிடம், தமிழ் தனியார் நிலத்தில் சட்டவிரோதமாக கட்டப்பட்ட விகாரைக்கு எதிரான தங்கள் போராட்டத்தை கைவிடும்படி கேட்டுக்கொண்டதாக தமிழ் தேசிய மக்கள் முன்னணியின் (TNPF) தலைவர் கஜேந்திரகுமார் பொன்னம்பலம் தெரிவித்துள்ளார்.",
-    "தமிழ் நில உரிமையாளர்கள் நடத்திய இரண்டு நாள் போராட்டத்தின் இரண்டாவது நாளான பௌர்ணமி நாளான புதன்கிழமை, டிசம்பர் 23 அன்று நடைபெற்ற ஆர்ப்பாட்டத்தில் யாழ்ப்பாண பாராளுமன்ற உறுப்பினர் உரையாற்றினார். விஹாரைக்குக் கீழேயுள்ள நிலத்தையும் அதைச் சுற்றியுள்ள தனியார் நிலத்தையும் திருப்பித் தரக் கோரி நில உரிமையாளர்கள் ஒவ்வொரு பௌர்ணமி நாளிலும் போராட்டம் நடத்தி வருகின்றனர்.",
-    "டிசம்பர் 23 அன்று தையிட்டியில் ஆர்ப்பாட்டக்காரர்கள்."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-12-24T08:32:23.861040+00:00"
-  },
-  {
-   "id": "5d3f8b60f88c",
-   "type": "auto",
-   "title": "ITAK raises missing Chemmani remains with UK Foreign Office in London",
-   "summary": "From left: M A Sumanthiran, Laure Beaufils of the UK Foreign Office, Shanakiyan Rasamanickam and Kesavan Sayanthan in London. Photograph: Shanakiyan Rasamanickam/X A delegation from the Ilankai Tamil Arasu Katchi (ITAK) has raised the missing remains and court records from the 1999 Chemmani mass…",
-   "link": "http://www.tamilguardian.com/content/itak-raises-missing-chemmani-remains-uk-foreign-office-london",
-   "source": "Tamil Guardian",
-   "source_domain": "tamilguardian.com",
-   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/Sri Lanka/261224 ITAK London/261224 ITAK London (1).jpg",
-   "lang": "en",
-   "category": "jaffna",
-   "tags": [
-    "jaffna"
-   ],
-   "published": "2026-12-24T07:36:26+00:00",
-   "fetched": "2026-12-24T08:30:01.469794+00:00",
-   "page_chars": 5606,
-   "ai_title": "லண்டனில் உள்ள பிரித்தானிய வெளியுறவு அலுவலகத்திடம் இற்றாச் சங்கம் காணாமல் போன செம்மணி உடற் பாகங்கள் குறித்துக் கேள்வி எழுப்புகிறது",
-   "title_ta": "லண்டனில் உள்ள பிரித்தானிய வெளியுறவு அலுவலகத்திடம் இற்றாச் சங்கம் காணாமல் போன செம்மணி உடற் பாகங்கள் குறித்துக் கேள்வி எழுப்புகிறது",
-   "ai_summary": "இடமிருந்து வலமாக: எம்.",
-   "ai_body": [
-    "இடமிருந்து வலமாக: எம். ஏ.",
-    "சுமந்திரன், இங்கிலாந்து வெளியுறவு அலுவலகத்தைச் சேர்ந்த லோர் பெஃபில்ஸ், شناக்கியன் ராசமாணிக்கம் மற்றும் கேசவன் சயந்தன் ஆகியோர் லண்டனில். புகைப்படம்: ஷனகியன் ரசமாணிக்கம்/X 1999 ஆம் ஆண்டு இடம்பெற்ற செம்மணிப் பொதுக் கல்லறைக் கொலை வழக்கு தொடர்பான காணாமல் போன உடல்பقاதியங்கள் மற்றும் நீதிமன்ற ஆவணங்கள் குறித்து இலங்கைத் தமிழ்த் தேசியக் கூட்டமைப்பு (இ.த.தே.கூ) பிரதிநிதிகள் குழு ஒன்று பிரித்தானிய வெளியுறவு அலுவலகத்திடம் எழுப்பியுள்ளது.",
-    "தற்போதைய இலங்கை அரசாங்கத்தின் கீழ் போர்க்குற்றங்களுக்கான நீதி தொடர்பில் அர்த்தமுள்ள முன்னேற்றம் எதுவும் ஏற்படவில்லை என்று லண்டனில் உள்ள அதன் தெற்காசியப் பணிப்பாளரிடம் அவர்கள் தெரிவித்தனர்."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-12-24T08:32:28.744331+00:00"
-  },
-  {
-   "id": "4c6b16d7ea79",
-   "type": "auto",
-   "title": "Thirumavalavan urges Jaishankar to drop Dissanayake's Republic Day invite",
-   "summary": "VCK leader Thol Thirumavalavan (right) hands a petition to Indian External Affairs Minister S Jaishankar. Photograph: X/@thirumaofficial Viduthalai Chiruthaigal Katchi (VCK) leader Thol Thirumavalavan has met Indian External Affairs Minister S Jaishankar and handed him a petition calling on New…",
-   "link": "http://www.tamilguardian.com/content/thirumavalavan-urges-jaishankar-drop-dissanayakes-republic-day-invite",
-   "source": "Tamil Guardian",
-   "source_domain": "tamilguardian.com",
-   "image": "http://www.tamilguardian.com/sites/default/files/Image/pictures/2026/India/261224%20Thirumavalavan%20Jaishankar/261224%20Thirumavalavan%20Jaishankar%20%281%29.jpg",
-   "lang": "en",
-   "category": "world",
-   "tags": [
-    "world",
-    "jaffna"
-   ],
-   "published": "2026-12-24T07:36:16+00:00",
-   "fetched": "2026-12-24T08:30:01.469794+00:00",
-   "page_chars": 5876
-  },
-  {
-   "id": "179311ce3700",
-   "type": "auto",
-   "title": "11 drivers test positive for narcotics during surprise checks at Galle Face",
-   "summary": "By Newswire Editorial Eleven drivers have tested positive for narcotics use during a surprise vehicle inspection conducted at Galle Face Continue Reading The post 11 drivers test positive for narcotics during surprise checks at Galle Face appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/12/24/11-drivers-test-positive-for-narcotics-during-surprise-checks-at-galle-face/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/galle-face-driver-cehck.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-12-24T07:29:16+00:00",
-   "fetched": "2026-12-24T08:30:01.469794+00:00",
-   "page_chars": 519,
-   "ai_title": "கல்லீரல் பகுதியில் மேற்கொள்ளப்பட்ட திடீர் சோதனையின் போது 11 சாரதிகள் போதைப்பொருள் பயன்படுத்தியிருப்பது உறுதி செய்யப்பட்டது",
-   "title_ta": "கல்லீரல் பகுதியில் மேற்கொள்ளப்பட்ட திடீர் சோதனையின் போது 11 சாரதிகள் போதைப்பொருள் பயன்படுத்தியிருப்பது உறுதி செய்யப்பட்டது",
-   "ai_summary": "இன்று (24) காலை கொழும்பில் உள்ள கல்கிஸ்ஸில் மேற்கொள்ளப்பட்ட திடீர் வாகன சோதனையின் போது பதினொரு சாரதிகள் போதைப்பொருள் பயன்படுத்தியமை உறுதிப்படுத்தப்பட்டுள்ளது.",
-   "ai_body": [
-    "இன்று (24) காலை கொழும்பில் உள்ள கல்கிஸ்ஸில் மேற்கொள்ளப்பட்ட திடீர் வாகன சோதனையின் போது பதினொரு சாரதிகள் போதைப்பொருள் பயன்படுத்தியமை உறுதிப்படுத்தப்பட்டுள்ளது. இந்த நடவடிக்கையை போக்குவரத்துப் பொலிஸ் பிரிவு மற்றும் தேசிய போக்குவரத்து மருத்துவ நிறுவனம் (NTMI) இணைந்து மேற்கொண்டன.",
-    "இந்த நடவடிக்கையின் போது மொத்தம் 69 வாகனங்கள் பரிசோதிக்கப்பட்டன, அவற்றில் 11 சாரதிகள் போதைப்பொருள் பயன்படுத்தியதாக உறுதி செய்யப்பட்டது. இந்த நடவடிக்கையின் போது சோதனைக்கு உட்படுத்தப்பட்ட ஓட்டுநர்களில் கிட்டத்தட்ட 16% பேர் போதைப்பொருட்களுக்கு நேர்மறையான முடிவுகளைக் கொண்டிருந்தனர் என்பது கண்டுபிடிப்புகள் தெரிவிக்கின்றன.",
-    "(நியூஸ்வைர்)"
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-12-24T08:32:41.809888+00:00"
-  },
-  {
-   "id": "c14c953b3275",
-   "type": "auto",
-   "title": "Weather Alert : Amber warning issued for severe lightning in 13 districts",
-   "summary": "By Newswire Editorial The Department of Meteorology has issued an Amber warning for severe lightning and thundershowers in several areas Continue Reading The post Weather Alert : Amber warning issued for severe lightning in 13 districts appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/12/24/weather-alert-amber-warning-issued-for-severe-lightning-in-13-districts/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/weather-storm.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-12-24T07:14:57+00:00",
-   "fetched": "2026-12-24T08:30:01.469794+00:00",
-   "page_chars": 2371,
-   "ai_title": "வானிலை எச்சரிக்கை: 13 மாவட்டங்களில் கடுமையான மின்னல் ஏற்படக்கூடும் என மஞ்சள் எச்சரிக்கை விடுக்கப்பட்டுள்ளது",
-   "title_ta": "வானிலை எச்சரிக்கை: 13 மாவட்டங்களில் கடுமையான மின்னல் ஏற்படக்கூடும் என மஞ்சள் எச்சரிக்கை விடுக்கப்பட்டுள்ளது",
-   "ai_summary": "இன்று (24) 13 மாவட்டங்களில் பல இடங்களில் கடுமையான மின்னல் மற்றும் இடியுடன் கூடிய மழைக்கு வானிலை ஆய்வுத் துறை மஞ்சள் எச்சரிக்கை விடுத்துள்ளது.",
-   "ai_body": [
-    "இன்று (24) 13 மாவட்டங்களில் பல இடங்களில் கடுமையான மின்னல் மற்றும் இடியுடன் கூடிய மழைக்கு வானிலை ஆய்வுத் துறை மஞ்சள் எச்சரிக்கை விடுத்துள்ளது. சில இடங்களில் சுமார் 75 மிமீ அளவுக்கு ஓரளவு கன மழை பெய்யும் என்று எதிர்பார்க்கப்படுகிறது.",
-    "இயற்கைப் பேரழிவுகள் குறித்த முன்கூட்டிய எச்சரிக்கை நிலையத்தால் இன்று காலை 11.54 மணிக்கு வெளியிடப்பட்ட இந்த எச்சரிக்கை இன்று பிற்பகல் 1.00 மணி முதல் இரவு 11.59 மணி வரை செல்லுபடியாகும். இந்த எச்சரிக்கை கொழும்பு, காலி, கம்பஹா, கலutரா, கேகாலை, மாத்தறை மற்றும் ரத்தினபுரி மாவட்டங்களில் உள்ள அனைத்து பிரதேச செயலகப் பிரிவுகளையும், அம்பாந்தோட்டை, கண்டி, குருணாகல், மாத்தளை, நுவரெலியா மற்றும் புத்தளம் மாவட்டங்களில் உள்ள பல பகுதிகளையும் உள்ளடக்கியது."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-12-24T08:32:46.000940+00:00"
-  },
-  {
-   "id": "b804924937bf",
-   "type": "auto",
-   "title": "Sri Lanka-bound cocaine worth INR 100 crore seized in Tamil Nadu, one arrested",
-   "summary": "By Newswire Editorial Indian Customs officials have seized 10 kilograms of cocaine valued at INR 100 crore (INR 1 billion) Continue Reading The post Sri Lanka-bound cocaine worth INR 100 crore seized in Tamil Nadu, one arrested appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/12/24/sri-lanka-bound-cocaine-worth-inr-100-crore-seized-in-tamil-nadu-one-arrested/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Tamil-Nadu-Cocaine.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka",
-    "world"
-   ],
-   "published": "2026-12-24T07:03:54+00:00",
-   "fetched": "2026-12-24T08:30:01.469794+00:00",
-   "page_chars": 1461,
-   "ai_title": "இலங்கைக்குச் செல்லவிருந்த ரூ. 100 கோடி மதிப்புள்ள கோகெய்ன் தமிழ்நாடு மாநிலத்தில் பறிமுதல் செய்யப்பட்டது, ஒருவர் கைது செய்யப்பட்டார்",
-   "title_ta": "இலங்கைக்குச் செல்லவிருந்த ரூ. 100 கோடி மதிப்புள்ள கோகெய்ன் தமிழ்நாடு மாநிலத்தில் பறிமுதல் செய்யப்பட்டது, ஒருவர் கைது செய்யப்பட்டார்",
-   "ai_summary": "இந்திய ஊடக நிறுவனமான ETV பாரத்தின் செய்தி அறிக்கையின்படி, இந்திய சுங்கத்துறையினர் 100 கோடி ரூபாய் (1 பில்லியன் ரூபாய்) மதிப்புள்ள 10 கிலோகிராம் கோக்கைனைத் தமிழ்நாடு தூத்துக்குடியிலிருந்து இலங்கைக்கு கடத்தப்படுவதற்காக வைத்திருந்ததை பறிமுதல் செய்துள்ளனர்.",
-   "ai_body": [
-    "இந்திய ஊடக நிறுவனமான ETV பாரத்தின் செய்தி அறிக்கையின்படி, இந்திய சுங்கத்துறையினர் 100 கோடி ரூபாய் (1 பில்லியன் ரூபாய்) மதிப்புள்ள 10 கிலோகிராம் கோக்கைனைத் தமிழ்நாடு தூத்துக்குடியிலிருந்து இலங்கைக்கு கடத்தப்படுவதற்காக வைத்திருந்ததை பறிமுதல் செய்துள்ளனர். தூத்துக்குடி இணிகோ நகர் கடற்கரைப் பகுதியில் நடந்த தேடுதல் நடவடிக்கையின்போது திருச்சிராப்பள்ளி சுங்கத் துறையின் புலனாய்வுப் பிரிவினரால் இந்தத்缉 பிடித்தல் மேற்கொள்ளப்பட்டதாக அந்த அறிக்கை தெரிவித்துள்ளது.",
-    "திருச்சி சுங்கத் துறையின் இணை ஆணையர் தலைமையில் மேற்கொள்ளப்பட்ட இந்த நடவடிக்கை, அந்தப் பகுதியில் கோகெய்ன் கடத்தல் நடைபெறுவது குறித்த புலனாய்வுத் தகவல்களின் அடிப்படையில் தொடங்கப்பட்டது."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-12-24T08:32:50.053546+00:00"
-  },
-  {
-   "id": "b2d25d8ab146",
-   "type": "auto",
-   "title": "CAA cracks down on unfair pricing at long-distance bus stops",
-   "summary": "By Newswire Editorial The Consumer Affairs Authority (CAA) has launched a special islandwide raids programme targeting traders engaging in unfair Continue Reading The post CAA cracks down on unfair pricing at long-distance bus stops appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/12/24/acaa-cracks-down-on-unfair-pricing-at-long-distance-bus-stopsfestive-season-caa-launches-raids-targeting-traders-exploiting-bus-passengers/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/CAA-bus-passengers.jpg",
-   "lang": "en",
-   "category": "world",
-   "tags": [
-    "world",
-    "srilanka"
-   ],
-   "published": "2026-12-24T06:58:20+00:00",
-   "fetched": "2026-12-24T08:30:01.469794+00:00",
-   "page_chars": 2287
-  },
-  {
-   "id": "f634e9f73625",
-   "type": "auto",
-   "title": "Passenger films suspected luggage thief aboard Vietnam-bound flight",
-   "summary": "By Newswire Editorial A Hong Kong woman has filmed a fellow passenger allegedly searching through another traveller’s hand luggage aboard Continue Reading The post Passenger films suspected luggage thief aboard Vietnam-bound flight appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/12/24/passenger-films-suspected-luggage-thief-aboard-vietnam-bound-flight/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Vietnam-flight-robbery.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-12-24T06:27:26+00:00",
-   "fetched": "2026-12-24T08:30:01.469794+00:00",
-   "page_chars": 1001,
-   "ai_title": "வியட்நாம் செல்லும் விமானத்தில் சந்தேகத்திற்கிடமான சாமான்களை திருடிய நபரை பயணி ஒருவர் வீடியோவில் பதிவு செய்துள்ளார்",
-   "title_ta": "வியட்நாம் செல்லும் விமானத்தில் சந்தேகத்திற்கிடமான சாமான்களை திருடிய நபரை பயணி ஒருவர் வீடியோவில் பதிவு செய்துள்ளார்",
-   "ai_summary": "டிசம்பர் 23 அன்று வியட்நாமின் ஹோ சி மின் நகரத்துக்குச் செல்லும் விமானத்தில், மற்றொரு பயணியின் கைச் சாமான்களை ஒரு சக பயணி சோதிப்பதாகக் கூறப்படும் சம்பவத்தை ஹாங்காங்கைச் சேர்ந்த ஒரு பெண் வீடியோவாகப் பதிவு செய்துள்ளார்.",
-   "ai_body": [
-    "டிசம்பர் 23 அன்று வியட்நாமின் ஹோ சி மின் நகரத்துக்குச் செல்லும் விமானத்தில், மற்றொரு பயணியின் கைச் சாமான்களை ஒரு சக பயணி சோதிப்பதாகக் கூறப்படும் சம்பவத்தை ஹாங்காங்கைச் சேர்ந்த ஒரு பெண் வீடியோவாகப் பதிவு செய்துள்ளார். தன்னுடைய அனுபவத்தை Threads-இல் பகிர்ந்த அந்தப் பெண், விமானத்தில் ஏறுவதற்கு முன்பு விமான நிலைய நிலப் பணியாளர்கள் விமானத்தில் திருட்டு நடக்கும் என்பதால் விழிப்புடன் இருக்குமாறு எச்சரித்ததாகக் கூறினார்.",
-    "விமானப் பயணத்தின்போது, ஒரு பயணி மற்றொரு பயணியின் பையை மேல் பெட்டியில் இருந்து எடுத்து, அதன் உள்ளடக்கங்களை ஆராய்ந்துவிட்டு, அதைத் திரும்ப வைத்ததை அவள் கவனித்தாள். தனது பாதுகாப்பைப் பற்றி கவலைப்பட்ட அந்தப் பெண், அந்தச் சம்பவத்தை இரகசியமாகப் பதிவுசெய்து, விமானம் தரையிறங்கிய பிறகு பையின் உரிமையாளருக்குத் தகவல் தெரிவித்தார்."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-12-24T08:32:53.674682+00:00"
-  },
-  {
-   "id": "74de07333819",
-   "type": "auto",
-   "title": "Three-wheeler driver injured in Kohuwala shooting dies",
-   "summary": "By Newswire Editorial A three-wheeler driver who was injured in a shooting on Saranankara Road in Kohuwala last night (23) Continue Reading The post Three-wheeler driver injured in Kohuwala shooting dies appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/12/24/three-wheeler-driver-injured-in-kohuwala-shooting-dies/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Kohuwala-shooting.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-12-24T06:23:34+00:00",
-   "fetched": "2026-12-24T08:30:01.469794+00:00",
-   "page_chars": 720,
-   "ai_title": "கொஹுவல துப்பாக்கிச் சூட்டில் காயமடைந்த முச்சக்கர வண்டி சாரதி உயிரிழப்பு",
-   "title_ta": "கொஹுவல துப்பாக்கிச் சூட்டில் காயமடைந்த முச்சக்கர வண்டி சாரதி உயிரிழப்பு",
-   "ai_summary": "நேற்று இரவு (23) கொஹுவலாவில் சரணங்கர சாலையில் நடந்த துப்பாக்கிச் சூட்டில் காயமடைந்த ஒரு முச்சக்கர வண்டி ஓட்டுநர் தனது காயங்களால் உயிரிழந்துள்ளார்.",
-   "ai_body": [
-    "நேற்று இரவு (23) கொஹுவலாவில் சரணங்கர சாலையில் நடந்த துப்பாக்கிச் சூட்டில் காயமடைந்த ஒரு முச்சக்கர வண்டி ஓட்டுநர் தனது காயங்களால் உயிரிழந்துள்ளார். மோட்டார் சைக்கிளில் வந்த இரண்டு சந்தேக நபர்கள் சரணங்கர சாலையில் உள்ள ஒரு கடைக்கு அருகில் பாதிக்கப்பட்டவர் மீது துப்பாக்கிச் சூடு நடத்திவிட்டு அங்கிருந்து தப்பிச் சென்றுள்ளதாக பொலிஸார் தெரிவித்தனர்.",
-    "துப்பாக்கிச் சூட்டுக்கு இலக்காகி காயமடைந்த பாதிக்கப்பட்டவர் கலுபோவில போதனை மருத்துவமனையில் அனுமதிக்கப்பட்டு இன்று (24) காலை 10.00 மணியளவில் சிகிச்சை பெற்று வந்த நிலையில் உயிரிழந்தார். இறந்தவர் கொஹுவல, போதியாவட்டாவைச் சேர்ந்த 43 வயதுடையவர் என அடையாளம் காணப்பட்டுள்ளார்.",
-    "வெடிப்பின் பின்னணியில் உள்ள காரணம் மற்றும் பயன்படுத்தப்பட்ட துப்பாக்கியைப் பற்றிய விவரங்கள் இன்னும் உறுதி செய்யப்படவில்லை."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-12-24T08:32:57.185488+00:00"
-  },
-  {
-   "id": "2a3291784a7a",
-   "type": "auto",
-   "title": "Festive season : Special traffic plan announced for Colombo from today",
-   "summary": "By Newswire Editorial Sri Lanka Police have announced a special traffic management plan in Colombo and around Galle Face on Continue Reading The post Festive season : Special traffic plan announced for Colombo from today appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/12/24/festive-season-special-traffic-plan-announced-for-colombo-from-today/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Galle-Face-traffic.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-12-24T06:00:03+00:00",
-   "fetched": "2026-12-24T08:30:01.469794+00:00",
-   "page_chars": 3495,
-   "ai_title": "பண்டிகை காலம்: கொழும்புக்கான சிறப்பு போக்குவரத்துத் திட்டம் இன்று முதல் அறிவிக்கப்பட்டுள்ளது",
-   "title_ta": "பண்டிகை காலம்: கொழும்புக்கான சிறப்பு போக்குவரத்துத் திட்டம் இன்று முதல் அறிவிக்கப்பட்டுள்ளது",
-   "ai_summary": "கிறிஸ்துமஸ் மற்றும் புத்தாண்டு கொண்டாட்டங்களைக் கருத்தில் கொண்டு, டிசம்பர் 24, 25 மற்றும் 31 ஆகிய தேதிகளில் கொழும்பிலும் காலி முகத்திற் சுற்றிலும் விசேட போக்குவரத்து ஒழுங்குபடுத்தல் திட்டத்தை இலங்கை பொலிஸார் அறிவித்துள்ளனர்.",
-   "ai_body": [
-    "கிறிஸ்துமஸ் மற்றும் புத்தாண்டு கொண்டாட்டங்களைக் கருத்தில் கொண்டு, டிசம்பர் 24, 25 மற்றும் 31 ஆகிய தேதிகளில் கொழும்பிலும் காலி முகத்திற் சுற்றிலும் விசேட போக்குவரத்து ஒழுங்குபடுத்தல் திட்டத்தை இலங்கை பொலிஸார் அறிவித்துள்ளனர். பண்டிகை காலத்தின் போது, வெளியூர் பகுதிகளில் இருந்து ஏராளமான மக்களும் வாகனங்களும் கொழும்பிற்கு, குறிப்பாக காலி முகத்திடல் பகுதிக்கு வருவார்கள் என்று எதிர்பார்க்கப்படுவதாக பொலிஸார் தெரிவித்தனர்.",
-    "அதன்படி, கோட்டை, பேட்ட, கொழும்பு துறைமுகப் பகுதி, மருதானை, கொழும்பு 3, கொழும்பு 4 மற்றும் கொழும்பு 7 ஆகிய பொலிஸ் பிரிவுகளில் போக்குவரத்து நெரிசலைக் குறைப்பதற்காக கொழும்பு போக்குவரத்துப் பிரிவு விசேட போக்குவரத்துத் திட்டத்தை நடைமுறைப்படுத்தும்."
-   ],
-   "ai_model": "mymemory",
-   "ai_at": "2026-12-24T08:33:01.247535+00:00"
-  },
-  {
-   "id": "ed2256601756",
-   "type": "auto",
-   "title": "ITAK raises concerns over lack of progress on Tamil issues in UK talks",
-   "summary": "By Newswire Editorial A delegation of the Ilankai Tamil Arasu Kachchi (ITAK) has held discussions in the United Kingdom on Continue Reading The post ITAK raises concerns over lack of progress on Tamil issues in UK talks appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/12/24/itak-raises-concerns-over-lack-of-progress-on-tamil-issues-in-uk-talks/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/ITAK.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka"
-   ],
-   "published": "2026-12-24T05:49:54+00:00",
-   "fetched": "2026-12-24T08:30:01.469794+00:00",
-   "page_chars": 1484
-  },
-  {
-   "id": "97e8296bf617",
-   "type": "auto",
-   "title": "Dollar Rate today: Sri Lankan Rupee depreciates further against USD",
-   "summary": "By Newswire Editorial The Sri Lankan Rupee has depreciated further against the US Dollar at commercial banks in Sri Lanka Continue Reading The post Dollar Rate today: Sri Lankan Rupee depreciates further against USD appeared first on Newswire .",
-   "link": "https://www.newswire.lk/2026/12/24/dollar-rate-today-sri-lankan-rupee-depreciates-further-against-usd-7/",
-   "source": "Newswire",
-   "source_domain": "newswire.lk",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/10/Dollar-Rupee.jpg",
-   "lang": "en",
-   "category": "srilanka",
-   "tags": [
-    "srilanka",
-    "world"
-   ],
-   "published": "2026-12-24T05:40:32+00:00",
-   "fetched": "2026-12-24T08:30:01.469794+00:00",
-   "page_chars": 799
   }
  ]
 }
